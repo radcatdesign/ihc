@@ -1,0 +1,446 @@
+{
+ "slug": "cliff-booth",
+ "pageId": "a1075a3531ad787d993299e7",
+ "title": "Cliff Booth",
+ "seoTitle": "Cliff Booth",
+ "description": "We partnered with Starline Tours to bring guests into the seedy Hollywood world of Cliff Booth through a custom mis-adventures bus tour.",
+ "noindex": false,
+ "client": "Netflix",
+ "subtitle": "",
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142712-02184-amv-PUqNTEUh7zIHxKpaptaVLfBcqA5cte.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142712-02184-amv-jpg-ERlKNWqnudHAzpNgLR7jTH8zESNugt.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142712-02184-amv-PUqNTEUh7zIHxKpaptaVLfBcqA5cte.webp 2048w",
+  "sizes": "100vw",
+  "orig": 2348839,
+  "bytes": 302836
+ },
+ "heroVimeo": "",
+ "stats": [
+  {
+   "value": "4",
+   "label": "Bus Tours"
+  },
+  {
+   "value": "81",
+   "label": "Guests"
+  }
+ ],
+ "services": [
+  {
+   "name": "Fabrication Production",
+   "slug": "fabrication-production"
+  },
+  {
+   "name": "Narrative Development",
+   "slug": "narrative-development"
+  },
+  {
+   "name": "Creative Direction",
+   "slug": "creative-direction"
+  }
+ ],
+ "awards": [],
+ "headline": "“You guys really did the ’70s right!” - guest<br>",
+ "intro": "IHC produced a 1977 inspired starline bus tour around los angeles for netflix's premiere of<em>the misadventures of cliff booth</em>.",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-151311-02265-amv-J3jGaPsQVi5BqLaVtzIhePvv3Xtn5B.webp",
+     "w": 2000,
+     "h": 1333,
+     "orig": 3228917,
+     "bytes": 310436
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-140902-01906-amv-ojylAznsS5JMEPVDQcczL4bkY8aLW8.webp",
+     "w": 2000,
+     "h": 1333,
+     "orig": 2199412,
+     "bytes": 259368
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142617-02162-amv-C0TwAohMKPIxCPcNmkUTw7tSjRZ7k1.webp",
+     "w": 2000,
+     "h": 1333,
+     "orig": 2696948,
+     "bytes": 286428
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142842-02191-amv-eiDnArtBNiqbCC1j6alAAxqRCWNTyH.webp",
+     "w": 2000,
+     "h": 1333,
+     "orig": 2240008,
+     "bytes": 215308
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-133602-01403-amv-ZvGK2IDlbBNYYvI1tYME8yPrdGvRgE.webp",
+     "w": 2000,
+     "h": 1333,
+     "orig": 2162493,
+     "bytes": 293600
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-140743-01882-amv-6YZrHxnqVNFJKkemJPPTMClTLSOkki.webp",
+     "w": 2000,
+     "h": 1333,
+     "orig": 2894758,
+     "bytes": 260940
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-161634-02637-amv-QWi5VGe8SLqX9m9mhB2NulnIruM96P.webp",
+     "w": 2000,
+     "h": 1333,
+     "orig": 3224895,
+     "bytes": 338628
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-161034-02572-amv-m4qUbPlI3eIfY493JbqtNZBIIjpWSP.webp",
+     "w": 2000,
+     "h": 1333,
+     "orig": 3217838,
+     "bytes": 331120
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-155736-02357-amv-LXmvY5SV4tIjcHQhvf52b7Tme8dIIq.webp",
+     "w": 2000,
+     "h": 1333,
+     "orig": 3655011,
+     "bytes": 338478
+    }
+   ],
+   "html": "<p>We partnered with Starline Tours to bring guests into the seedy Hollywood world of Cliff Booth through a custom mis-adventures bus tour that blended historical storytelling and unexpected surprises.</p><p>The tour offered a unique and compelling perspective of Cliff Booth’s world ahead of the film’s premiere. Guests experienced a mix of behind-the-scenes Hollywood insights and visual moments designed for capture, with a mid-way F&amp;B stop at a local tiki bar.</p>"
+  }
+ ],
+ "sections": [
+  {
+   "title": "THE VEHICLE",
+   "pieces": [
+    {
+     "type": "text2",
+     "left": "We transformed a 21-passenger and two 27-passenger Starline Tour buses into rolling tributes to the film’s ’70s-era world, carrying its look and feel onto the streets of Hollywood. Retro graphics wrapped every side of the buses, with title treatment and logos across the exterior.&nbsp;",
+     "right": "Each seat featured a custom cover, with the film’s title treatment on every other one. Bright vinyl wraps and decorative side skirting carried the look throughout the interiors, while fuzzy dice and a dashboard hula girl added era-inspired finishing touches."
+    },
+    {
+     "type": "gallery",
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-133627-01420-amv-uqG5G8SxTkNDV2ZixpT5mJs83S2vsx.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3088792,
+       "bytes": 365578
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-133646-01431-amv-Lp8x6Pw2ejwiwCLIMjr3dXX4i9CEtk.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 1504179,
+       "bytes": 173400
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-133956-01520-amv-gJlUPBdmUeaSmYkmop4alRTsesW8xz.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 1759312,
+       "bytes": 119698
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-133247-01288-amv-VByfnGXmhlK3ugTNKwDMpGYAGb5gRp.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2082159,
+       "bytes": 255994
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-134144-01561-amv-X1vP2Yi3P8urIeOvwCPjnOs694XDsF.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3120420,
+       "bytes": 287388
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-134108-01553-amv-aOzrjlL2DsQ2atgPy6eRbPEknSQJUB.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3300813,
+       "bytes": 244296
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-134116-01560-amv-WUQmfs1LbbthmPIuJsd07rfGxELBUw.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 1259720,
+       "bytes": 84002
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-134459-01590-amv-6lsJfI85kYJnjiuJF0ibl00bmBqpqQ.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2416397,
+       "bytes": 158160
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "THE ROUTE",
+   "pieces": [
+    {
+     "type": "text2",
+     "left": "<p>The tour featured locations tied to the film, alongside longtime Hollywood landmarks that evoke the era. Highlights included Astro Burger and Lucy's El Adobe, both appearing in the film. The Cinerama Dome, Vista Theatre, and New Beverly Cinema connected the tour to the moviegoing culture and cinematic influences that shaped Tarantino’s films.</p>",
+     "right": "<p>Before boarding, guests received a branded brochure that previewed the tour route and introduced in-world details. Once aboard, guests were welcomed with ’70s-era snacks, branded sunglasses, and a Polaroid camera with film to capture moments from the tour. Our guides followed a custom script developed in collaboration with Starline Tours to bring the film’s world to life.</p>"
+    },
+    {
+     "type": "gallery",
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-140319-01783-amv-EeieMjKm2nh6GFmZDZ9ctYzqbvtaJz.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 1944570,
+       "bytes": 221542
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-134633-01610-amv-WuVSxdwat3PJrbB7JVzCpialXQqO1n.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3919136,
+       "bytes": 703518
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-140623-01852-amv-OLsFxneUnSGixCljHS7zinqKVTEy5q.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2332772,
+       "bytes": 200100
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-141638-02043-amv-s9lLpylpAnxn766Hobtcnd5oUfT18W.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2869022,
+       "bytes": 220272
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142108-02095-amv-8buntRfifJj9qqIkHmdd2dBwhmXXRg.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3161138,
+       "bytes": 217536
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-164603-02870-amv-euGhi8bouKXW1MkhbDbGgChqNL9rwW.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2983529,
+       "bytes": 215974
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-151317-02307-amv-71ph4A6BE2WwDDlzjPk16CzU8V1cJ5.webp",
+       "w": 1917,
+       "h": 1278,
+       "orig": 2160669,
+       "bytes": 327508
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-172420-02934-amv-QwpAGuokBX060hr8Fy9BLPc8OYOQlY.webp",
+       "w": 1793,
+       "h": 1195,
+       "orig": 2612999,
+       "bytes": 367350
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142627-02164-amv-kUMQ1ZH2THMKes1ntbFoLrn5Mh0k5J.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2771351,
+       "bytes": 295092
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "TIKI TAKEOVER",
+   "pieces": [
+    {
+     "type": "text",
+     "html": "<p>Guests got to experience one of the locations up close with a pit stop to The Lucky Tiki in West Hollywood during the afternoon tour. The Lucky Tiki stop began with Mai Tais at the welcome bar, giving guests a lively first taste of the experience. Inside, mirror decals, props, and in-period memorabilia added character to the experience. The patio extended the experience outdoors, with more memorabilia and props bringing the film’s world to life. Posters from films that inspired the movie, alongside other Quentin Tarantino titles, highlighted additional cinematic influences.</p>"
+    },
+    {
+     "type": "gallery",
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-163239-02709-amv-Pj24osSkNc6jBLwOLOwhCDq1L23bCg.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3534966,
+       "bytes": 407822
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-163649-02757-amv-NpItmsh1UFot7lDTqzLMn5RF17xb7i.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2874844,
+       "bytes": 214422
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-155939-02412-amv-eYPxgN2dA4d7EgAtu2B3zN7zFnyRCU.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3515185,
+       "bytes": 342896
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-160637-02503-amv-u8Mh5bG4xyDcAXsJrXIOyLxmdhbYOL.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3776826,
+       "bytes": 502650
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-162412-02679-amv-8rOZlXDxOB7eFzd35EcF3hS3BZzuCE.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3498111,
+       "bytes": 456338
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-160736-02520-amv-bxoxHd4NT3WnFNT3bOUYWzj9ViBwXr.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3847076,
+       "bytes": 500028
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-163449-02732-amv-UXCahOrHqxIYnzmssvZapc8R5ukfsa.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 1880600,
+       "bytes": 98270
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-161512-02619-amv-73OQcGoagiwqK5BnI1IsF33MMCatHP.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3932340,
+       "bytes": 552388
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-160924-02548-amv-PoutCba2C6b5Ay7MkusgfXxXYFRHet.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3423960,
+       "bytes": 336978
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "WATCH THE RECAP",
+   "pieces": [
+    {
+     "type": "video"
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "We partnered with Starline Tours to bring guests into the seedy Hollywood world of Cliff Booth through a custom mis-adventures bus tour that blended historical storytelling and unexpected surprises.",
+   "href": "/case-study/cliff-booth",
+   "month": "Nov",
+   "year": "2026",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-11-21T00:23:33.181Z"
+}
