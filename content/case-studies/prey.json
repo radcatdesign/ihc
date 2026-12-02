@@ -5,7 +5,7 @@
  "description": "IHC brought the eerie teaser poster of 20th Century Studios and Hulu’s film Prey to life for a fun interactive photo experience at San Diego Comic-Con and the Los Angeles World Premiere.",
  "noindex": false,
  "title": "Prey",
- "client": "20th Century Studios • Disney",
+ "client": "20th Century Studios • Hulu",
  "subtitle": "",
  "heroImage": {
   "src": "/images/660b6f6ebc7ef434f68e690e_65ea2bd35b905ab387314b95_case-studies-prey-general-main-image.jpg-2.avif",
@@ -175,5 +175,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-02T01:05:21.606Z"
 }
