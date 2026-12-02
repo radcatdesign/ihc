@@ -420,7 +420,7 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "We partnered with Starline Tours to bring guests into the seedy Hollywood world of Cliff Booth through a custom mis-adventures bus tour that blended historical storytelling and unexpected surprises.",
    "href": "/case-study/cliff-booth",
@@ -442,5 +442,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-11-21T00:23:33.181Z"
+ "updatedAt": "2026-12-02T03:47:53.415Z"
 }
