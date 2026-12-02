@@ -801,7 +801,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/6754a7a561f803b340b16307_gog-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:53:54.851Z",
    "category": "Film",
    "year": "2023",
    "month": "May",
@@ -812,7 +812,10 @@
     "Digital Strategy",
     "Event Production"
    ],
-   "awards": [],
+   "awards": [
+    "Ex Awards",
+    "Clio Shortlist"
+   ],
    "sections": 4
   },
   {
