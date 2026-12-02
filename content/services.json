@@ -1,0 +1,77 @@
+{
+ "_note": "The services offered in the builder's Add a service menu, even before any case study uses one. Case studies can still add new ones.",
+ "services": [
+  {
+   "name": "Community Management",
+   "slug": "community-management"
+  },
+  {
+   "name": "Content Production",
+   "slug": "content-production"
+  },
+  {
+   "name": "Creative Direction",
+   "slug": "creative-direction"
+  },
+  {
+   "name": "Creators",
+   "slug": "creators"
+  },
+  {
+   "name": "Custom Mailers",
+   "slug": "custom-mailers"
+  },
+  {
+   "name": "Development",
+   "slug": "development"
+  },
+  {
+   "name": "Digital Strategy",
+   "slug": "digital-strategy"
+  },
+  {
+   "name": "Environment Design",
+   "slug": "environment-design"
+  },
+  {
+   "name": "Event Production",
+   "slug": "event-production"
+  },
+  {
+   "name": "Experiential",
+   "slug": "experiential"
+  },
+  {
+   "name": "Fabrication",
+   "slug": "fabrication"
+  },
+  {
+   "name": "Guestlist",
+   "slug": "guestlist"
+  },
+  {
+   "name": "Marketing",
+   "slug": "marketing"
+  },
+  {
+   "name": "Media Stunt",
+   "slug": "media-stunt"
+  },
+  {
+   "name": "Narrative Development",
+   "slug": "narrative-development"
+  },
+  {
+   "name": "Set Design",
+   "slug": "set-design"
+  },
+  {
+   "name": "Talent Booking",
+   "slug": "talent-booking"
+  },
+  {
+   "name": "Technical Design",
+   "slug": "technical-design"
+  }
+ ]
+}

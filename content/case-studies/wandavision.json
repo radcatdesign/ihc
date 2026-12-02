@@ -25,10 +25,6 @@
  ],
  "services": [
   {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
-  {
    "name": "Custom Mailers",
    "slug": "custom-mailers"
   }

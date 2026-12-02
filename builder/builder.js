@@ -59,7 +59,7 @@ const session = {
 };
 
 // The builder's version. main is the live site (1.x); the next version is built on the next branch.
-const VERSION = '1.0.4';
+const VERSION = '1.0.5';
 
 function toast(msg, kind = '', ms = 4200) {
   const t = h('div', { class: 'toast ' + kind });
@@ -1424,6 +1424,7 @@ function heroCard(cs) {
           }),
           h('small', {}, 'Or paste a Vimeo link. An uploaded video wins if there are both.'), vimeo)),
       h('div', { class: 'field' }, h('span', {}, 'Bubbles over the hero'), statsBox,
+        h('span', { style: { marginTop: '8px' } }, 'Category'), categoryPicker(cs),
         h('span', { style: { marginTop: '8px' } }, 'Services'), tagPicker(cs, 'services', { noun: 'service' }),
         h('span', { style: { marginTop: '8px' } }, 'Awards'), tagPicker(cs, 'awards', { noun: 'award', example: 'Silver Clio' }),
         h('small', {}, 'Awards show as filled bubbles on the hero and the Work page, and the Work page can filter by them.'))));
@@ -1439,6 +1440,23 @@ function autoTitle(value, placeholder, label, onChange, cls) {
   requestAnimationFrame(grow);
   new ResizeObserver(grow).observe(el);
   return el;
+}
+
+// One category per project (Film, Television, Events...). Used by the homepage bubbles and the case study list.
+function categoryPicker(cs) {
+  const box = h('div', { class: 'chips', role: 'radiogroup', 'aria-label': 'Category' });
+  const home = cs.listing.home;
+  const draw = () => {
+    const cats = ((S.index && S.index.categories) || ['Events', 'Film', 'Lifestyle', 'Music', 'Television']).slice();
+    if (home.category && !cats.includes(home.category)) cats.push(home.category);
+    box.replaceChildren(...cats.map((c) => h('button', {
+      type: 'button', role: 'radio', 'aria-checked': String(c === home.category), class: 'chip' + (c === home.category ? ' is-on' : ''),
+      title: c === home.category ? 'Click again to clear' : '',
+      onclick: () => { home.category = c === home.category ? '' : c; draw(); commit({ redraw: false }); },
+    }, c)));
+  };
+  draw();
+  return box;
 }
 
 // Chips for a list of {name, slug}: services or awards. Known names come from content/index.json.
@@ -2266,11 +2284,7 @@ function openSettings() {
     h('label', { class: 'switch' }, h('span', {}, h('b', {}, 'Show a bubble on the homepage'), h('small', {}, 'It floats in the project field on the front page.')),
       h('input', { type: 'checkbox', checked: L.home.showHomepage, onchange: set((v) => { L.home.showHomepage = v; homeBits.hidden = !v; }) })),
     homeBits);
-  const cats = (S.index ? S.index.categories : ['Events', 'Film', 'Music', 'Television']).slice();
-  if (L.home.category && !cats.includes(L.home.category)) cats.push(L.home.category);
-  const cat = h('select', { class: 'select', onchange: set((v) => { L.home.category = v; }) }, h('option', { value: '' }, 'None'), cats.map((c) => h('option', { value: c, selected: c === L.home.category }, c)));
   homeBits.append(
-    h('label', { class: 'field' }, h('span', {}, 'Category'), cat),
     h('div', { class: 'row' },
       h('div', { class: 'field' }, h('span', {}, 'Bubble photo'), mediaSlot({ get: () => (L.home.image ? { src: L.home.image } : null), set: (m) => { L.home.image = m ? m.src : ''; }, kind: 'bubble', label: 'Drop a photo', note: 'Square-ish crops best' })),
       h('div', { class: 'field' }, h('span', {}, 'Hover clip'), mediaSlot({ get: () => (L.home.gif ? { src: L.home.gif } : null), set: (m) => { L.home.gif = m ? m.src : ''; }, kind: 'gif', raw: true, accept: 'image/gif,image/webp', label: 'Drop a GIF or animated WebP', note: 'Plays when someone hovers the bubble' }))),

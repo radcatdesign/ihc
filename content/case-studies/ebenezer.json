@@ -33,10 +33,6 @@
  ],
  "services": [
   {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
-  {
    "name": "Creative Direction",
    "slug": "creative-direction"
   },
@@ -53,8 +49,8 @@
    "slug": "environment-design"
   },
   {
-   "name": "Fabrication Production",
-   "slug": "fabrication-production"
+   "name": "Fabrication",
+   "slug": "fabrication"
   },
   {
    "name": "Marketing",

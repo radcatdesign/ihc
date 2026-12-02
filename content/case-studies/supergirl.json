@@ -16,12 +16,8 @@
  "stats": [],
  "services": [
   {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
-  {
-   "name": "Influencer Guestlist",
-   "slug": "influencer-guestlist"
+   "name": "Guestlist",
+   "slug": "guestlist"
   },
   {
    "name": "Event Production",

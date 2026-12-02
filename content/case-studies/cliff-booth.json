@@ -27,8 +27,8 @@
  ],
  "services": [
   {
-   "name": "Fabrication Production",
-   "slug": "fabrication-production"
+   "name": "Fabrication",
+   "slug": "fabrication"
   },
   {
    "name": "Narrative Development",

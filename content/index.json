@@ -39,7 +39,7 @@
     "Creative Direction",
     "Event Production",
     "Environment Design",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 2
@@ -80,7 +80,6 @@
    "services": [
     "Digital Strategy",
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -120,12 +119,11 @@
    "year": "2026",
    "month": "Aug",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Development",
     "Digital Strategy",
     "Event Production",
-    "Influencer Guestlist",
+    "Guestlist",
     "Talent Booking",
     "Technical Design",
     "Content Production",
@@ -150,7 +148,7 @@
     "Development",
     "Event Production",
     "Content Production",
-    "Influencer Guestlist",
+    "Guestlist",
     "Digital Strategy"
    ],
    "awards": [],
@@ -190,7 +188,6 @@
    "month": "Jul",
    "services": [
     "Event Production",
-    "Creative Concept",
     "Creative Direction",
     "Content Production"
    ],
@@ -212,7 +209,6 @@
    "year": "2018",
    "month": "Mar",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Talent Booking",
@@ -235,7 +231,6 @@
    "year": "2021",
    "month": "Jun",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -255,7 +250,6 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production",
     "Environment Design"
@@ -277,7 +271,7 @@
    "month": "Aug",
    "services": [
     "Content Production",
-    "Influencer Guestlist",
+    "Guestlist",
     "Creative Direction",
     "Event Production"
    ],
@@ -317,7 +311,7 @@
    "month": "Jun",
    "services": [
     "Creative Direction",
-    "Fabrication Production",
+    "Fabrication",
     "Event Production"
    ],
    "awards": [],
@@ -337,7 +331,6 @@
    "month": "Mar",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy"
    ],
@@ -359,8 +352,8 @@
    "services": [
     "Creative Direction",
     "Event Production",
-    "Fabrication Production",
-    "Influencer Guestlist"
+    "Fabrication",
+    "Guestlist"
    ],
    "awards": [],
    "sections": 2
@@ -378,7 +371,7 @@
    "year": "2026",
    "month": "Nov",
    "services": [
-    "Fabrication Production",
+    "Fabrication",
     "Narrative Development",
     "Creative Direction"
    ],
@@ -399,7 +392,6 @@
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy"
    ],
@@ -420,10 +412,9 @@
    "month": "Oct",
    "services": [
     "Creative Direction",
-    "Creative Concept",
     "Development",
     "Environment Design",
-    "Fabrication Production",
+    "Fabrication",
     "Narrative Development",
     "Technical Design"
    ],
@@ -488,7 +479,7 @@
     "Content Production",
     "Event Production",
     "Talent Booking",
-    "Influencer Guestlist",
+    "Guestlist",
     "Digital Strategy",
     "Marketing"
    ],
@@ -508,7 +499,6 @@
    "year": "2025",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Custom Mailers"
@@ -530,7 +520,6 @@
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -569,11 +558,10 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Fabrication Production"
+    "Fabrication"
    ],
    "awards": [],
    "sections": 4
@@ -591,12 +579,11 @@
    "year": "2026",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Development",
     "Digital Strategy",
     "Environment Design",
-    "Fabrication Production",
+    "Fabrication",
     "Marketing",
     "Narrative Development",
     "Creators"
@@ -621,10 +608,9 @@
    "month": "",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Creators",
-    "Fabrication Production",
+    "Fabrication",
     "Narrative Development"
    ],
    "awards": [],
@@ -648,7 +634,7 @@
     "Event Production",
     "Content Production",
     "Talent Booking",
-    "Influencer Guestlist",
+    "Guestlist",
     "Digital Strategy"
    ],
    "awards": [],
@@ -671,7 +657,7 @@
     "Development",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist",
+    "Guestlist",
     "Digital Strategy"
    ],
    "awards": [],
@@ -691,7 +677,6 @@
    "month": "Oct",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -710,7 +695,6 @@
    "year": "2025",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Content Production"
    ],
    "awards": [],
@@ -766,7 +750,6 @@
    "year": "2022",
    "month": "May",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -790,7 +773,7 @@
     "Development",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 6
@@ -809,7 +792,6 @@
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Event Production"
@@ -835,7 +817,7 @@
    "services": [
     "Creative Direction",
     "Event Production",
-    "Fabrication Production"
+    "Fabrication"
    ],
    "awards": [
     "Ex Awards"
@@ -862,6 +844,26 @@
    "sections": 3
   },
   {
+   "slug": "haunted-mansion",
+   "title": "Haunted Mansion",
+   "client": "Disney",
+   "listed": false,
+   "homepage": false,
+   "noindex": true,
+   "thumb": "",
+   "updatedAt": "2026-12-02T16:01:56.000Z",
+   "category": "Film",
+   "year": "2023",
+   "month": "Aug",
+   "services": [
+    "Creative Direction",
+    "Environment Design",
+    "Event Production"
+   ],
+   "awards": [],
+   "sections": 1
+  },
+  {
    "slug": "heart-of-the-beast",
    "title": "Heart of the Beast",
    "client": "Paramount Pictures",
@@ -877,7 +879,7 @@
     "Digital Strategy",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 4
@@ -917,7 +919,6 @@
    "month": "Nov",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -938,7 +939,7 @@
    "services": [
     "Creative Direction",
     "Content Production",
-    "Fabrication Production",
+    "Fabrication",
     "Technical Design"
    ],
    "awards": [],
@@ -957,12 +958,11 @@
    "year": "2024",
    "month": "Oct",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production",
     "Talent Booking",
     "Digital Strategy",
-    "Influencer Guestlist",
+    "Guestlist",
     "Community Management"
    ],
    "awards": [],
@@ -981,7 +981,6 @@
    "year": "2023",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Marketing"
@@ -1036,7 +1035,6 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Event Production"
@@ -1080,8 +1078,7 @@
    "services": [
     "Content Production",
     "Creative Direction",
-    "Event Production",
-    "Creative Concept"
+    "Event Production"
    ],
    "awards": [],
    "sections": 5
@@ -1100,7 +1097,6 @@
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1120,12 +1116,11 @@
    "year": "2026",
    "month": "Apr",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Fabrication Production",
-    "Influencer Guestlist",
+    "Fabrication",
+    "Guestlist",
     "Creators"
    ],
    "awards": [],
@@ -1146,7 +1141,7 @@
    "services": [
     "Environment Design",
     "Event Production",
-    "Fabrication Production",
+    "Fabrication",
     "Creative Direction"
    ],
    "awards": [],
@@ -1166,7 +1161,6 @@
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1186,7 +1180,6 @@
    "year": "2026",
    "month": "Sep",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Creators",
     "Event Production",
@@ -1211,7 +1204,7 @@
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 4
@@ -1229,7 +1222,6 @@
    "year": "2022",
    "month": "May",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1249,8 +1241,7 @@
    "year": "2021",
    "month": "Mar",
    "services": [
-    "Content Production",
-    "Creative Concept"
+    "Content Production"
    ],
    "awards": [],
    "sections": 6
@@ -1270,7 +1261,7 @@
    "services": [
     "Creative Direction",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 4
@@ -1288,7 +1279,6 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Content Production",
     "Event Production"
@@ -1310,7 +1300,6 @@
    "month": "",
    "services": [
     "Event Production",
-    "Creative Concept",
     "Creative Direction",
     "Content Production",
     "Environment Design",
@@ -1334,7 +1323,6 @@
    "year": "2018",
    "month": "Nov",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1355,7 +1343,6 @@
    "month": "Aug",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1376,7 +1363,6 @@
    "month": "Jul",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1457,7 +1443,6 @@
    "month": "Jul",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -1497,10 +1482,9 @@
    "year": "2026",
    "month": "Oct",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Set Design",
-    "Fabrication Production"
+    "Fabrication"
    ],
    "awards": [],
    "sections": 5
@@ -1519,7 +1503,6 @@
    "month": "Feb",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Marketing"
@@ -1540,8 +1523,7 @@
    "year": "2025",
    "month": "Dec",
    "services": [
-    "Creative Concept",
-    "Influencer Guestlist",
+    "Guestlist",
     "Event Production",
     "Talent Booking"
    ],
@@ -1563,7 +1545,7 @@
    "services": [
     "Creative Direction",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 3
@@ -1584,7 +1566,7 @@
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 1
@@ -1641,7 +1623,6 @@
    "year": "2023",
    "month": "Nov",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Technical Design",
@@ -1706,7 +1687,6 @@
    "month": "Jul",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1727,7 +1707,6 @@
    "month": "Oct",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1766,11 +1745,10 @@
    "year": "2023",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 4
@@ -1788,7 +1766,6 @@
    "year": "2023",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Narrative Development",
     "Content Production",
@@ -1810,7 +1787,6 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Development",
@@ -1848,7 +1824,6 @@
    "year": "2022",
    "month": "Nov",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1868,7 +1843,6 @@
    "year": "2022",
    "month": "Jan",
    "services": [
-    "Creative Concept",
     "Custom Mailers"
    ],
    "awards": [],
@@ -1890,7 +1864,6 @@
     "Creative Direction",
     "Content Production",
     "Talent Booking",
-    "Creative Concept",
     "Digital Strategy"
    ],
    "awards": [],
@@ -1928,7 +1901,6 @@
    "year": "2021",
    "month": "Dec",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Content Production"
    ],
@@ -1967,7 +1939,6 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Custom Mailers",
     "Digital Strategy"
@@ -1984,10 +1955,6 @@
   {
    "name": "Content Production",
    "slug": "content-production"
-  },
-  {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
   },
   {
    "name": "Creative Direction",
@@ -2018,16 +1985,24 @@
    "slug": "event-production"
   },
   {
-   "name": "Fabrication Production",
-   "slug": "fabrication-production"
+   "name": "Experiential",
+   "slug": "experiential"
   },
   {
-   "name": "Influencer Guestlist",
-   "slug": "influencer-guestlist"
+   "name": "Fabrication",
+   "slug": "fabrication"
+  },
+  {
+   "name": "Guestlist",
+   "slug": "guestlist"
   },
   {
    "name": "Marketing",
    "slug": "marketing"
+  },
+  {
+   "name": "Media Stunt",
+   "slug": "media-stunt"
   },
   {
    "name": "Narrative Development",
