@@ -5,7 +5,7 @@
  "description": "",
  "noindex": false,
  "title": "Dream Productions",
- "client": "Disney",
+ "client": "Pixar",
  "subtitle": "",
  "heroImage": {
   "src": "/images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-2000.jpeg",
@@ -255,5 +255,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-02T01:05:38.165Z"
 }
