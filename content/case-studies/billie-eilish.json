@@ -35,10 +35,6 @@
    "slug": "event-production"
   },
   {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
-  {
    "name": "Creative Direction",
    "slug": "creative-direction"
   },
@@ -483,5 +479,12 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [
+  {
+   "name": "Reggie Awards",
+   "slug": "reggie-awards"
+  }
+ ],
+ "updatedAt": "2026-12-02T02:08:47.094Z"
 }

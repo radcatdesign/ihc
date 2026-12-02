@@ -5,7 +5,7 @@
  "description": "To celebrate the debut of WandaVision, Marvel Studios’ first live-action TV series, IHC conceptualized a custom at-home viewing kit.",
  "noindex": false,
  "title": "Wandavision",
- "client": "Disney, Marvel Studios",
+ "client": "Marvel Studios",
  "subtitle": "",
  "heroImage": {
   "src": "/images/660b6f6fd445f22b8332c639_65ea2e9024b8a233d1ae352c_3833a8e0-802f-11eb-9ff7-e80de734bed5.cf-p-2000.avif",
@@ -24,10 +24,6 @@
   }
  ],
  "services": [
-  {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
   {
    "name": "Custom Mailers",
    "slug": "custom-mailers"
@@ -112,5 +108,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-02T01:07:36.552Z"
 }

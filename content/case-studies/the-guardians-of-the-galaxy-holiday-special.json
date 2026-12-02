@@ -5,7 +5,7 @@
  "description": "To celebrate Marvel Studios’ Guardians of the Galaxy Holiday Special Presentation on Disney+, IHC produced an immersive pre-screening event and curated a jam-packed influencer and VIP guestlist",
  "noindex": false,
  "title": "The Guardians of The Galaxy Holiday Special",
- "client": "Disney • Marvel Studios",
+ "client": "Marvel Studios",
  "subtitle": "",
  "heroImage": {
   "src": "/images/660b6f719f800c74265aae74_65ea2ed1f0a4ffa3be15e406_image-1-case-studies-gotg-holiday-special-general-main-gallery-pom-sean.avif",
@@ -275,5 +275,7 @@
    "awardLogo2": "/images/66844693cee03156b6a40fcf_clio.avif",
    "video": "<div class=\"q-video w-video w-embed\" style=\"padding-top:56.25%\"><iframe allow=\"autoplay; fullscreen; encrypted-media; picture-in-picture;\" allowfullscreen=\"true\" class=\"embedly-embed\" frameborder=\"0\" height=\"1080\" scrolling=\"no\" src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F788121965%3Fapp_id%3D122963&amp;dntp=1&amp;display_name=Vimeo&amp;url=https%3A%2F%2Fvimeo.com%2F788121965&amp;image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1584896688-18723de574bd2ba7d0f2bbf887ea78b3fac04ed9446e4b720ac9d294f0895b47-d_1280&amp;key=96f1f04c5f4143bcb0f2e68c87d65feb&amp;type=text%2Fhtml&amp;schema=vimeo\" title=\"Vimeo embed\" width=\"1920\"></iframe></div>"
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-02T01:07:14.933Z"
 }

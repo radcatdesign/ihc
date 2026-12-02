@@ -33,10 +33,6 @@
  ],
  "services": [
   {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
-  {
    "name": "Content Production",
    "slug": "content-production"
   }

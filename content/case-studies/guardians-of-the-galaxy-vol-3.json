@@ -37,10 +37,6 @@
    "slug": "content-production"
   },
   {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
-  {
    "name": "Creative Direction",
    "slug": "creative-direction"
   },
@@ -317,5 +313,16 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [
+  {
+   "name": "Ex Awards",
+   "slug": "ex-awards"
+  },
+  {
+   "name": "Clio Shortlist",
+   "slug": "clio-shortlist"
+  }
+ ],
+ "updatedAt": "2026-12-02T02:07:44.090Z"
 }

@@ -5,7 +5,7 @@
  "description": "",
  "noindex": false,
  "title": "Indiana Jones and the Dial of Destiny",
- "client": "Disney",
+ "client": "Lucasfilm",
  "subtitle": "",
  "heroImage": {
   "src": "/images/6a75034bb99ad6e286fea35a_Review_IndianaJonesDialofDestiny.jpg",
@@ -20,10 +20,6 @@
   }
  ],
  "services": [
-  {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
   {
    "name": "Creative Direction",
    "slug": "creative-direction"
@@ -112,5 +108,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-02T01:06:34.351Z"
 }

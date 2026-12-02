@@ -37,8 +37,8 @@
    "slug": "event-production"
   },
   {
-   "name": "Fabrication Production",
-   "slug": "fabrication-production"
+   "name": "Fabrication",
+   "slug": "fabrication"
   }
  ],
  "headline": "\"I saw this on TikTok and I drove 45 minutes to see it!\" - Attendee",
@@ -209,5 +209,12 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [
+  {
+   "name": "Ex Awards",
+   "slug": "ex-awards"
+  }
+ ],
+ "updatedAt": "2026-12-02T01:52:16.143Z"
 }

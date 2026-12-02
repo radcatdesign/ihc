@@ -16,10 +16,6 @@
  "stats": [],
  "services": [
   {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
-  {
    "name": "Creative Direction",
    "slug": "creative-direction"
   },
@@ -32,8 +28,8 @@
    "slug": "event-production"
   },
   {
-   "name": "Influencer Guestlist",
-   "slug": "influencer-guestlist"
+   "name": "Guestlist",
+   "slug": "guestlist"
   }
  ],
  "headline": "“Mister Softee might have some competition in these New York Streets tonight.” - @CRSone",

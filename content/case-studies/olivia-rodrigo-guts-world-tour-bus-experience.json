@@ -5,7 +5,7 @@
  "description": "",
  "noindex": false,
  "title": "Olivia Rodrigo: GUTS World Tour",
- "client": "Interscope • Geffen Records",
+ "client": "Geffen Records",
  "subtitle": "Bus Experience",
  "heroImage": {
   "src": "/images/6752e25c4cc305ab69f886e6_olivia_buscreative-09.webp",
@@ -28,10 +28,6 @@
   }
  ],
  "services": [
-  {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
   {
    "name": "Creative Direction",
    "slug": "creative-direction"
@@ -374,5 +370,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-02T01:11:20.951Z"
 }

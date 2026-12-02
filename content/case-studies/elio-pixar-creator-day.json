@@ -5,7 +5,7 @@
  "description": "",
  "noindex": false,
  "title": "Elio",
- "client": "Disney • Pixar",
+ "client": "Pixar",
  "subtitle": "Creator Day",
  "heroImage": {
   "src": "/images/6a0502f5eb7942ccefb0743b_IMG_5208-p-2000.jpg",
@@ -45,8 +45,8 @@
    "slug": "event-production"
   },
   {
-   "name": "Influencer Guestlist",
-   "slug": "influencer-guestlist"
+   "name": "Guestlist",
+   "slug": "guestlist"
   },
   {
    "name": "Digital Strategy",
@@ -242,5 +242,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-02T01:11:06.274Z"
 }

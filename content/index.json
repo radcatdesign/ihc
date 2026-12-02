@@ -39,7 +39,7 @@
     "Creative Direction",
     "Event Production",
     "Environment Design",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 2
@@ -80,7 +80,6 @@
    "services": [
     "Digital Strategy",
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -120,12 +119,11 @@
    "year": "2026",
    "month": "Aug",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Development",
     "Digital Strategy",
     "Event Production",
-    "Influencer Guestlist",
+    "Guestlist",
     "Talent Booking",
     "Technical Design",
     "Content Production",
@@ -150,7 +148,7 @@
     "Development",
     "Event Production",
     "Content Production",
-    "Influencer Guestlist",
+    "Guestlist",
     "Digital Strategy"
    ],
    "awards": [],
@@ -184,17 +182,18 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/660b6f6afb0a396cb2164cfc_65daf5b421dd9c336d38d605_photo-jul-29-2-56-41-pm-1800x-201-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T02:08:47.094Z",
    "category": "Music",
    "year": "2021",
    "month": "Jul",
    "services": [
     "Event Production",
-    "Creative Concept",
     "Creative Direction",
     "Content Production"
    ],
-   "awards": [],
+   "awards": [
+    "Reggie Awards"
+   ],
    "sections": 6
   },
   {
@@ -210,7 +209,6 @@
    "year": "2018",
    "month": "Mar",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Talent Booking",
@@ -233,7 +231,6 @@
    "year": "2021",
    "month": "Jun",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -253,7 +250,6 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production",
     "Environment Design"
@@ -275,7 +271,7 @@
    "month": "Aug",
    "services": [
     "Content Production",
-    "Influencer Guestlist",
+    "Guestlist",
     "Creative Direction",
     "Event Production"
    ],
@@ -315,7 +311,7 @@
    "month": "Jun",
    "services": [
     "Creative Direction",
-    "Fabrication Production",
+    "Fabrication",
     "Event Production"
    ],
    "awards": [],
@@ -335,7 +331,6 @@
    "month": "Mar",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy"
    ],
@@ -357,8 +352,8 @@
    "services": [
     "Creative Direction",
     "Event Production",
-    "Fabrication Production",
-    "Influencer Guestlist"
+    "Fabrication",
+    "Guestlist"
    ],
    "awards": [],
    "sections": 2
@@ -367,16 +362,16 @@
    "slug": "cliff-booth",
    "title": "Cliff Booth",
    "client": "Netflix",
-   "listed": false,
+   "listed": true,
    "homepage": false,
    "noindex": false,
    "thumb": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142712-02184-amv-PUqNTEUh7zIHxKpaptaVLfBcqA5cte.webp",
-   "updatedAt": "2026-11-21T00:23:33.181Z",
+   "updatedAt": "2026-12-02T03:51:43.976Z",
    "category": "",
    "year": "2026",
    "month": "Nov",
    "services": [
-    "Fabrication Production",
+    "Fabrication",
     "Narrative Development",
     "Creative Direction"
    ],
@@ -397,7 +392,6 @@
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy"
    ],
@@ -418,10 +412,9 @@
    "month": "Oct",
    "services": [
     "Creative Direction",
-    "Creative Concept",
     "Development",
     "Environment Design",
-    "Fabrication Production",
+    "Fabrication",
     "Narrative Development",
     "Technical Design"
    ],
@@ -486,7 +479,7 @@
     "Content Production",
     "Event Production",
     "Talent Booking",
-    "Influencer Guestlist",
+    "Guestlist",
     "Digital Strategy",
     "Marketing"
    ],
@@ -506,7 +499,6 @@
    "year": "2025",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Custom Mailers"
@@ -528,7 +520,6 @@
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -537,12 +528,12 @@
   {
    "slug": "dream-productions",
    "title": "Dream Productions",
-   "client": "Disney",
+   "client": "Pixar",
    "listed": true,
    "homepage": true,
    "noindex": false,
    "thumb": "/images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:05:38.165Z",
    "category": "Television",
    "year": "",
    "month": "",
@@ -567,11 +558,10 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Fabrication Production"
+    "Fabrication"
    ],
    "awards": [],
    "sections": 4
@@ -589,12 +579,11 @@
    "year": "2026",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Development",
     "Digital Strategy",
     "Environment Design",
-    "Fabrication Production",
+    "Fabrication",
     "Marketing",
     "Narrative Development",
     "Creators"
@@ -619,10 +608,9 @@
    "month": "",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Creators",
-    "Fabrication Production",
+    "Fabrication",
     "Narrative Development"
    ],
    "awards": [],
@@ -646,7 +634,7 @@
     "Event Production",
     "Content Production",
     "Talent Booking",
-    "Influencer Guestlist",
+    "Guestlist",
     "Digital Strategy"
    ],
    "awards": [],
@@ -655,12 +643,12 @@
   {
    "slug": "elio-pixar-creator-day",
    "title": "Elio",
-   "client": "Disney • Pixar",
+   "client": "Pixar",
    "listed": true,
    "homepage": true,
    "noindex": false,
    "thumb": "/images/6a0502f5eb7942ccefb0743b_IMG_5208-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:11:06.274Z",
    "category": "Film",
    "year": "2025",
    "month": "May",
@@ -669,7 +657,7 @@
     "Development",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist",
+    "Guestlist",
     "Digital Strategy"
    ],
    "awards": [],
@@ -689,7 +677,6 @@
    "month": "Oct",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -708,7 +695,6 @@
    "year": "2025",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Content Production"
    ],
    "awards": [],
@@ -764,7 +750,6 @@
    "year": "2022",
    "month": "May",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -788,7 +773,7 @@
     "Development",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 6
@@ -801,18 +786,20 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/6754a7a561f803b340b16307_gog-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T02:07:44.090Z",
    "category": "Film",
    "year": "2023",
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Event Production"
    ],
-   "awards": [],
+   "awards": [
+    "Ex Awards",
+    "Clio Shortlist"
+   ],
    "sections": 4
   },
   {
@@ -823,16 +810,18 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/69fa4bc47f4b19095b505fb9_YASI7589-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:52:16.143Z",
    "category": "Music",
    "year": "",
    "month": "",
    "services": [
     "Creative Direction",
     "Event Production",
-    "Fabrication Production"
+    "Fabrication"
    ],
-   "awards": [],
+   "awards": [
+    "Ex Awards"
+   ],
    "sections": 3
   },
   {
@@ -855,6 +844,26 @@
    "sections": 3
   },
   {
+   "slug": "haunted-mansion",
+   "title": "Haunted Mansion",
+   "client": "Disney",
+   "listed": false,
+   "homepage": false,
+   "noindex": true,
+   "thumb": "",
+   "updatedAt": "2026-12-02T16:01:56.000Z",
+   "category": "Film",
+   "year": "2023",
+   "month": "Aug",
+   "services": [
+    "Creative Direction",
+    "Environment Design",
+    "Event Production"
+   ],
+   "awards": [],
+   "sections": 1
+  },
+  {
    "slug": "heart-of-the-beast",
    "title": "Heart of the Beast",
    "client": "Paramount Pictures",
@@ -870,7 +879,7 @@
     "Digital Strategy",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 4
@@ -910,7 +919,6 @@
    "month": "Nov",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -931,7 +939,7 @@
    "services": [
     "Creative Direction",
     "Content Production",
-    "Fabrication Production",
+    "Fabrication",
     "Technical Design"
    ],
    "awards": [],
@@ -950,12 +958,11 @@
    "year": "2024",
    "month": "Oct",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production",
     "Talent Booking",
     "Digital Strategy",
-    "Influencer Guestlist",
+    "Guestlist",
     "Community Management"
    ],
    "awards": [],
@@ -964,17 +971,16 @@
   {
    "slug": "indiana-jones-influencer-campaign",
    "title": "Indiana Jones and the Dial of Destiny",
-   "client": "Disney",
+   "client": "Lucasfilm",
    "listed": true,
    "homepage": false,
    "noindex": false,
    "thumb": "/images/6a75034bb99ad6e286fea35a_Review_IndianaJonesDialofDestiny-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:06:34.351Z",
    "category": "Film",
    "year": "2023",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Marketing"
@@ -1029,7 +1035,6 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Event Production"
@@ -1073,8 +1078,7 @@
    "services": [
     "Content Production",
     "Creative Direction",
-    "Event Production",
-    "Creative Concept"
+    "Event Production"
    ],
    "awards": [],
    "sections": 5
@@ -1093,7 +1097,6 @@
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1113,12 +1116,11 @@
    "year": "2026",
    "month": "Apr",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Fabrication Production",
-    "Influencer Guestlist",
+    "Fabrication",
+    "Guestlist",
     "Creators"
    ],
    "awards": [],
@@ -1139,7 +1141,7 @@
    "services": [
     "Environment Design",
     "Event Production",
-    "Fabrication Production",
+    "Fabrication",
     "Creative Direction"
    ],
    "awards": [],
@@ -1159,7 +1161,6 @@
    "month": "May",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1179,7 +1180,6 @@
    "year": "2026",
    "month": "Sep",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Creators",
     "Event Production",
@@ -1204,7 +1204,7 @@
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 4
@@ -1222,7 +1222,6 @@
    "year": "2022",
    "month": "May",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1242,8 +1241,7 @@
    "year": "2021",
    "month": "Mar",
    "services": [
-    "Content Production",
-    "Creative Concept"
+    "Content Production"
    ],
    "awards": [],
    "sections": 6
@@ -1263,7 +1261,7 @@
    "services": [
     "Creative Direction",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 4
@@ -1271,17 +1269,16 @@
   {
    "slug": "olivia-rodrigo-guts-world-tour-bus-experience",
    "title": "Olivia Rodrigo: GUTS World Tour",
-   "client": "Interscope • Geffen Records",
+   "client": "Geffen Records",
    "listed": true,
    "homepage": true,
    "noindex": false,
    "thumb": "/images/6752e25c4cc305ab69f886e6_olivia_buscreative-09-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:11:20.951Z",
    "category": "Music",
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Content Production",
     "Event Production"
@@ -1303,7 +1300,6 @@
    "month": "",
    "services": [
     "Event Production",
-    "Creative Concept",
     "Creative Direction",
     "Content Production",
     "Environment Design",
@@ -1327,7 +1323,6 @@
    "year": "2018",
    "month": "Nov",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1337,18 +1332,17 @@
   {
    "slug": "prey",
    "title": "Prey",
-   "client": "20th Century Studios • Disney",
+   "client": "20th Century Studios • Hulu",
    "listed": true,
    "homepage": false,
    "noindex": false,
    "thumb": "/images/660b6f6ebc7ef434f68e690e_65ea2bd35b905ab387314b95_case-studies-prey-general-main-image.jpg-2-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:05:21.606Z",
    "category": "Events",
    "year": "2022",
    "month": "Aug",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1369,7 +1363,6 @@
    "month": "Jul",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1450,7 +1443,6 @@
    "month": "Jul",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction"
    ],
    "awards": [],
@@ -1490,10 +1482,9 @@
    "year": "2026",
    "month": "Oct",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Set Design",
-    "Fabrication Production"
+    "Fabrication"
    ],
    "awards": [],
    "sections": 5
@@ -1512,7 +1503,6 @@
    "month": "Feb",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Digital Strategy",
     "Marketing"
@@ -1533,8 +1523,7 @@
    "year": "2025",
    "month": "Dec",
    "services": [
-    "Creative Concept",
-    "Influencer Guestlist",
+    "Guestlist",
     "Event Production",
     "Talent Booking"
    ],
@@ -1544,19 +1533,19 @@
   {
    "slug": "the-flaming-lips",
    "title": "The Flaming Lips",
-   "client": "Warner Bros. Records • Beats By Dre",
+   "client": "Beats By Dre • Warner Bros. Records",
    "listed": true,
    "homepage": false,
    "noindex": false,
    "thumb": "/images/660b6f6ecfe490c443a8db30_65ea2d9d12327bd43d74b211_1-15995244_999478823517275_4846020637321864392_o-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:11:57.899Z",
    "category": "Music",
    "year": "2017",
    "month": "Jan",
    "services": [
     "Creative Direction",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 3
@@ -1577,7 +1566,7 @@
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 1
@@ -1585,12 +1574,12 @@
   {
    "slug": "the-guardians-of-the-galaxy-holiday-special",
    "title": "The Guardians of The Galaxy Holiday Special",
-   "client": "Disney • Marvel Studios",
+   "client": "Marvel Studios",
    "listed": true,
    "homepage": false,
    "noindex": false,
    "thumb": "/images/660b6f719f800c74265aae74_65ea2ed1f0a4ffa3be15e406_image-1-case-studies-gotg-holiday-special-general-main-gallery-pom-sean-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:07:14.933Z",
    "category": "Film",
    "year": "2022",
    "month": "Dec",
@@ -1634,7 +1623,6 @@
    "year": "2023",
    "month": "Nov",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Technical Design",
@@ -1699,7 +1687,6 @@
    "month": "Jul",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1720,7 +1707,6 @@
    "month": "Oct",
    "services": [
     "Content Production",
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1759,11 +1745,10 @@
    "year": "2023",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Event Production",
-    "Influencer Guestlist"
+    "Guestlist"
    ],
    "awards": [],
    "sections": 4
@@ -1781,7 +1766,6 @@
    "year": "2023",
    "month": "Jul",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Narrative Development",
     "Content Production",
@@ -1803,7 +1787,6 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Environment Design",
     "Development",
@@ -1841,7 +1824,6 @@
    "year": "2022",
    "month": "Nov",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Event Production"
    ],
@@ -1851,17 +1833,16 @@
   {
    "slug": "wandavision",
    "title": "Wandavision",
-   "client": "Disney, Marvel Studios",
+   "client": "Marvel Studios",
    "listed": true,
    "homepage": false,
    "noindex": false,
    "thumb": "/images/660b6f6fd445f22b8332c639_65ea2e9024b8a233d1ae352c_3833a8e0-802f-11eb-9ff7-e80de734bed5.cf-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:07:36.552Z",
    "category": "Film",
    "year": "2022",
    "month": "Jan",
    "services": [
-    "Creative Concept",
     "Custom Mailers"
    ],
    "awards": [],
@@ -1883,7 +1864,6 @@
     "Creative Direction",
     "Content Production",
     "Talent Booking",
-    "Creative Concept",
     "Digital Strategy"
    ],
    "awards": [],
@@ -1892,12 +1872,12 @@
   {
    "slug": "werewolf-by-night",
    "title": "Werewolf by Night",
-   "client": "Disney • Marvel Studios",
+   "client": "Marvel Studios",
    "listed": true,
    "homepage": false,
    "noindex": false,
    "thumb": "/images/660b6f6f0a4e24b200b22e40_65ea2ce273cf1e1664b346e1_case-studies-_-werewolf-by-night-_-general-_-hero-image-_-director-intro-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:07:49.848Z",
    "category": "Film",
    "year": "2022",
    "month": "Oct",
@@ -1921,7 +1901,6 @@
    "year": "2021",
    "month": "Dec",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Content Production"
    ],
@@ -1931,12 +1910,12 @@
   {
    "slug": "willow",
    "title": "Willow",
-   "client": "Disney • Lucasfilm",
+   "client": "Lucasfilm",
    "listed": true,
    "homepage": false,
    "noindex": false,
    "thumb": "/images/66c4816760fdfa68c09589bf_willow-s-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:06:47.174Z",
    "category": "Film",
    "year": "2022",
    "month": "Dec",
@@ -1960,7 +1939,6 @@
    "year": "",
    "month": "",
    "services": [
-    "Creative Concept",
     "Creative Direction",
     "Custom Mailers",
     "Digital Strategy"
@@ -1977,10 +1955,6 @@
   {
    "name": "Content Production",
    "slug": "content-production"
-  },
-  {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
   },
   {
    "name": "Creative Direction",
@@ -2011,16 +1985,24 @@
    "slug": "event-production"
   },
   {
-   "name": "Fabrication Production",
-   "slug": "fabrication-production"
+   "name": "Experiential",
+   "slug": "experiential"
   },
   {
-   "name": "Influencer Guestlist",
-   "slug": "influencer-guestlist"
+   "name": "Fabrication",
+   "slug": "fabrication"
+  },
+  {
+   "name": "Guestlist",
+   "slug": "guestlist"
   },
   {
    "name": "Marketing",
    "slug": "marketing"
+  },
+  {
+   "name": "Media Stunt",
+   "slug": "media-stunt"
   },
   {
    "name": "Narrative Development",
@@ -2047,6 +2029,14 @@
   {
    "name": "Clio Shortlist",
    "slug": "clio-shortlist"
+  },
+  {
+   "name": "Ex Awards",
+   "slug": "ex-awards"
+  },
+  {
+   "name": "Reggie Awards",
+   "slug": "reggie-awards"
   },
   {
    "name": "Silver Clio",

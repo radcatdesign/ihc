@@ -27,8 +27,8 @@
  ],
  "services": [
   {
-   "name": "Fabrication Production",
-   "slug": "fabrication-production"
+   "name": "Fabrication",
+   "slug": "fabrication"
   },
   {
    "name": "Narrative Development",
@@ -420,13 +420,17 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "We partnered with Starline Tours to bring guests into the seedy Hollywood world of Cliff Booth through a custom mis-adventures bus tour that blended historical storytelling and unexpected surprises.",
    "href": "/case-study/cliff-booth",
    "month": "Nov",
    "year": "2026",
-   "bg": null
+   "bg": {
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142712-02184-amv-OGTydgGUB2HPXNw6dwxSvmLwzfTe3H.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142712-02184-amv-OGTydgGUB2HPXNw6dwxSvmLwzfTe3H.webp",
+    "alt": ""
+   }
   },
   "home": {
    "showHomepage": false,
@@ -442,5 +446,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-11-21T00:23:33.181Z"
+ "updatedAt": "2026-12-02T03:51:43.976Z"
 }

@@ -33,10 +33,6 @@
  ],
  "services": [
   {
-   "name": "Creative Concept",
-   "slug": "creative-concept"
-  },
-  {
    "name": "Creative Direction",
    "slug": "creative-direction"
   },
@@ -53,8 +49,8 @@
    "slug": "digital-strategy"
   },
   {
-   "name": "Influencer Guestlist",
-   "slug": "influencer-guestlist"
+   "name": "Guestlist",
+   "slug": "guestlist"
   },
   {
    "name": "Community Management",

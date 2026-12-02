@@ -65,7 +65,11 @@ for (const f of fs.readdirSync(dir).sort((a, b) => (a.slice(0, -5) < b.slice(0, 
 }
 
 // content/index.json: the builder's list of case studies, services, awards and homepage categories.
+// The house list of services (content/services.json) is always offered, used or not.
 const services = new Map();
+try {
+  for (const s of JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'services.json'), 'utf8')).services || []) services.set(s.slug, s.name);
+} catch (e) { /* no house list */ }
 const awards = new Map();
 const categories = new Set();
 for (const d of all) {

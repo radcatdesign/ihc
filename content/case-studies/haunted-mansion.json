@@ -1,0 +1,76 @@
+{
+ "slug": "haunted-mansion",
+ "pageId": "e7b1daafa82521e63305c120",
+ "title": "Haunted Mansion",
+ "seoTitle": "Haunted Mansion",
+ "description": "",
+ "noindex": true,
+ "client": "Disney",
+ "subtitle": "",
+ "heroImage": null,
+ "heroVimeo": "",
+ "stats": [],
+ "services": [
+  {
+   "name": "Creative Direction",
+   "slug": "creative-direction"
+  },
+  {
+   "name": "Environment Design",
+   "slug": "environment-design"
+  },
+  {
+   "name": "Event Production",
+   "slug": "event-production"
+  }
+ ],
+ "awards": [],
+ "headline": "",
+ "intro": "",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "html": "",
+   "media": []
+  }
+ ],
+ "sections": [
+  {
+   "title": "The idea",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "",
+   "href": "/case-study/haunted-mansion",
+   "month": "Aug",
+   "year": "2023",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Film",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-02T16:01:56.000Z"
+}
