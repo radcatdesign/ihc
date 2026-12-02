@@ -209,5 +209,12 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [
+  {
+   "name": "Ex Awards",
+   "slug": "ex-awards"
+  }
+ ],
+ "updatedAt": "2026-12-02T01:52:16.143Z"
 }

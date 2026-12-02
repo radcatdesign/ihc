@@ -823,7 +823,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/69fa4bc47f4b19095b505fb9_YASI7589-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T01:52:16.143Z",
    "category": "Music",
    "year": "",
    "month": "",
@@ -832,7 +832,9 @@
     "Event Production",
     "Fabrication Production"
    ],
-   "awards": [],
+   "awards": [
+    "Ex Awards"
+   ],
    "sections": 3
   },
   {
@@ -2047,6 +2049,10 @@
   {
    "name": "Clio Shortlist",
    "slug": "clio-shortlist"
+  },
+  {
+   "name": "Ex Awards",
+   "slug": "ex-awards"
   },
   {
    "name": "Silver Clio",
