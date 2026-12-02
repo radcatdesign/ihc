@@ -49,8 +49,12 @@
    "media": [
     {
      "type": "image",
-     "src": "/images/6a175173876668f21ab5259f_pixar_DPdinner_photo-by-meghanmcneer_120-p-2000.avif",
-     "alt": ""
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/pixar-dpdinner-photo-by-meghanmcneer-181-01CEG0kJWqOTKr7UK7mPaTbMiTyF9W.webp",
+     "w": 2000,
+     "h": 3000,
+     "orig": 6172902,
+     "bytes": 272428
     },
     {
      "type": "image",
@@ -257,5 +261,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-02T01:05:38.165Z"
+ "updatedAt": "2026-12-02T23:53:50.815Z"
 }
