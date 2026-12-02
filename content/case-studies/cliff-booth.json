@@ -426,7 +426,11 @@
    "href": "/case-study/cliff-booth",
    "month": "Nov",
    "year": "2026",
-   "bg": null
+   "bg": {
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142712-02184-amv-OGTydgGUB2HPXNw6dwxSvmLwzfTe3H.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/cliff-booth/ihc-cliffbooth-hollywoodtour-2026-11-16-142712-02184-amv-OGTydgGUB2HPXNw6dwxSvmLwzfTe3H.webp",
+    "alt": ""
+   }
   },
   "home": {
    "showHomepage": false,
@@ -442,5 +446,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-02T03:47:53.415Z"
+ "updatedAt": "2026-12-02T03:51:43.976Z"
 }
