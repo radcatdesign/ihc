@@ -5,7 +5,7 @@
  "description": "IHC produced the Oczy Mlody record release party for The Flaming Lips, which doubled as Wayne Coyne’s birthday party.",
  "noindex": false,
  "title": "The Flaming Lips",
- "client": "Warner Bros. Records • Beats By Dre",
+ "client": "Beats By Dre • Warner Bros. Records",
  "subtitle": "",
  "heroImage": {
   "src": "/images/660b6f6ecfe490c443a8db30_65ea2d9d12327bd43d74b211_1-15995244_999478823517275_4846020637321864392_o.avif",
@@ -205,5 +205,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-02T01:11:57.899Z"
 }
