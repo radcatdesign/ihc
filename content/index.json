@@ -810,7 +810,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/69fa4bc47f4b19095b505fb9_YASI7589-t800.webp",
-   "updatedAt": "2026-12-02T01:52:16.143Z",
+   "updatedAt": "2026-12-03T01:12:06.930Z",
    "category": "Music",
    "year": "",
    "month": "",
@@ -820,7 +820,7 @@
     "Fabrication"
    ],
    "awards": [
-    "Ex Awards"
+    "Ex Awards Gold Finalist"
    ],
    "sections": 3
   },
@@ -2038,6 +2038,10 @@
   {
    "name": "Ex Awards",
    "slug": "ex-awards"
+  },
+  {
+   "name": "Ex Awards Gold Finalist",
+   "slug": "ex-awards-gold-finalist"
   },
   {
    "name": "Reggie Awards",
