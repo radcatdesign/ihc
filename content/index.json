@@ -1294,7 +1294,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/67531b71d92b7dc6ec8989b9_IMG_3273-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-03T01:10:57.332Z",
    "category": "Film",
    "year": "",
    "month": "",
@@ -1306,7 +1306,8 @@
     "Digital Strategy"
    ],
    "awards": [
-    "Clio Shortlist"
+    "Clio Shortlist",
+    "Ex Award Winner"
    ],
    "sections": 4
   },
@@ -2029,6 +2030,10 @@
   {
    "name": "Clio Shortlist",
    "slug": "clio-shortlist"
+  },
+  {
+   "name": "Ex Award Winner",
+   "slug": "ex-award-winner"
   },
   {
    "name": "Ex Awards",
