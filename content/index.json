@@ -810,7 +810,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/69fa4bc47f4b19095b505fb9_YASI7589-t800.webp",
-   "updatedAt": "2026-12-03T01:12:06.930Z",
+   "updatedAt": "2026-12-03T01:12:30.279Z",
    "category": "Music",
    "year": "",
    "month": "",
@@ -820,7 +820,8 @@
     "Fabrication"
    ],
    "awards": [
-    "Ex Awards Gold Finalist"
+    "Ex Awards Gold Finalist",
+    "Clio Music Gold"
    ],
    "sections": 3
   },
@@ -2026,6 +2027,10 @@
   {
    "name": "Bronze Clio",
    "slug": "bronze-clio"
+  },
+  {
+   "name": "Clio Music Gold",
+   "slug": "clio-music-gold"
   },
   {
    "name": "Clio Shortlist",
