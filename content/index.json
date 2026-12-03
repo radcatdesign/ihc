@@ -182,7 +182,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/660b6f6afb0a396cb2164cfc_65daf5b421dd9c336d38d605_photo-jul-29-2-56-41-pm-1800x-201-t800.webp",
-   "updatedAt": "2026-12-02T02:08:47.094Z",
+   "updatedAt": "2026-12-03T01:15:50.303Z",
    "category": "Music",
    "year": "2021",
    "month": "Jul",
@@ -192,7 +192,7 @@
     "Content Production"
    ],
    "awards": [
-    "Reggie Awards"
+    "Silver Reggie Award"
    ],
    "sections": 6
   },
@@ -2059,6 +2059,10 @@
   {
    "name": "Silver Clio",
    "slug": "silver-clio"
+  },
+  {
+   "name": "Silver Reggie Award",
+   "slug": "silver-reggie-award"
   }
  ],
  "categories": [
