@@ -317,7 +317,7 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "For two days in downtown Los Angeles, Paramount and Legendary hosted a press and creator junket from inside the world of Street Fighter.",
    "href": "/case-study/street-fighter",
@@ -345,6 +345,6 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-03T19:04:45.817Z",
+ "updatedAt": "2026-12-03T19:06:52.290Z",
  "awards": []
 }
