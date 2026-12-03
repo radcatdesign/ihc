@@ -13,7 +13,7 @@
       ]
     },
     {
-      "source": "/(builder|content|api)/(.*)",
+      "source": "/(builder|content|api|sweepstakes)/(.*)",
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
       ]
