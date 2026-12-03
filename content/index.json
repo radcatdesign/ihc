@@ -786,7 +786,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/6754a7a561f803b340b16307_gog-t800.webp",
-   "updatedAt": "2026-12-02T02:07:44.090Z",
+   "updatedAt": "2026-12-03T01:15:17.527Z",
    "category": "Film",
    "year": "2023",
    "month": "May",
@@ -797,8 +797,8 @@
     "Event Production"
    ],
    "awards": [
-    "Ex Awards",
-    "Clio Shortlist"
+    "Clio Shortlist",
+    "Ex Awards Winner"
    ],
    "sections": 4
   },
@@ -2047,6 +2047,10 @@
   {
    "name": "Ex Awards Gold Finalist",
    "slug": "ex-awards-gold-finalist"
+  },
+  {
+   "name": "Ex Awards Winner",
+   "slug": "ex-awards-winner"
   },
   {
    "name": "Reggie Awards",
