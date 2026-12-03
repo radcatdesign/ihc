@@ -488,13 +488,19 @@
    "title": "Radio Broadcast - Tune in",
    "pieces": [
     {
-     "type": "video"
+     "type": "video",
+     "vimeo": "1252522778",
+     "hash": "",
+     "w": 1280,
+     "h": 720,
+     "title": "Crystal Lake Radio Broadcast",
+     "thumb": "https://i.vimeocdn.com/video/2233695447-d5645a0392d4c779ac37c25a9a6c01b6a588ddc519a1463bdf02682a3228d91f-d_1280?region=us"
     }
    ]
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "IHC transformed a central footprint at New York Comic Con into a fully immersive recreation of Camp Crystal Lake.",
    "href": "/case-study/crystal-lake",
@@ -516,5 +522,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-03T18:55:28.226Z"
+ "updatedAt": "2026-12-03T21:47:14.211Z"
 }
