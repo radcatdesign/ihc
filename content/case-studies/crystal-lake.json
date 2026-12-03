@@ -83,15 +83,6 @@
     {
      "type": "image",
      "alt": "",
-     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc00605-tNg9g6sHIQ5GinklXxPM2avMJ2QiqB.webp",
-     "w": 2000,
-     "h": 1333,
-     "orig": 777021,
-     "bytes": 193726
-    },
-    {
-     "type": "image",
-     "alt": "",
      "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc00373-BTQGmLIJduiLzyRrHZsufySxBsX24W.webp",
      "w": 2000,
      "h": 1333,
@@ -517,5 +508,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-03T01:46:32.800Z"
+ "updatedAt": "2026-12-03T01:47:48.921Z"
 }
