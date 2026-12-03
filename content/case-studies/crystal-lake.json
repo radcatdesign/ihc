@@ -92,11 +92,11 @@
     {
      "type": "image",
      "alt": "",
-     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc01099-qaLG5MbO5zNgsrONnJNsFHas1XH8Fp.webp",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc00373-BTQGmLIJduiLzyRrHZsufySxBsX24W.webp",
      "w": 2000,
-     "h": 3000,
-     "orig": 58114291,
-     "bytes": 848008
+     "h": 1333,
+     "orig": 1239050,
+     "bytes": 456292
     },
     {
      "type": "image",
@@ -110,11 +110,11 @@
     {
      "type": "image",
      "alt": "",
-     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc01093-9iL46F2dFiWTlhJ5a1BxyHqzoM8DNT.webp",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc01093-HAEL52qhXaRBXrvRC9peHnUa7l4tnt.webp",
      "w": 2000,
-     "h": 3000,
+     "h": 2000,
      "orig": 66647412,
-     "bytes": 1105936
+     "bytes": 725344
     },
     {
      "type": "image",
@@ -135,7 +135,7 @@
      "bytes": 424378
     }
    ],
-   "html": "<p>IHC transformed a central footprint at New York Comic Con into a fully immersive recreation of <strong>Camp Crystal Lake</strong>&nbsp;- a weathered cabin exterior giving way to richly detailed forest and shed interiors, brought to life by live theatrical performances and capped by a climactic scare moment inside Jason’s shed.</p><p>The result: a dual-purpose activation that doubled as a fully realized guest experience and a strategic content engine, giving press and creators a dedicated environment to capture the talent walkthrough and the experience’s signature scare moment alike. A virtual queue let fans reserve a spot, driving <strong>15k+&nbsp;sign-ups</strong> across the four-day run and sending hundreds of groups through the full experience.</p>"
+   "html": "<p>IHC transformed a 20'x30' footprint at New York Comic Con into a fully immersive recreation of <strong>Camp Crystal Lake</strong>&nbsp;- a weathered cabin exterior giving way to richly detailed forest and shed interiors, brought to life by live theatrical performances and capped by a climactic scare moment inside Jason’s shed.</p><p>The result: a dual-purpose activation that doubled as a fully realized guest experience and a strategic content engine, giving press and creators a dedicated environment to capture the talent walkthrough and the experience’s signature scare moment alike. A virtual queue let fans reserve a spot, driving <strong>15k+&nbsp;sign-ups</strong> across the four-day run and sending hundreds of groups through the full experience.</p>"
   }
  ],
  "sections": [
@@ -144,7 +144,7 @@
    "pieces": [
     {
      "type": "text",
-     "html": "<p>A cabin facade jutted out from the walls to immerse guests into the world. A custom sign hung from a post at the line entrance, and a camp bulletin board had in-world easter eggs that guests could browse while they listened to excerpts from Radio Crystal Lake.&nbsp;The facade was covered in 360 key art, serving as a large scale photo moment.</p>"
+     "html": "<p>A cabin facade jutted out from the walls to immerse guests into the world. A recreation of the classic Crystal Lake sign hung from a post at the line entrance, and a camp bulletin board had in-world easter eggs that guests could browse while they listened to excerpts from Radio Crystal Lake.&nbsp;The facade was covered in 360 key art, serving as a large scale photo moment.</p>"
     },
     {
      "type": "gallery",
@@ -197,11 +197,11 @@
       {
        "type": "image",
        "alt": "",
-       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc00208-613nJai8ioRW2b5iOduoELOZEZwMc0.webp",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc00245-FnXIkDePi62VU2jgM8YCoTtMPvTZwy.webp",
        "w": 2000,
        "h": 1333,
-       "orig": 905917,
-       "bytes": 264626
+       "orig": 1239554,
+       "bytes": 431566
       }
      ]
     }
@@ -212,7 +212,7 @@
    "pieces": [
     {
      "type": "text",
-     "html": "<p>The interior of the cabin was full of era-accurate decor, camp bunk beds, trunks, lamps, and Jason’s hidden camp sack. Our forest area was filled with foliage, eerie lighting, and a practical shed facade. The interior of Jason's shed was dimly lit with a dead hippie immediately discoverable on entrance as well as knick knacks left behind including lanterns, Chuckles candy bars, and a toy laser gun.&nbsp;</p>"
+     "html": "<p>The cabin was full of era-accurate decor, camp bunk beds, trunks, lamps, and Jason’s hidden camp sack. Our forest area was filled with foliage, eerie lighting, and a practical shed facade. Jason's shed was dimly lit with a dead hippie immediately discoverable on entrance as well as knick knacks left behind including lanterns, Chuckles candy bars, and a toy laser gun.&nbsp;</p>"
     },
     {
      "type": "gallery",
@@ -302,15 +302,6 @@
        "h": 1333,
        "orig": 12279534,
        "bytes": 253962
-      },
-      {
-       "type": "image",
-       "alt": "",
-       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc01031-2I55UmuIgn2MGDvrxd8EjNOMAUKXwY.webp",
-       "w": 2000,
-       "h": 3000,
-       "orig": 75311550,
-       "bytes": 1409874
       },
       {
        "type": "image",
@@ -526,5 +517,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-11-21T01:57:34.148Z"
+ "updatedAt": "2026-12-03T01:46:32.800Z"
 }
