@@ -406,7 +406,7 @@
    "homepage": false,
    "noindex": false,
    "thumb": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc01413-s7HWMOZKvhGAc4mIeXPihgtcOSm5E4.webp",
-   "updatedAt": "2026-12-03T01:47:48.921Z",
+   "updatedAt": "2026-12-03T14:47:02.000Z",
    "category": "",
    "year": "2026",
    "month": "Oct",
@@ -419,7 +419,7 @@
     "Technical Design"
    ],
    "awards": [],
-   "sections": 6
+   "sections": 7
   },
   {
    "slug": "darby-and-the-dead",
@@ -1600,7 +1600,7 @@
    "homepage": false,
    "noindex": false,
    "thumb": "/images/6af3b9b40febc0ed4dda26c9_THG_SOTR_album-p-2000.webp",
-   "updatedAt": "2026-11-19T23:53:41.000Z",
+   "updatedAt": "2026-12-03T14:47:02.000Z",
    "category": "Film",
    "year": "2026",
    "month": "Aug",
@@ -2041,20 +2041,12 @@
    "slug": "ex-award-winner"
   },
   {
-   "name": "Ex Awards",
-   "slug": "ex-awards"
-  },
-  {
    "name": "Ex Awards Gold Finalist",
    "slug": "ex-awards-gold-finalist"
   },
   {
    "name": "Ex Awards Winner",
    "slug": "ex-awards-winner"
-  },
-  {
-   "name": "Reggie Awards",
-   "slug": "reggie-awards"
   },
   {
    "name": "Silver Clio",

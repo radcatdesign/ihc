@@ -331,3 +331,70 @@ html .p-cs__hero:has(.p-cs__hero__vert) .p-cs__hero__bottom__left.v--content { p
   html .p-cs__hero:has(.p-cs__hero__vert) .p-cs__hero__content { margin-top: calc(max(84px, 10svh) + min(50svh, 100vw) + 4px); }
   html .p-cs__hero:has(.p-cs__hero__vert) .p-cs__hero__bottom__left.v--content { position: relative; left: auto; bottom: auto; translate: none; width: auto; }
 }
+
+/* Intro photos, vertical layout: tall work shown whole in a staggered wall beside the text */
+.p-cs__x-vintro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 64px; align-items: start; width: 100%; }
+.p-cs__x-vintro.v--no-text { grid-template-columns: minmax(0, 1fr); }
+.p-cs__x-vintro__text { position: sticky; top: 120px; font-size: 18px; line-height: 130%; }
+.p-cs__x-vintro__text p { margin: 0 0 14px; }
+.p-cs__x-vintro__wall { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
+.p-cs__x-vintro[data-count="1"] .p-cs__x-vintro__wall { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
+/* second column starts lower, so the wall reads as a stagger rather than a table */
+.p-cs__x-vintro__col { display: grid; gap: 24px; }
+.p-cs__x-vintro__col.v--b { padding-top: 38%; }
+.p-cs__x-vintro[data-count="2"] .p-cs__x-vintro__col.v--b { padding-top: 0; }
+.p-cs__x-vintro__fig { margin: 0; }
+.p-cs__x-vintro__media { display: block; width: 100%; height: auto; border-radius: 28px; background-color: rgba(22, 5, 58, 0.08); }
+@media (max-width: 991px) {
+  .p-cs__x-vintro { gap: 40px; }
+  .p-cs__x-vintro__wall { gap: 16px; }
+  .p-cs__x-vintro__col { gap: 16px; }
+}
+/* phones: text first, then the photos swipe sideways in order */
+@media (max-width: 767px) {
+  .p-cs__x-vintro { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .p-cs__x-vintro__text { position: static; padding: 0 10px; }
+  .p-cs__x-vintro__wall, .p-cs__x-vintro[data-count="1"] .p-cs__x-vintro__wall { display: flex; gap: 12px; max-width: none; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 14px 6px; scrollbar-width: none; }
+  .p-cs__x-vintro__wall::-webkit-scrollbar { display: none; }
+  .p-cs__x-vintro__col, .p-cs__x-vintro__col.v--b { display: contents; }
+  .p-cs__x-vintro__fig { flex: 0 0 auto; width: 74vw; max-width: 340px; scroll-snap-align: center; }
+  .p-cs__x-vintro[data-count="1"] .p-cs__x-vintro__fig { width: 100%; max-width: none; }
+  .p-cs__x-vintro__media { border-radius: 22px; }
+}
+
+/* Audio player: a white pill that reads on any section color */
+.p-cs__x-audio { width: 100%; }
+.p-cs__x-audio__card { display: flex; align-items: center; gap: 24px; width: 100%; padding: 16px 22px 16px 16px; border-radius: 999px; background: #fff; color: #16053a; box-shadow: 0 18px 50px -24px rgba(22, 5, 58, 0.55); box-sizing: border-box; }
+.p-cs__block[data-tone="white"] .p-cs__x-audio__card, .p-cs__intro-gt .p-cs__x-audio__card { box-shadow: 0 0 0 2px #16053a; }
+.p-cs__x-audio__play { flex: none; display: grid; place-items: center; width: 76px; height: 76px; padding: 0; border: 0; border-radius: 50%; background: #ff463d; color: #fff; cursor: pointer; transition: transform 0.18s ease-out, background-color 0.18s; }
+.p-cs__x-audio__play:hover { transform: scale(1.06); }
+.p-cs__x-audio__play:active { transform: scale(0.96); }
+.p-cs__x-audio__play svg { width: 34px; height: 34px; fill: currentColor; }
+.p-cs__x-audio__play .i-pause, .p-cs__x-audio[data-state="playing"] .p-cs__x-audio__play .i-play { display: none; }
+.p-cs__x-audio[data-state="playing"] .p-cs__x-audio__play .i-pause { display: inline; }
+.p-cs__x-audio__main { flex: 1 1 auto; min-width: 0; display: grid; gap: 10px; }
+.p-cs__x-audio__top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; min-width: 0; }
+.p-cs__x-audio__title { min-width: 0; overflow: hidden; font-family: FoundersGroteskXCondensed, sans-serif; font-size: 42px; font-weight: 700; line-height: 0.85; text-overflow: ellipsis; text-transform: uppercase; white-space: nowrap; }
+.p-cs__x-audio__time { flex: none; font: 600 14px/1 Archivo, sans-serif; font-variant-numeric: tabular-nums; opacity: 0.7; }
+.p-cs__x-audio__wave { display: flex; align-items: center; gap: 2px; height: 46px; cursor: pointer; touch-action: none; outline: none; border-radius: 8px; }
+.p-cs__x-audio__wave:focus-visible { box-shadow: 0 0 0 3px #ffb728; }
+.p-cs__x-audio__wave i { flex: 1 1 0; min-width: 1px; height: var(--h); border-radius: 99px; background: rgba(22, 5, 58, 0.2); transition: background-color 0.15s; pointer-events: none; }
+.p-cs__x-audio__wave i.is-on { background: #ff463d; }
+.p-cs__x-audio__speed { flex: none; min-width: 58px; height: 40px; padding: 0 12px; border: 2px solid #16053a; border-radius: 99px; background: transparent; color: #16053a; font: 700 14px/1 Archivo, sans-serif; font-variant-numeric: tabular-nums; cursor: pointer; }
+.p-cs__x-audio__speed:hover { background: #16053a; color: #fff; }
+.p-cs__x-audio__play:focus-visible, .p-cs__x-audio__speed:focus-visible { outline: 3px solid #ffb728; outline-offset: 3px; }
+.p-cs__x-audio__cap { margin: 12px 0 0 26px; }
+@media (max-width: 767px) {
+  .p-cs__x-audio__card { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; grid-template-areas: "play top speed" "wave wave wave"; gap: 14px 12px; padding: 14px; border-radius: 28px; }
+  .p-cs__x-audio__main { display: contents; }
+  .p-cs__x-audio__play { grid-area: play; width: 56px; height: 56px; }
+  .p-cs__x-audio__play svg { width: 26px; height: 26px; }
+  .p-cs__x-audio__top { grid-area: top; flex-direction: column; align-items: flex-start; gap: 6px; }
+  .p-cs__x-audio__title { max-width: 100%; font-size: 30px; line-height: 0.9; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .p-cs__x-audio__time { font-size: 13px; }
+  .p-cs__x-audio__speed { grid-area: speed; align-self: start; min-width: 48px; height: 34px; font-size: 13px; }
+  .p-cs__x-audio__wave { grid-area: wave; height: 40px; }
+  .p-cs__x-audio__wave i:nth-child(2n) { display: none; }
+  .p-cs__x-audio__cap { margin-left: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .p-cs__x-audio__play, .p-cs__x-audio__wave i { transition: none; } }

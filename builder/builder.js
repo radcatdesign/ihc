@@ -2,7 +2,7 @@
    Data: content/case-studies/<slug>.json  ->  page: case-study/<slug>.html (rendered by render.js) */
 
 import { dotField } from './login-dots.js';
-import { cropPhotos, compressVideo, videoStill, savedLine, fmtBytes } from './media.js';
+import { cropPhotos, compressVideo, videoStill, savedLine, fmtBytes, audioInfo, compressAudio } from './media.js';
 
 const R = window.IHCRender;
 const Sortable = window.Sortable;
@@ -59,7 +59,7 @@ const session = {
 };
 
 // The builder's version. main is the live site (1.x); the next version is built on the next branch.
-const VERSION = '1.0.5';
+const VERSION = '1.1.0';
 
 function toast(msg, kind = '', ms = 4200) {
   const t = h('div', { class: 'toast ' + kind });
@@ -97,6 +97,7 @@ const ICON = {
   gallery: I('<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M5 20h3M10.5 20h3M16 20h3"/>'),
   wide: I('<rect x="1.5" y="5" width="21" height="14" rx="2"/><path d="M8 12h8M13 9l3 3-3 3"/>'),
   play: I('<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/>'),
+  audio: I('<path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/>'),
   image: I('<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/>'),
   duo: I('<rect x="3" y="5" width="8" height="14" rx="2"/><rect x="13" y="5" width="8" height="14" rx="2"/>'),
   stats: I('<path d="M5 20V10M12 20V4M19 20v-7"/>'),
@@ -140,15 +141,16 @@ const TYPES = {
   social: { name: 'Social row', hint: 'Vertical clips in a row', blurb: 'Vertical clips and photos in a row, like Reels and TikToks.', color: PICS, icon: 'social', make: () => ({ type: 'social', media: [] }) },
   compare: { name: 'Before + after', hint: 'Drag to compare', blurb: 'Drag to compare the render with what got built.', color: PICS, icon: 'compare', make: () => ({ type: 'compare', before: null, after: null, beforeLabel: 'Render', afterLabel: 'Built' }) },
   video: { name: 'Video', hint: 'A Vimeo player', blurb: 'A Vimeo player.', color: PICS, icon: 'play', make: () => ({ type: 'video' }) },
+  audio: { name: 'Audio', hint: 'A radio spot or clip', blurb: 'A player for a radio spot, podcast clip or soundtrack, with its waveform.', color: PICS, icon: 'audio', make: () => ({ type: 'audio', src: '', title: '', caption: '' }) },
   stats: { name: 'Stats', hint: 'Up to four big numbers', blurb: 'Up to four big numbers.', color: PROOF, icon: 'stats', make: () => ({ type: 'stats', items: [{ value: '', label: '' }, { value: '', label: '' }] }) },
   logos: { name: 'Logos', hint: 'Press and partners', blurb: 'Press, partner or award logos in a row.', color: PROOF, icon: 'logos', make: () => ({ type: 'logos', media: [], title: '', tint: 'mono' }) },
   credits: { name: 'Credits', hint: 'Who did what', blurb: 'Who did what: client, partners, crew.', color: PROOF, icon: 'credits', make: () => ({ type: 'credits', items: [{ role: '', name: '' }, { role: '', name: '' }, { role: '', name: '' }] }) },
-  introGallery: { name: 'Intro photos', hint: 'Slider by the intro', blurb: 'The slider that sits next to the intro text.', color: '#ffb728', ink: true, icon: 'intro', introOnly: true, make: () => ({ type: 'introGallery', media: [], html: '' }) },
+  introGallery: { name: 'Intro photos', hint: 'Slider by the intro', blurb: 'Photos next to the intro text: a slider, or a wall of tall ones.', color: '#ffb728', ink: true, icon: 'intro', introOnly: true, make: () => ({ type: 'introGallery', media: [], html: '' }) },
   raw: { name: 'Custom HTML', hint: '', color: '#6f6488', icon: 'code', make: () => ({ type: 'raw', html: '' }) },
 };
 const FAMILIES = [
   ['Words', ['text', 'text2', 'split', 'quote', 'marquee', 'steps']],
-  ['Photos and video', ['gallery', 'fullGallery', 'image', 'duo', 'grid', 'social', 'compare', 'video']],
+  ['Photos, video and sound', ['gallery', 'fullGallery', 'image', 'duo', 'grid', 'social', 'compare', 'video', 'audio']],
   ['Results and credits', ['stats', 'logos', 'credits']],
 ];
 const PALETTE = FAMILIES.flatMap(([, list]) => list);
@@ -535,6 +537,7 @@ function emptyPiece(p) {
     case 'duo': q.items = [null, null]; break;
     case 'compare': q.before = null; q.after = null; break;
     case 'video': return { type: 'video' };
+    case 'audio': return { type: 'audio', src: '', title: '', caption: '' };
     case 'introGallery': q.media = []; q.html = ''; break;
     case 'logos': q.media = []; break;
     default: if (Array.isArray(q.media)) q.media = [];
@@ -1607,6 +1610,7 @@ function summary(p) {
     case 'text': return strip(p.html);
     case 'text2': return strip(p.left);
     case 'gallery': case 'fullGallery': case 'introGallery': { const n = (p.media || []).length; return n ? `${n} item${n === 1 ? '' : 's'}` : 'Empty'; }
+    case 'audio': return p.src ? [p.title || 'Audio', p.duration ? clockText(p.duration) : ''].filter(Boolean).join(' · ') : 'No audio yet';
     case 'video': return p.title || (p.file ? 'Uploaded video' : p.vimeo ? 'vimeo.com/' + p.vimeo : p.embed ? embedInfo(p.embed).title : 'No video yet');
     case 'stats': return (p.items || []).map((s) => s.value).filter(Boolean).join(' · ');
     case 'quote': return p.text;
@@ -1654,10 +1658,21 @@ const EDIT = {
     rte(p.right, (v) => { p.right = v; typed(); }, { placeholder: 'Right column' })),
   gallery: (p) => mediaTray(p, { note: 'Photos and Vimeo clips, shown one at a time with thumbnails underneath.' }),
   fullGallery: (p) => mediaTray(p, { note: 'Shown big and edge to edge. Landscape photos work best.' }),
-  introGallery: (p) => h('div', { class: 'row' },
-    mediaTray(p, { note: 'Sits on the left, next to the text.' }),
-    rte(p.html, (v) => { p.html = v; typed(); }, { placeholder: 'The short story of the project' })),
+  introGallery: (p) => {
+    // Tall photos (posters, phone screens, story frames) get cropped in the slider; the wall shows them whole
+    const tall = (p.media || []).filter((m) => m && +m.w && +m.h);
+    const mostlyTall = tall.length >= 2 && tall.filter((m) => m.h > m.w * 1.05).length / tall.length >= 0.6;
+    const hint = h('small', {}, (p.layout || 'slider') === 'slider' && mostlyTall ? 'These photos are mostly tall. Vertical shows each one whole.' : 'Vertical suits posters, phone screens and story frames: every photo whole, in a wall next to the text.');
+    return h('div', { class: 'stack' },
+      h('div', { class: 'row' },
+        mediaTray(p, { note: p.layout === 'vertical' ? 'Shown whole, two across. Tall photos work best.' : 'Sits on the left, next to the text.' }),
+        rte(p.html, (v) => { p.html = v; typed(); }, { placeholder: 'The short story of the project' })),
+      h('div', { class: 'field' }, h('span', {}, 'Layout'),
+        seg([['slider', 'Slider'], ['vertical', 'Vertical']], p.layout || 'slider', (v) => { if (v === 'slider') delete p.layout; else p.layout = v; commit(); }),
+        hint));
+  },
   video: (p) => videoEditor(p),
+  audio: (p) => audioEditor(p),
   image: (p) => h('div', { class: 'piece-fields', style: { display: 'grid', gap: '12px' } },
     mediaSlot({ get: () => p.media, set: (m) => { p.media = m; }, kind: 'big', video: true, label: 'Drop a photo or a short MP4 loop', note: 'Photos are resized and compressed for you. Keep loops short and under 20 MB.' }),
     h('div', { class: 'row' },
@@ -2266,6 +2281,79 @@ function videoEditor(p) {
       commit();
       savedToast([m]);
     } catch (e) { toast(e.message, 'err', 7000); bar.remove(); } finally { endUpload(); }
+  };
+  draw();
+  return box;
+}
+
+const clockText = (sec) => {
+  sec = Math.max(0, Math.round(+sec || 0));
+  const hh = Math.floor(sec / 3600), m = Math.floor(sec / 60) % 60, ss = sec % 60;
+  return (hh ? hh + ':' + String(m).padStart(2, '0') : m) + ':' + String(ss).padStart(2, '0');
+};
+// Audio block: upload an MP3, M4A or WAV. Big or uncompressed files are re-encoded to AAC (M4A)
+// here first; the waveform is read here too, so the page can draw it without loading the file.
+function audioEditor(p) {
+  const box = h('div', { class: 'stack' });
+  const ACCEPT = 'audio/mpeg,audio/mp4,audio/x-m4a,audio/aac,audio/wav,audio/x-wav,audio/aiff,.mp3,.m4a,.aac,.wav,.aif,.aiff';
+  const draw = () => {
+    if (!p.src) {
+      const drop = h('button', { type: 'button', class: 'vid-drop', onclick: async () => upload(await pickFiles({ accept: ACCEPT })) },
+        h('b', {}, 'Upload audio'), h('small', {}, 'MP3, M4A or WAV. Big files are compressed here before they upload.'));
+      dropTarget(drop, upload);
+      box.replaceChildren(drop);
+      return;
+    }
+    const peaks = p.peaks && p.peaks.length ? p.peaks : [];
+    box.replaceChildren(
+      h('div', { class: 'aud-card' },
+        h('div', { class: 'aud-wave', 'aria-hidden': 'true' }, peaks.filter((_, i) => i % 2 === 0).map((v) => h('i', { style: { height: Math.max(6, v) + '%' } }))),
+        h('audio', { src: p.src, controls: true, preload: 'none' }),
+        h('div', { class: 's' }, [p.duration ? clockText(p.duration) : '', p.orig && p.bytes < p.orig ? savedLine(p.orig, p.bytes) : p.bytes ? fmtBytes(p.bytes) : ''].filter(Boolean).join(' · '))),
+      h('div', { class: 'row' },
+        h('label', { class: 'field' }, h('span', {}, 'Title'), h('input', { class: 'input', value: p.title || '', placeholder: 'WCLF radio broadcast', oninput: (e) => { p.title = e.target.value; typed(); } })),
+        h('label', { class: 'field' }, h('span', {}, 'Caption (optional)'), h('input', { class: 'input', value: p.caption || '', oninput: (e) => { p.caption = e.target.value; typed(); } }))),
+      h('div', { class: 'vimeo-add' },
+        h('button', { type: 'button', class: 'btn small', onclick: async () => upload(await pickFiles({ accept: ACCEPT })) }, 'Replace audio'),
+        h('button', { type: 'button', class: 'btn small ghost', onclick: () => { ['src', 'duration', 'peaks', 'orig', 'bytes'].forEach((k) => delete p[k]); draw(); commit(); } }, 'Remove')));
+  };
+  const upload = async (files) => {
+    const f = files && files[0];
+    if (!f) return;
+    if (!/^audio\//.test(f.type) && !/\.(mp3|m4a|aac|wav|aiff?)$/i.test(f.name)) { toast(`${f.name} isn’t an audio file.`, 'err'); return; }
+    const bar = h('div', { class: 'bar static' }, h('span', {}, 'Reading…'));
+    box.append(bar);
+    const show = (pct, ph) => { bar.style.setProperty('--p', pct + '%'); bar.dataset.phase = ph; bar.firstChild.textContent = ph === 'compress' ? `Compressing ${pct}%` : `Uploading ${pct}%`; };
+    try {
+      startUpload();
+      const info = await audioInfo(f);
+      const inKbps = (f.size * 8) / info.duration / 1000;
+      const isMp3 = /\.mp3$/i.test(f.name) || f.type === 'audio/mpeg';
+      const isM4a = /\.(m4a|aac)$/i.test(f.name) || /^audio\/(mp4|x-m4a|aac)$/.test(f.type);
+      // without the Blob token, uploads stop at about 4 MB: aim for that, down to a speech-friendly 48k mono
+      const fit = S.local || S.bigUploads ? Infinity : Math.floor((4.1 * 1024 * 1024 * 8) / info.duration);
+      let kbps = Math.min(128000, fit);
+      const mono = kbps < 96000;
+      let out = null;
+      const needs = !(isMp3 || isM4a) || inKbps > 170 || f.size > fit / 8 * info.duration;
+      if (needs && kbps >= 40000) {
+        try {
+          out = await compressAudio(f, { bitrate: kbps, mono, onProgress: (pct) => show(pct, 'compress') });
+          if (out.size >= f.size && (isMp3 || isM4a)) out = null;
+        } catch (e) {
+          if (e.code !== 'unsupported') throw e;
+          if (!(isMp3 || isM4a)) throw new Error(`This browser can’t convert ${f.name}. Open the builder in Chrome, or export it as an MP3.`);
+        }
+      }
+      const blob = out || new Blob([f], { type: isMp3 ? 'audio/mpeg' : 'audio/mp4' });
+      const ext = out || isM4a ? 'm4a' : 'mp3';
+      const src = await uploadBlob(blob, baseName(f.name, ext), (pct) => show(pct, 'upload'));
+      Object.assign(p, { src, duration: Math.round(info.duration * 10) / 10, peaks: info.peaks, orig: f.size, bytes: blob.size });
+      if (!p.title) p.title = f.name.replace(/\.[a-z0-9]+$/i, '').replace(/[-_]+/g, ' ').trim();
+      if (out && mono && fit !== Infinity) toast('Squeezed to fit under 4 MB. Set the Blob token in Vercel to keep full quality on long files.', '', 8000);
+      commit();
+      toast(blob.size < f.size ? `Audio: ${savedLine(f.size, blob.size)}` : `Audio uploaded as it is (${fmtBytes(blob.size)}).`, '', 6000);
+    } catch (e) { toast(e.message, 'err', 8000); bar.remove(); } finally { endUpload(); }
   };
   draw();
   return box;

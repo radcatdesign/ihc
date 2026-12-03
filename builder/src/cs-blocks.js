@@ -19,6 +19,64 @@
     set();
   });
 
+  // Audio players: play/pause, a waveform you can click, drag or arrow through, and speed.
+  // Only one plays at a time, and closing its section pauses it.
+  var players = [];
+  document.querySelectorAll('[data-audio]').forEach(function (box) {
+    var a = box.querySelector('audio'), btn = box.querySelector('.p-cs__x-audio__play'), wave = box.querySelector('.p-cs__x-audio__wave');
+    var nowEl = box.querySelector('[data-audio-now]'), durEl = box.querySelector('[data-audio-dur]'), speed = box.querySelector('.p-cs__x-audio__speed');
+    if (!a || !btn || !wave) return;
+    players.push(a);
+    var bars = Array.prototype.slice.call(wave.children), lit = 0, pending = null;
+    var title = (box.querySelector('.p-cs__x-audio__title') || {}).textContent || 'audio';
+    var dur = function () { return isFinite(a.duration) && a.duration > 0 ? a.duration : (+wave.getAttribute('aria-valuemax') || 0); };
+    var clock = function (t) { t = Math.max(0, Math.round(t || 0)); var h = Math.floor(t / 3600), m = Math.floor(t / 60) % 60, s = t % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (s < 10 ? '0' : '') + s; };
+    var paint = function (t) {
+      var d = dur(), k = d ? Math.round(Math.min(1, t / d) * bars.length) : 0;
+      if (k !== lit) { var lo = Math.min(k, lit), hi = Math.max(k, lit); for (var i = lo; i < hi; i++) bars[i].classList.toggle('is-on', i < k); lit = k; }
+      if (nowEl) nowEl.textContent = clock(t);
+      wave.setAttribute('aria-valuenow', Math.round(t));
+      wave.setAttribute('aria-valuetext', clock(t) + ' of ' + clock(d));
+    };
+    var seek = function (t) {
+      var d = dur(); t = Math.max(0, d ? Math.min(d, t) : t);
+      paint(t);
+      if (a.readyState >= 1) a.currentTime = t;
+      else { pending = t; a.preload = 'auto'; a.load(); }
+    };
+    a.addEventListener('loadedmetadata', function () {
+      if (durEl) durEl.textContent = clock(dur());
+      wave.setAttribute('aria-valuemax', Math.round(dur()));
+      if (pending != null) { a.currentTime = pending; pending = null; }
+    });
+    a.addEventListener('timeupdate', function () { paint(a.currentTime); });
+    a.addEventListener('play', function () { box.setAttribute('data-state', 'playing'); btn.setAttribute('aria-label', 'Pause ' + title); });
+    a.addEventListener('pause', function () { box.setAttribute('data-state', 'paused'); btn.setAttribute('aria-label', 'Play ' + title); });
+    btn.addEventListener('click', function () {
+      if (a.paused) { players.forEach(function (o) { if (o !== a) o.pause(); }); a.play(); } else a.pause();
+    });
+    var at = function (e) { var r = wave.getBoundingClientRect(); return Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * dur(); };
+    var dragging = false;
+    wave.addEventListener('pointerdown', function (e) { dragging = true; try { wave.setPointerCapture(e.pointerId); } catch (x) { /* ignore */ } seek(at(e)); });
+    wave.addEventListener('pointermove', function (e) { if (dragging) paint(at(e)); });
+    wave.addEventListener('pointerup', function (e) { if (dragging) { dragging = false; seek(at(e)); } });
+    wave.addEventListener('pointercancel', function () { dragging = false; });
+    wave.addEventListener('keydown', function (e) {
+      var t = a.currentTime, d = dur(), map = { ArrowRight: t + 5, ArrowUp: t + 5, ArrowLeft: t - 5, ArrowDown: t - 5, PageUp: t + 30, PageDown: t - 30, Home: 0, End: d };
+      if (e.key in map) { e.preventDefault(); seek(map[e.key]); }
+      else if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); btn.click(); }
+    });
+    var rates = [1, 1.25, 1.5, 2];
+    if (speed) speed.addEventListener('click', function () {
+      var r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length] || 1;
+      a.playbackRate = r; speed.textContent = r + '\u00d7';
+    });
+    // keep the page's drag-to-scroll and custom cursor off the player
+    ['pointerdown', 'touchstart', 'mousedown', 'wheel'].forEach(function (ev) { box.addEventListener(ev, function (e) { e.stopPropagation(); }, { passive: true }); });
+    var block = box.closest('.p-cs__block');
+    if (block && window.MutationObserver) new MutationObserver(function () { if (block.getAttribute('data-open') !== 't') a.pause(); }).observe(block, { attributes: true, attributeFilter: ['data-open'] });
+  });
+
   // True open height of a section: lift the closed-state clamp for one
   // synchronous measurement (no paint happens in between), then put it back.
   function measure(b, c) {

@@ -47,34 +47,47 @@
     {
      "type": "image",
      "src": "/images/6af39326f64932b310c10064_renographics-p-2000.webp",
-     "alt": ""
+     "alt": "",
+     "w": 2000,
+     "h": 2502
     },
     {
      "type": "image",
      "src": "/images/6af39325fbf40ff72e648a81_cath.graphics-p-2000.webp",
-     "alt": ""
+     "alt": "",
+     "w": 2000,
+     "h": 2502
     },
     {
      "type": "image",
      "src": "/images/6af393263c2dda20e160d7a1_ricardocavolo-p-2000.webp",
-     "alt": ""
+     "alt": "",
+     "w": 2000,
+     "h": 2502
     },
     {
      "type": "image",
      "src": "/images/6af39325ac0c90934077defb_kbar.design-p-2000.webp",
-     "alt": ""
+     "alt": "",
+     "w": 2000,
+     "h": 2502
     },
     {
      "type": "image",
      "src": "/images/6af3934bf5cd3b79c0e9ed57_toastedbyeli-p-2000.avif",
-     "alt": ""
+     "alt": "",
+     "w": 2000,
+     "h": 2502
     },
     {
      "type": "image",
      "src": "/images/6af393245c58f2109ed47bfb_by.kody-p-2000.webp",
-     "alt": ""
+     "alt": "",
+     "w": 2000,
+     "h": 2502
     }
-   ]
+   ],
+   "layout": "vertical"
   }
  ],
  "sections": [],
@@ -107,5 +120,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-11-19T23:53:41.000Z"
+ "updatedAt": "2026-12-03T14:47:02.000Z"
 }
