@@ -490,7 +490,7 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "For one night, the film cast and crew, industry elite, creators, and super fans came together to celebrate the unveiling of this latest chapter.",
    "href": "/case-study/godzilla-minus-zero-premiere",
@@ -518,6 +518,6 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-03T19:59:22.327Z",
+ "updatedAt": "2026-12-03T20:02:43.875Z",
  "awards": []
 }
