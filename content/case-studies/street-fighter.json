@@ -47,11 +47,29 @@
     {
      "type": "image",
      "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/still3-FsqWGjB5SpLLzrni6DN206yWCAOjnM.webp",
+     "w": 1280,
+     "h": 720,
+     "orig": 388172,
+     "bytes": 96036
+    },
+    {
+     "type": "image",
+     "alt": "",
      "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/dsc-5704-N8XUkQfRrfoHedVZQtnBOnu3yyUdSI.webp",
      "w": 2000,
      "h": 1334,
      "orig": 1544916,
      "bytes": 314214
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/still4-NtidJCz5JSQgc60z9XrJqBODfxsKaC.webp",
+     "w": 1280,
+     "h": 720,
+     "orig": 309597,
+     "bytes": 63092
     },
     {
      "type": "image",
@@ -65,11 +83,29 @@
     {
      "type": "image",
      "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/still111-XpFk36Rj6twJZUn1QLygNpfX7lfF6q.webp",
+     "w": 1280,
+     "h": 720,
+     "orig": 297769,
+     "bytes": 56596
+    },
+    {
+     "type": "image",
+     "alt": "",
      "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/dsc-5635-2JJ4CZn8Raejmzka3TKzdwygtjLw5j.webp",
      "w": 2000,
      "h": 1334,
      "orig": 1506894,
      "bytes": 322398
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/still1-c3aX7cHGaxxZHV5cXMOSrNdYunmXzW.webp",
+     "w": 1280,
+     "h": 720,
+     "orig": 433613,
+     "bytes": 97126
     },
     {
      "type": "image",
@@ -309,6 +345,6 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-03T01:20:25.559Z",
+ "updatedAt": "2026-12-03T19:04:45.817Z",
  "awards": []
 }
