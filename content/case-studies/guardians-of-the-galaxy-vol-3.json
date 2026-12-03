@@ -96,15 +96,6 @@
  ],
  "sections": [
   {
-   "title": "WATCH THE RECAP",
-   "pieces": [
-    {
-     "type": "video",
-     "embed": "<div class=\"p-cs__video__el w-video w-embed\" style=\"padding-top:56.27659574468085%\"><iframe allowfullscreen=\"\" class=\"embedly-embed\" height=\"529\" scrolling=\"no\" src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1036208042%3Fh%3Daffe2ca00c%26app_id%3D122963&amp;dntp=1&amp;display_name=Vimeo&amp;url=https%3A%2F%2Fvimeo.com%2F1036208042%2Faffe2ca00c&amp;image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1957877252-3189d7ec318cc640969f95d204051f369aa0f8d0a90f8209211dac75e128a076-d_1280&amp;type=text%2Fhtml&amp;schema=vimeo\" title=\"Marvel Studios: Guardians of the Galaxy Vol. 3\" width=\"940\"></iframe></div>"
-    }
-   ]
-  },
-  {
    "title": "THE ROAD TO KNOWHERE",
    "pieces": [
     {
@@ -283,6 +274,15 @@
      ]
     }
    ]
+  },
+  {
+   "title": "WATCH THE RECAP",
+   "pieces": [
+    {
+     "type": "video",
+     "embed": "<div class=\"p-cs__video__el w-video w-embed\" style=\"padding-top:56.27659574468085%\"><iframe allowfullscreen=\"\" class=\"embedly-embed\" height=\"529\" scrolling=\"no\" src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1036208042%3Fh%3Daffe2ca00c%26app_id%3D122963&amp;dntp=1&amp;display_name=Vimeo&amp;url=https%3A%2F%2Fvimeo.com%2F1036208042%2Faffe2ca00c&amp;image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1957877252-3189d7ec318cc640969f95d204051f369aa0f8d0a90f8209211dac75e128a076-d_1280&amp;type=text%2Fhtml&amp;schema=vimeo\" title=\"Marvel Studios: Guardians of the Galaxy Vol. 3\" width=\"940\"></iframe></div>"
+    }
+   ]
   }
  ],
  "listing": {
@@ -316,13 +316,13 @@
  },
  "awards": [
   {
-   "name": "Ex Awards",
-   "slug": "ex-awards"
-  },
-  {
    "name": "Clio Shortlist",
    "slug": "clio-shortlist"
+  },
+  {
+   "name": "Ex Awards Winner",
+   "slug": "ex-awards-winner"
   }
  ],
- "updatedAt": "2026-12-02T02:07:44.090Z"
+ "updatedAt": "2026-12-03T01:15:17.527Z"
 }

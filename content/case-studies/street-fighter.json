@@ -37,7 +37,52 @@
    "media": [
     {
      "type": "image",
-     "src": "/images/6af36e9644e6a597bee97709_DSC_5873-2-p-2000.avif",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/dsc-5643-Zc45KAgsfH6y9d35hSyce45Oph0Wgx.webp",
+     "w": 2000,
+     "h": 1334,
+     "orig": 1452045,
+     "bytes": 300258
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/dsc-5704-N8XUkQfRrfoHedVZQtnBOnu3yyUdSI.webp",
+     "w": 2000,
+     "h": 1334,
+     "orig": 1544916,
+     "bytes": 314214
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/dsc-5639-lyDaa6XMmXQvthHiwFscA0Y6YwWL03.webp",
+     "w": 2000,
+     "h": 1334,
+     "orig": 1668201,
+     "bytes": 349994
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/dsc-5635-2JJ4CZn8Raejmzka3TKzdwygtjLw5j.webp",
+     "w": 2000,
+     "h": 1334,
+     "orig": 1506894,
+     "bytes": 322398
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/street-fighter/dsc-5847-L1NKSNnHAFHFGMcZxWO7d4gsB6Rt7T.webp",
+     "w": 2000,
+     "h": 1334,
+     "orig": 2818007,
+     "bytes": 841858
+    },
+    {
+     "type": "image",
+     "src": "/images/6af3710613c404f82ca2774e_DSC_5741-p-2000.avif",
      "alt": ""
     },
     {
@@ -47,17 +92,7 @@
     },
     {
      "type": "image",
-     "src": "/images/6af371065e61c2a28483e553_DSC_5863-p-2000.avif",
-     "alt": ""
-    },
-    {
-     "type": "image",
-     "src": "/images/6af36c68fcfa5fade836ab02_DSC_5798-p-2000.avif",
-     "alt": ""
-    },
-    {
-     "type": "image",
-     "src": "/images/6af3710613c404f82ca2774e_DSC_5741-p-2000.avif",
+     "src": "/images/6af36e9644e6a597bee97709_DSC_5873-2-p-2000.avif",
      "alt": ""
     }
    ]
@@ -274,6 +309,6 @@
    "video": ""
   }
  },
- "updatedAt": "2026-11-21T01:11:44.051Z",
+ "updatedAt": "2026-12-03T01:20:25.559Z",
  "awards": []
 }

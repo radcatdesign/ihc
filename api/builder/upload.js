@@ -16,7 +16,7 @@ const { checkPassword, guard, send, readBody } = require('./_lib');
 
 // Files come in as application/octet-stream, which Vercel hands over as a Buffer in req.body.
 
-const TYPES = ['image/webp', 'image/jpeg', 'image/png', 'image/gif', 'image/avif', 'image/svg+xml', 'video/mp4', 'video/webm'];
+const TYPES = ['image/webp', 'image/jpeg', 'image/png', 'image/gif', 'image/avif', 'image/svg+xml', 'video/mp4', 'video/webm', 'audio/mp4', 'audio/mpeg'];
 const NAME = /^case-studies\/[a-z0-9-]+\/[\w.-]+$/;
 const MAX_DIRECT = 4.4 * 1024 * 1024;
 

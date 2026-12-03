@@ -72,6 +72,49 @@ export async function compressVideo(file, { mode = 'loop', maxLong = 1920, maxSh
   return { blob, w, h, codec, audio: keepAudio, duration, bitrate };
 }
 
+/* ---------------- audio ---------------- */
+// Length and a waveform (`bars` values, 6-100) for an audio file, read in the browser.
+// Decodes at a low sample rate so an hour-long file stays light on memory.
+export async function audioInfo(file, bars = 160) {
+  const data = await file.arrayBuffer();
+  let buf = null;
+  for (const rate of [8000, 22050, 44100]) {
+    try { buf = await new OfflineAudioContext(1, 1, rate).decodeAudioData(data.slice(0)); break; } catch (e) { /* try the next rate */ }
+  }
+  if (!buf) throw new Error(`Couldn’t read ${file.name}. Export it as an MP3 and try again.`);
+  const ch = []; for (let c = 0; c < buf.numberOfChannels; c++) ch.push(buf.getChannelData(c));
+  const n = ch[0].length, step = Math.max(1, Math.floor(n / bars)), raw = [];
+  for (let i = 0; i < bars; i++) {
+    let sum = 0, top = 0;
+    const a = i * step, b = Math.min(n, a + step);
+    for (let j = a; j < b; j++) {
+      let v = 0; for (const c of ch) v += Math.abs(c[j]); v /= ch.length;
+      sum += v; if (v > top) top = v;
+    }
+    raw.push(0.6 * (sum / Math.max(1, b - a)) * 3 + 0.4 * top);
+  }
+  const ref = raw.slice().sort((x, y) => x - y)[Math.floor(raw.length * 0.98)] || 1;
+  return { duration: buf.duration, peaks: raw.map((v) => Math.max(6, Math.min(100, Math.round((100 * v) / ref)))) };
+}
+
+// Re-encodes audio as AAC in an M4A file (plays everywhere, starts before it has fully loaded).
+// Throws { code: 'unsupported' } when this browser can't encode AAC.
+export async function compressAudio(file, { bitrate = 128000, mono = false, onProgress } = {}) {
+  const M = await loadMB();
+  if (!(await M.canEncodeAudio('aac').catch(() => false))) { const e = new Error('This browser can’t make AAC audio.'); e.code = 'unsupported'; throw e; }
+  const input = new M.Input({ source: new M.BlobSource(file), formats: M.ALL_FORMATS });
+  const output = new M.Output({ format: new M.Mp4OutputFormat({ fastStart: 'in-memory' }), target: new M.BufferTarget() });
+  const conv = await M.Conversion.init({
+    input, output, tracks: 'primary',
+    video: { discard: true },
+    audio: { codec: 'aac', bitrate, ...(mono ? { numberOfChannels: 1 } : {}) },
+  });
+  if (!conv.isValid) { const e = new Error(`Couldn’t convert ${file.name}.`); e.code = 'unsupported'; throw e; }
+  if (onProgress) conv.onProgress = (p) => onProgress(Math.min(100, Math.round(p * 100)));
+  await conv.execute();
+  return new Blob([output.target.buffer], { type: 'audio/mp4' });
+}
+
 // First frame of a video as a WebP still, for posters and thumbnails.
 export async function videoStill(blob, max = 1600) {
   const v = document.createElement('video');

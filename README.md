@@ -51,9 +51,9 @@ Go to `/builder` on the site. It lists every case study. Open one, or start a ne
 
 - **Section:** the colored accordion panels on the page. Drag the dots to reorder them. The palette button in a section's header sets its color (Auto follows the page's usual color order).
 - **Words:** Text, Two columns, Photo + text, Quote, Marquee (giant scrolling words), Steps.
-- **Photos and video:** Gallery, Wide gallery, Big image (photo or loop), Two-up, Photo grid (three, four or mosaic), Social row (vertical clips), Before + after (drag slider), Video (an uploaded video or a Vimeo link).
+- **Photos, video and sound:** Gallery, Wide gallery, Big image (photo or loop), Two-up, Photo grid (three, four or mosaic), Social row (vertical clips), Before + after (drag slider), Video (an uploaded video or a Vimeo link), Audio (a radio spot, podcast clip or soundtrack).
 - **Results and credits:** Stats, Logos, Credits.
-- **Intro photos:** the slider next to the intro text, only in the Intro.
+- **Intro photos:** photos next to the intro text, only in the Intro. Layout is Slider (one at a time) or Vertical, for posters, phone screens and story frames: every photo whole in a staggered wall, two across, with the text pinned beside it. On phones the text comes first and the photos swipe sideways.
 
 Hover a block in the left column to see a real render of it (on a phone, the Add sheet shows the same previews). The preview images live in `builder/previews/`. Drag a block onto the page, or click it to add it to the selected section. The live preview on the right is the real page template. Work in progress is saved in the browser until you publish, and Undo/Redo covers everything.
 
@@ -65,6 +65,8 @@ Hover a block in the left column to see a real render of it (on a phone, the Add
 - Video block: upload a file or paste a Vimeo link.
 - Hero: a background video (muted loop) instead of a Vimeo link.
 - Big image, Two-up, Photo grid, Social row: muted loops, as before.
+
+**Audio** takes an MP3, M4A or WAV. The builder reads the waveform and length in the browser (so the page can draw the player without loading the file), and re-encodes big or uncompressed files to AAC (M4A) at 128 kbps where the browser can (Chrome and Safari on a Mac or PC). On the page it's a white pill player: play, a waveform you can click, drag or arrow through, the time, and 1×/1.25×/1.5×/2× speed. Only one plays at a time and closing its section pauses it. Files over 4 MB need `BLOB_READ_WRITE_TOKEN`; without it the builder squeezes long files to fit (down to 48 kbps mono) and says so.
 
 **Hero bubbles** are the numbers floating over the hero (300+ Fans). Four rows to start; Add a bubble goes up to eight, and the × on a row removes it. With five or more, every bubble on the page runs a little smaller so they still fit, on phones too. Bubbles five to eight are pink, yellow, mint and white.
 

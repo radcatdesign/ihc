@@ -148,6 +148,7 @@
     return ['<div class="p-cs__video">', '  <div class="c">', '    <div class="p-cs__video__inner">', ind(6, el), '    </div>', '  </div>', '</div>'].join('\n');
   };
   P.introGallery = function (p) {
+    if (p.layout === 'vertical') return introVertical(p);
     return [
       '<div class="p-cs__intro-gt">',
       '  <div class="c v--no-pad-mobile">',
@@ -174,6 +175,59 @@
       '  </div>',
       '</div>'
     ].join('\n');
+  };
+  // Intro photos, vertical layout: for posters and other tall work. Every photo shown whole,
+  // in a staggered wall next to the text (which stays put while the wall scrolls by).
+  // On phones the text comes first and the photos swipe sideways.
+  function introVertical(p) {
+    // figures go into two columns (1, 3, 5... and 2, 4, 6...); order keeps them in sequence when phones flatten the columns
+    var figs = (p.media || []).filter(function (m) { return m && m.src; }).map(function (m, i) {
+      return figure(m, 'p-cs__x-vintro', m.caption).replace('<figure class="p-cs__x-vintro__fig"', '<figure class="p-cs__x-vintro__fig" style="order:' + i + '"');
+    });
+    var a = figs.filter(function (f, i) { return i % 2 === 0; }), b = figs.filter(function (f, i) { return i % 2 === 1; });
+    var items = figs.length < 2 ? figs : ['<div class="p-cs__x-vintro__col">', ind(2, a), '</div>', '<div class="p-cs__x-vintro__col v--b">', ind(2, b), '</div>'];
+    var text = String(p.html || '').trim();
+    return [
+      '<div class="p-cs__intro-gt v--vertical">',
+      '  <div class="c">',
+      '    <div class="p-cs__x-vintro' + (text ? '' : ' v--no-text') + '" data-count="' + figs.length + '">',
+      text ? '      <div data-line-anim-bk="" data-visible-bk="" class="p-cs__x-vintro__text w-richtext">\n' + ind(8, richText(p.html)) + '\n      </div>' : '',
+      items.length ? '      <div class="p-cs__x-vintro__wall" data-custom-mouse-ignore="drag">\n' + ind(8, items) + '\n      </div>' : '',
+      '    </div>',
+      '  </div>',
+      '</div>'
+    ].filter(Boolean).join('\n');
+  }
+  // Audio: a radio spot, a podcast clip, a soundtrack. The waveform comes from the
+  // builder (p.peaks, 0-100) so the page never has to download the file to draw it.
+  function clock(sec) {
+    sec = Math.max(0, Math.round(+sec || 0));
+    var h = Math.floor(sec / 3600), m = Math.floor(sec / 60) % 60, s2 = sec % 60;
+    return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (s2 < 10 ? '0' : '') + s2;
+  }
+  P.audio = function (p) {
+    if (!p.src) return '';
+    var peaks = (p.peaks && p.peaks.length ? p.peaks : []).slice(0, 200);
+    if (!peaks.length) for (var i = 0; i < 96; i++) peaks.push(30 + Math.round(25 * Math.abs(Math.sin(i * 0.7)) + 20 * Math.abs(Math.sin(i * 0.23))));
+    var title = p.title || 'Listen';
+    var bars = peaks.map(function (v) { return '<i style="--h:' + Math.max(6, Math.min(100, +v || 0)) + '%"></i>'; }).join('');
+    var type = /\.m4a(\?|$)/i.test(p.src) ? 'audio/mp4' : /\.mp3(\?|$)/i.test(p.src) ? 'audio/mpeg' : '';
+    return [
+      '<div class="p-cs__x-audio" data-audio="" data-custom-mouse-ignore="drag">',
+      '  <div class="c">',
+      '    <div class="p-cs__x-audio__card">',
+      '      <button type="button" class="p-cs__x-audio__play" aria-label="Play ' + attr(title) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13a1 1 0 0 0 1.5.9l10.2-6.5a1 1 0 0 0 0-1.7L9.5 4.6A1 1 0 0 0 8 5.5z"/><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>',
+      '      <div class="p-cs__x-audio__main">',
+      '        <div class="p-cs__x-audio__top"><span class="p-cs__x-audio__title">' + esc(title) + '</span><span class="p-cs__x-audio__time"><span data-audio-now="">0:00</span> / <span data-audio-dur="">' + (p.duration ? clock(p.duration) : '0:00') + '</span></span></div>',
+      '        <div class="p-cs__x-audio__wave" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="' + Math.round(+p.duration || 0) + '" aria-valuenow="0" aria-valuetext="0:00">' + bars + '</div>',
+      '      </div>',
+      '      <button type="button" class="p-cs__x-audio__speed" aria-label="Playback speed">1×</button>',
+      '    </div>',
+      p.caption ? '    <p class="p-cs__x-cap p-cs__x-audio__cap">' + esc(p.caption) + '</p>' : '',
+      '    <audio preload="none" src="' + attr(p.src) + '"' + (type ? ' type="' + type + '"' : '') + '></audio>',
+      '  </div>',
+      '</div>'
+    ].filter(Boolean).join('\n');
   };
   P.raw = function (p) {
     return String(p.html || '');

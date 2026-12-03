@@ -49,8 +49,12 @@
    "media": [
     {
      "type": "image",
-     "src": "/images/6a175173876668f21ab5259f_pixar_DPdinner_photo-by-meghanmcneer_120-p-2000.avif",
-     "alt": ""
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/pixar-dpdinner-photo-by-meghanmcneer-181-ufRpWNbSOSKfZvz3LSkZHOxOwnaVGr.webp",
+     "w": 2000,
+     "h": 3000,
+     "orig": 6172902,
+     "bytes": 272428
     },
     {
      "type": "image",
@@ -95,6 +99,15 @@
      "media": [
       {
        "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/pixar-dpdinner-photo-by-meghanmcneer-181-T0E2z9NKpeLPCHY70kvm8M4ONBeHYu.webp",
+       "w": 2000,
+       "h": 3000,
+       "orig": 6172902,
+       "bytes": 272428
+      },
+      {
+       "type": "image",
        "src": "/images/6a175f807db7a603d7e2886e_dreamproductions_decor_02-p-2000.avif",
        "alt": ""
       },
@@ -110,18 +123,17 @@
       },
       {
        "type": "image",
-       "src": "/images/6a1756fb46bd08018fb305b3_pixar_DPdinner_photo-by-meghanmcneer_181-p-2000.avif",
-       "alt": ""
-      },
-      {
-       "type": "image",
        "src": "/images/6a175172411443935beb3681_dreamproductions_main_06-p-2000.avif",
        "alt": ""
       },
       {
        "type": "image",
-       "src": "/images/6a1756fa1fdaacf23f013212_pixar_DPdinner_photo-by-meghanmcneer_244-p-2000.avif",
-       "alt": ""
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/pixar-dpdinner-photo-by-meghanmcneer-244-x7Ah9cS261FN1LWCMFrlqUd4Ve77xp.webp",
+       "w": 2000,
+       "h": 3000,
+       "orig": 5550310,
+       "bytes": 117170
       }
      ]
     }
@@ -190,13 +202,21 @@
       },
       {
        "type": "image",
-       "src": "/images/6a175f7f876668f21aba0a3b_pixar_DPdinner_photo-by-meghanmcneer_076-p-2000.avif",
-       "alt": ""
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/pixar-dpdinner-photo-by-meghanmcneer-053r-4x5-IvHiSMUIw7a9tm1RzMbUCoQcQcTufE.webp",
+       "w": 2000,
+       "h": 2500,
+       "orig": 16066668,
+       "bytes": 421010
       },
       {
        "type": "image",
-       "src": "/images/6a175f7f3af3682af6cf6b78_pixar_DPdinner_photo-by-meghanmcneer_103-p-2000.avif",
-       "alt": ""
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/pixar-dpdinner-photo-by-meghanmcneer-015r-4x5-Xd77h20OchAgIDRT6p8DP8RqTfwT5Z.webp",
+       "w": 2000,
+       "h": 2500,
+       "orig": 14147028,
+       "bytes": 420834
       },
       {
        "type": "image",
@@ -257,5 +277,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-02T01:05:38.165Z"
+ "updatedAt": "2026-12-03T00:09:47.658Z"
 }

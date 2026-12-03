@@ -31,7 +31,7 @@
    "homepage": false,
    "noindex": false,
    "thumb": "/images/6a763439dc7cb86e310fe01e_09062023-Haunting-in-Venice-Screening-101987-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-02T21:47:48.370Z",
    "category": "Film",
    "year": "2023",
    "month": "Sep",
@@ -182,7 +182,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/660b6f6afb0a396cb2164cfc_65daf5b421dd9c336d38d605_photo-jul-29-2-56-41-pm-1800x-201-t800.webp",
-   "updatedAt": "2026-12-02T02:08:47.094Z",
+   "updatedAt": "2026-12-03T01:15:50.303Z",
    "category": "Music",
    "year": "2021",
    "month": "Jul",
@@ -192,7 +192,7 @@
     "Content Production"
    ],
    "awards": [
-    "Reggie Awards"
+    "Silver Reggie Award"
    ],
    "sections": 6
   },
@@ -406,7 +406,7 @@
    "homepage": false,
    "noindex": false,
    "thumb": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/dsc01413-s7HWMOZKvhGAc4mIeXPihgtcOSm5E4.webp",
-   "updatedAt": "2026-11-21T01:57:34.148Z",
+   "updatedAt": "2026-12-03T14:47:02.000Z",
    "category": "",
    "year": "2026",
    "month": "Oct",
@@ -419,7 +419,7 @@
     "Technical Design"
    ],
    "awards": [],
-   "sections": 6
+   "sections": 7
   },
   {
    "slug": "darby-and-the-dead",
@@ -533,7 +533,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-t800.webp",
-   "updatedAt": "2026-12-02T01:05:38.165Z",
+   "updatedAt": "2026-12-03T00:09:47.658Z",
    "category": "Television",
    "year": "",
    "month": "",
@@ -786,7 +786,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/6754a7a561f803b340b16307_gog-t800.webp",
-   "updatedAt": "2026-12-02T02:07:44.090Z",
+   "updatedAt": "2026-12-03T01:15:17.527Z",
    "category": "Film",
    "year": "2023",
    "month": "May",
@@ -797,8 +797,8 @@
     "Event Production"
    ],
    "awards": [
-    "Ex Awards",
-    "Clio Shortlist"
+    "Clio Shortlist",
+    "Ex Awards Winner"
    ],
    "sections": 4
   },
@@ -810,7 +810,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/69fa4bc47f4b19095b505fb9_YASI7589-t800.webp",
-   "updatedAt": "2026-12-02T01:52:16.143Z",
+   "updatedAt": "2026-12-03T01:12:30.279Z",
    "category": "Music",
    "year": "",
    "month": "",
@@ -820,7 +820,8 @@
     "Fabrication"
    ],
    "awards": [
-    "Ex Awards"
+    "Ex Awards Gold Finalist",
+    "Clio Music Gold"
    ],
    "sections": 3
   },
@@ -1294,7 +1295,7 @@
    "homepage": true,
    "noindex": false,
    "thumb": "/images/67531b71d92b7dc6ec8989b9_IMG_3273-t800.webp",
-   "updatedAt": "",
+   "updatedAt": "2026-12-03T01:10:57.332Z",
    "category": "Film",
    "year": "",
    "month": "",
@@ -1306,7 +1307,8 @@
     "Digital Strategy"
    ],
    "awards": [
-    "Clio Shortlist"
+    "Clio Shortlist",
+    "Ex Award Winner"
    ],
    "sections": 4
   },
@@ -1477,7 +1479,7 @@
    "homepage": false,
    "noindex": false,
    "thumb": "/images/6af27599d528921f9c87e100_DSC_5781-p-2000.webp",
-   "updatedAt": "2026-11-21T01:11:44.051Z",
+   "updatedAt": "2026-12-03T01:20:25.559Z",
    "category": "Film",
    "year": "2026",
    "month": "Oct",
@@ -1598,7 +1600,7 @@
    "homepage": false,
    "noindex": false,
    "thumb": "/images/6af3b9b40febc0ed4dda26c9_THG_SOTR_album-p-2000.webp",
-   "updatedAt": "2026-11-19T23:53:41.000Z",
+   "updatedAt": "2026-12-03T14:47:02.000Z",
    "category": "Film",
    "year": "2026",
    "month": "Aug",
@@ -2027,20 +2029,32 @@
    "slug": "bronze-clio"
   },
   {
+   "name": "Clio Music Gold",
+   "slug": "clio-music-gold"
+  },
+  {
    "name": "Clio Shortlist",
    "slug": "clio-shortlist"
   },
   {
-   "name": "Ex Awards",
-   "slug": "ex-awards"
+   "name": "Ex Award Winner",
+   "slug": "ex-award-winner"
   },
   {
-   "name": "Reggie Awards",
-   "slug": "reggie-awards"
+   "name": "Ex Awards Gold Finalist",
+   "slug": "ex-awards-gold-finalist"
+  },
+  {
+   "name": "Ex Awards Winner",
+   "slug": "ex-awards-winner"
   },
   {
    "name": "Silver Clio",
    "slug": "silver-clio"
+  },
+  {
+   "name": "Silver Reggie Award",
+   "slug": "silver-reggie-award"
   }
  ],
  "categories": [

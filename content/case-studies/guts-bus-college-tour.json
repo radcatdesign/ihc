@@ -212,9 +212,13 @@
  },
  "awards": [
   {
-   "name": "Ex Awards",
-   "slug": "ex-awards"
+   "name": "Ex Awards Gold Finalist",
+   "slug": "ex-awards-gold-finalist"
+  },
+  {
+   "name": "Clio Music Gold",
+   "slug": "clio-music-gold"
   }
  ],
- "updatedAt": "2026-12-02T01:52:16.143Z"
+ "updatedAt": "2026-12-03T01:12:30.279Z"
 }
