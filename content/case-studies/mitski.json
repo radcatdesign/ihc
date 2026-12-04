@@ -57,17 +57,91 @@
  "introPieces": [
   {
    "type": "introGallery",
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-main-01-URQsL3DK4BDa8MCH6Fx3Zf9MdVBj7D.webp",
+     "w": 1200,
+     "h": 795,
+     "orig": 839896,
+     "bytes": 262898
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-main-02-rwCMNQu38ewzWCM3enWx17C2UWnj8w.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 5902663,
+     "bytes": 418778
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-main-03-h3U5nZF2ezIOAyG5fJP3nKJFiJnScm.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 8563406,
+     "bytes": 311702
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-main-04-XLyyjR2NRyFfi7ITRllQD580UMt2Rn.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 4088065,
+     "bytes": 126748
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-main-05-MFGSwpXSmtnBpIJwXxKHGrdt2FQm9X.webp",
+     "w": 1200,
+     "h": 795,
+     "orig": 453354,
+     "bytes": 72070
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-main-06-NmMUm8B0C4r5KSHzyzcjKNJmj7TpX2.webp",
+     "w": 1145,
+     "h": 759,
+     "orig": 624628,
+     "bytes": 100148
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-main-07-y759C2V1wmsQRl5aop6z4eZybUtLra.webp",
+     "w": 1200,
+     "h": 795,
+     "orig": 726371,
+     "bytes": 167988
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-main-08-ZosNFAocowIxSyhFq54wMY3LqilB7D.webp",
+     "w": 1200,
+     "h": 795,
+     "orig": 516887,
+     "bytes": 118202
+    }
+   ],
    "html": "<p>Through a collaboration between Secretly Group and Spotify, the Tansy House came to life as an immersive experience for fans.</p><p>Set in the same venue as Mitski’s multi-day residency, the installation brought the central concept of her new album, Nothing’s About to Happen to Me, to life. A select group of fans, creators, and press got an early look before the installation opened to the public in the days that followed.</p><p>Inside, each room offered a vignette filled with discoveries and interactive elements, immersing guests in the album’s narrative.</p>"
   }
  ],
  "sections": [
   {
-   "title": "xxx",
+   "title": "activation details",
    "pieces": [
     {
-     "type": "text",
-     "html": ""
+     "type": "text2",
+     "left": "<p>For opening night, we partnered with Spotify to offer an exclusive preview with a surprise performance, creating a memorable start to the experience. In collaboration with local artist Cate Pasquarelli, we created miniature dioramas that brought the Tansy House to life. They offered an eerie, stylized preview of the world inside and highlighted key elements of the installation. Each room revealed its own details.&nbsp;</p>",
+     "right": "The living room was layered with books and sculptural elements, with a vintage computer for guests to leave handwritten notes. In the kitchen, a table and china hutch sat beneath a suspended grid of chicken wire and cable, with fruit hanging overhead. The vanity featured a large mirror with scattered tchotchkes, vintage photographs, and newspaper clippings. The bedroom centered on an unmade bed surrounded by books, plants, and hidden easter eggs."
     },
     {
      "type": "gallery",
@@ -76,12 +150,11 @@
    ]
   },
   {
-   "title": "xxx",
+   "title": "photo moment",
    "pieces": [
     {
-     "type": "text2",
-     "left": "",
-     "right": ""
+     "type": "text",
+     "html": "<p>The Big White Cat photo moment featured a large-scale album-cover backdrop styled as a vignette for guests to pose in and interactive moments invited guests to leave their own mark. They could record a personal message for Mitski on a vintage red phone or create notes and small artworks to take home at a stationery station stocked with custom Tansy House paper, crayons, and lyric-based stamps.</p>"
     },
     {
      "type": "gallery",
@@ -147,5 +220,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-04T16:43:16.187Z"
+ "updatedAt": "2026-12-04T16:52:32.365Z"
 }
