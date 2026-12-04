@@ -151,12 +151,14 @@ const el = (tag, attrs = {}, ...kids) => {
 // Shows the crop step for each photo. Resolves to [{ file, crop }] in order, where crop is
 // { x, y, w, h } in the photo's own pixels or null for the whole photo. Photos the person
 // cancels on are left out. `ratio` picks the starting shape, e.g. '1:1' for a bubble.
-export async function cropPhotos(files, { ratio = 'original', maxW = 2400 } = {}) {
+// slot: the shape a block shows photos at, offered first in the crop step:
+//   { label, ratio, safe: { w, h }, note }  (safe = the centered share that every screen size keeps)
+export async function cropPhotos(files, { ratio = 'original', maxW = 2400, slot = null } = {}) {
   const out = [];
   let rest = false;
   for (let i = 0; i < files.length; i++) {
     if (rest) { out.push({ file: files[i], crop: null }); continue; }
-    const r = await cropOne(files[i], { ratio, index: i, total: files.length, maxW });
+    const r = await cropOne(files[i], { ratio, index: i, total: files.length, maxW, slot });
     if (r.action === 'cancel') break;
     if (r.action === 'rest') { rest = true; out.push({ file: files[i], crop: null }); continue; }
     if (r.ratio) ratio = r.ratio; // keep the chosen shape for the next photo
@@ -165,15 +167,19 @@ export async function cropPhotos(files, { ratio = 'original', maxW = 2400 } = {}
   return out;
 }
 
-function cropOne(file, { ratio, index, total, maxW }) {
+function cropOne(file, { ratio, index, total, maxW, slot }) {
   return new Promise((resolve) => {
     const url = URL.createObjectURL(file);
     const img = el('img', { alt: '', draggable: 'false' });
     const handles = ['nw', 'n', 'ne', 'e', 'se', 's', 'sw', 'w'].map((d) => el('i', { 'data-h': d }));
-    const box = el('div', { class: 'crop-box', tabindex: '0', role: 'group', 'aria-label': 'Crop area. Drag to move, drag the corners to resize. Arrow keys move it.' }, handles);
+    const shapes = slot ? [['slot', slot.label]].concat(RATIOS) : RATIOS;
+    // dashed guide: the part of the photo that phones and smaller windows still show
+    const safe = slot && slot.safe ? el('b', { class: 'crop-safe', 'aria-hidden': 'true', style: `left:${(1 - slot.safe.w) * 50}%;right:${(1 - slot.safe.w) * 50}%;top:${(1 - slot.safe.h) * 50}%;bottom:${(1 - slot.safe.h) * 50}%` }) : null;
+    const box = el('div', { class: 'crop-box', tabindex: '0', role: 'group', 'aria-label': 'Crop area. Drag to move, drag the corners to resize. Arrow keys move it.' }, handles, safe);
     const frame = el('div', { class: 'crop-frame' }, img, box);
     const sizeOut = el('span', { class: 'crop-size' });
-    const shapeBtns = RATIOS.map(([k, label]) => el('button', { type: 'button', class: 'chip', 'data-r': k, onclick: () => setRatio(k) }, label));
+    const shapeBtns = shapes.map(([k, label]) => el('button', { type: 'button', class: 'chip', 'data-r': k, onclick: () => setRatio(k) }, label));
+    const slotNote = slot && slot.note ? el('span', { class: 'crop-note' }, slot.note) : null;
     const done = (res) => { document.removeEventListener('keydown', onKey, true); wrap.remove(); URL.revokeObjectURL(url); resolve(res); };
     const cropBtn = el('button', { type: 'button', class: 'btn primary', onclick: () => done({ action: 'crop', crop: toPixels(), ratio: cur }) }, 'Crop');
     const fullBtn = el('button', { type: 'button', class: 'btn ghost', onclick: () => done({ action: 'crop', crop: null, ratio: cur }) }, 'Use full photo');
@@ -181,7 +187,7 @@ function cropOne(file, { ratio, index, total, maxW }) {
       el('div', { class: 'modal crop-modal' },
         el('div', { class: 'crop-head' }, el('h2', {}, 'Crop photo'), total > 1 ? el('span', { class: 'crop-count' }, `${index + 1} of ${total}`) : null, el('span', { class: 'crop-name' }, file.name)),
         el('div', { class: 'crop-stage' }, frame),
-        el('div', { class: 'crop-bar' }, el('div', { class: 'chips crop-shapes', role: 'group', 'aria-label': 'Shape' }, shapeBtns), sizeOut),
+        el('div', { class: 'crop-bar' }, el('div', { class: 'chips crop-shapes', role: 'group', 'aria-label': 'Shape' }, shapeBtns), el('div', { class: 'crop-meta' }, slotNote, sizeOut)),
         el('div', { class: 'actions' },
           el('button', { type: 'button', class: 'btn ghost', onclick: () => done({ action: 'cancel' }) }, total - index > 1 ? 'Cancel the rest' : 'Cancel'),
           total - index > 1 ? el('button', { type: 'button', class: 'btn ghost', onclick: () => done({ action: 'rest' }) }, 'Use full photos for the rest') : null,
@@ -194,6 +200,7 @@ function cropOne(file, { ratio, index, total, maxW }) {
     const aspect = (k) => {
       if (k === 'original') return NW / NH;
       if (k === 'free') return 0;
+      if (k === 'slot') return slot.ratio;
       const [a, b] = k.split(':').map(Number);
       return a / b;
     };
@@ -209,6 +216,8 @@ function cropOne(file, { ratio, index, total, maxW }) {
       else if (A) R = fitRect(A);
       shapeBtns.forEach((b) => b.setAttribute('aria-pressed', b.dataset.r === k ? 'true' : 'false'));
       box.classList.toggle('free', !A);
+      box.classList.toggle('on-slot', k === 'slot');
+      if (slotNote) slotNote.hidden = k !== 'slot';
       paint();
     }
     const toPixels = () => {
@@ -289,7 +298,7 @@ function cropOne(file, { ratio, index, total, maxW }) {
       box.focus();
     };
     img.onerror = () => done({ action: 'crop', crop: null }); // can't show it (HEIC on Chrome, say); let the upload step explain
-    const start = RATIOS.some(([k]) => k === ratio) ? ratio : 'original';
+    const start = shapes.some(([k]) => k === ratio) ? ratio : 'original';
     shapeBtns.forEach((b) => b.setAttribute('aria-pressed', b.dataset.r === start ? 'true' : 'false'));
     img.src = url;
     document.body.append(wrap);
