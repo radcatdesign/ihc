@@ -92,7 +92,7 @@
  ],
  "sections": [],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "We collaborated with 6 creators who specialize in design to create a poster series positioned as capital propaganda to live across social media.",
    "href": "/case-study/the-hunger-games-sunrise-on-the-reaping",
@@ -120,5 +120,6 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-03T14:47:02.000Z"
+ "updatedAt": "2026-12-03T19:20:00.968Z",
+ "awards": []
 }

@@ -84,6 +84,7 @@ const I = (p, vb = '0 0 24 24') => `<svg viewBox="${vb}" fill="none" stroke="cur
 const ICON = {
   grip: `<svg viewBox="0 0 12 20" fill="currentColor" aria-hidden="true"><circle cx="3" cy="4" r="1.6"/><circle cx="9" cy="4" r="1.6"/><circle cx="3" cy="10" r="1.6"/><circle cx="9" cy="10" r="1.6"/><circle cx="3" cy="16" r="1.6"/><circle cx="9" cy="16" r="1.6"/></svg>`,
   trash: I('<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>'),
+  crop: I('<path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/>'),
   copy: I('<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>'),
   up: I('<path d="M12 19V5M5 12l7-7 7 7"/>'),
   down: I('<path d="M12 5v14M5 12l7 7 7-7"/>'),
@@ -1701,7 +1702,7 @@ const EDIT = {
     const hint = h('small', {}, (p.layout || 'slider') === 'slider' && mostlyTall ? 'These photos are mostly tall. Vertical shows each one whole.' : 'Vertical suits posters, phone screens and story frames: every photo whole, in a wall next to the text.');
     return h('div', { class: 'stack' },
       h('div', { class: 'row' },
-        mediaTray(p, { note: p.layout === 'vertical' ? 'Shown whole, two across. Tall photos work best.' : 'Sits on the left, next to the text.' }),
+        mediaTray(p, p.layout === 'vertical' ? { note: 'Shown whole, two across. Tall photos work best.' } : { kind: 'intro', note: 'Sits on the left, next to the text, cropped to the slider’s shape. Hover a photo and click the crop button to reframe it.' }),
         rte(p.html, (v) => { p.html = v; typed(); }, { placeholder: 'The short story of the project' })),
       h('div', { class: 'field' }, h('span', {}, 'Layout'),
         seg([['slider', 'Slider'], ['vertical', 'Vertical']], p.layout || 'slider', (v) => { if (v === 'slider') delete p.layout; else p.layout = v; commit(); }),
@@ -2029,9 +2030,15 @@ async function uploadBlob(blob, name, onProgress) {
   return r.url;
 }
 
-const SIZES = { gallery: 2000, big: 2400, duo: 1600, hero: 2400, bubble: 800, bg: 1600, logo: 400, vhero: 1600 };
+const SIZES = { gallery: 2000, intro: 2000, big: 2400, duo: 1600, hero: 2400, bubble: 800, bg: 1600, logo: 400, vhero: 1600 };
 // The crop step's starting shape for each kind of slot
 const CROP_START = { bubble: '1:1', vhero: '9:16' };
+// Blocks that show photos at a fixed shape. The crop step offers that shape first and starts on it.
+// Intro slider: 800 x 530 on desktop. Narrower screens keep the height and trim the sides (phones show
+// about the middle 78%); 768 to 991 px windows keep the width and trim top and bottom (about 76% left).
+const SLOTS = {
+  intro: { label: 'Slider', ratio: 800 / 530, safe: { w: 0.775, h: 0.76 }, note: 'Phones and smaller windows trim to the dashed line.' },
+};
 const isPhoto = (f) => /^image\//.test(f.type) && !/^image\/(gif|svg\+xml)$/.test(f.type);
 
 // Runs the crop step for the photos in a drop (logos, GIFs, SVGs and videos skip it).
@@ -2039,7 +2046,7 @@ const isPhoto = (f) => /^image\//.test(f.type) && !/^image\/(gif|svg\+xml)$/.tes
 async function prepareFiles(files, kind, { raw = false, ratio = '' } = {}) {
   const croppable = raw || kind === 'logo' ? [] : files.filter(isPhoto);
   if (!croppable.length) return files.map((file) => ({ file, crop: null }));
-  const done = await cropPhotos(croppable, { ratio: ratio || CROP_START[kind] || 'original', maxW: SIZES[kind] || 2000 });
+  const done = await cropPhotos(croppable, { ratio: ratio || (SLOTS[kind] ? 'slot' : CROP_START[kind] || 'original'), maxW: SIZES[kind] || 2000, slot: SLOTS[kind] || null });
   const picked = new Map(done.map((d) => [d.file, d.crop]));
   return files.filter((f) => !croppable.includes(f) || picked.has(f)).map((file) => ({ file, crop: picked.get(file) || null }));
 }
@@ -2129,6 +2136,20 @@ function endUpload() { S.uploads = Math.max(0, S.uploads - 1); updateBar(); }
 
 // gallery tray: many images and Vimeo clips, sortable, shared between galleries
 // group: 'media' (galleries: photos + Vimeo), 'photos' (grid, social: photos + MP4 loops), 'logos'
+// Loads a photo that's already uploaded, as a File the crop step can open. Photos on this site load
+// directly; ones in Blob storage or on Webflow's CDN come through the builder API.
+async function photoFile(src) {
+  const local = src.startsWith('/') || src.startsWith(location.origin);
+  const r = await fetch(local ? src : '/api/builder/photo?url=' + encodeURIComponent(src), local ? {} : { headers: { 'x-builder-key': S.key } }).catch(() => null);
+  if (!r || !r.ok) {
+    const why = r ? await r.json().then((d) => d.error).catch(() => '') : '';
+    throw new Error((why || 'Couldn’t open this photo.') + ' Drop the original in again to crop it.');
+  }
+  const b = await r.blob();
+  const name = decodeURIComponent(src.split('?')[0].split('/').pop() || 'photo').replace(/\.\w+$/, '') + '.' + ((b.type.split('/')[1] || 'webp').replace('jpeg', 'jpg'));
+  return new File([b], name, { type: b.type || 'image/webp' });
+}
+
 function mediaTray(p, { note, group = 'media', kind = 'gallery', video = false, vimeo = true, add = 'Add photos', max = 0 } = {}) {
   p.media = p.media || [];
   const tray = h('div', { class: 'tray', 'data-owner': p._id, 'data-group': group });
@@ -2146,8 +2167,35 @@ function mediaTray(p, { note, group = 'media', kind = 'gallery', video = false, 
         type: 'button', class: 'alt' + (m.alt ? ' has' : ''), title: m.alt ? 'Alt text: ' + m.alt : 'Describe this photo for screen readers',
         onclick: () => altModal(m, () => { t.querySelector('.alt').classList.toggle('has', !!m.alt); typed(); }),
       }, 'Alt'),
+      what === 'photo' && group !== 'logos' && !m._up && m.src && !/\.(gif|svg)(\?|$)/i.test(m.src)
+        ? h('button', { type: 'button', class: 'crop', title: 'Crop this photo', 'aria-label': 'Crop this photo', onclick: () => recrop(m, t) }, svg('crop')) : null,
       h('button', { type: 'button', class: 'x', title: 'Remove', 'aria-label': 'Remove', onclick: () => { p.media = p.media.filter((x) => x !== m); commit(); } }, svg('x')));
     return t;
+  };
+  // Re-crop a photo that's already in the block: opens the crop step on the uploaded copy,
+  // then uploads the new crop in its place (alt text stays).
+  const recrop = async (m, t) => {
+    let file;
+    try { file = await photoFile(m.src); } catch (e) { toast(e.message, 'err', 7000); return; }
+    const [one] = await prepareFiles([file], kind);
+    if (!one || !one.crop || !p.media.includes(m)) return; // cancelled, or kept the whole photo
+    const phase = h('span', { class: 'phase' });
+    t.classList.add('uploading'); t.append(phase);
+    try {
+      startUpload();
+      const n = await processFile(one.file, kind, { crop: one.crop }, (pct, ph) => {
+        t.style.setProperty('--p', pct + '%'); t.dataset.phase = ph;
+        phase.textContent = ph === 'compress' ? (pct ? `Compressing ${pct}%` : 'Compressing') : `Uploading ${pct}%`;
+      });
+      Object.assign(m, n, { alt: m.alt });
+      if (!n.video) delete m.video;
+      t.replaceWith(tile(m));
+      commit({ redraw: false });
+      toast('Cropped.');
+    } catch (e) {
+      t.classList.remove('uploading'); phase.remove();
+      toast(e.message, 'err', 7000);
+    } finally { endUpload(); }
   };
   const addFiles = async (files) => {
     if (max && p.media.length + files.length > max) {

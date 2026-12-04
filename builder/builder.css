@@ -437,6 +437,9 @@ img { display: block; }
 .tile .alt { position: absolute; left: 5px; top: 5px; border: 0; border-radius: 99px; background: rgba(255, 255, 255, .9); font-size: 11px; font-weight: 700; padding: 2px 7px; opacity: 0; }
 .tile:hover .alt, .tile:focus-within .alt { opacity: 1; }
 .tile .alt.has { background: var(--ok); color: #fff; opacity: 1; }
+.tile .crop { position: absolute; right: 5px; bottom: 5px; width: 26px; height: 26px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .92); color: var(--ink); display: grid; place-items: center; opacity: 0; transition: opacity .12s; cursor: pointer; }
+.tile:hover .crop, .tile:focus-within .crop { opacity: 1; }
+.tile .crop svg { width: 14px; height: 14px; }
 .tile.uploading::after { content: ""; position: absolute; left: 0; bottom: 0; height: 5px; width: var(--p, 0%); background: var(--blue); transition: width .2s; }
 .tile.uploading img { opacity: .55; }
 .tile.uploading[data-phase="compress"]::after, .slot .bar[data-phase="compress"] { background: var(--yellow); }
@@ -500,6 +503,10 @@ video.thumb { width: 100%; height: auto; object-fit: cover; display: block; }
 .crop-shapes .chip:hover { border-color: var(--ink); }
 .crop-shapes .chip[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .crop-size { color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.crop-meta { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.crop-note { color: var(--ink-2); font-size: 12.5px; }
+.crop-safe { position: absolute; display: none; border: 1.5px dashed rgba(255, 255, 255, .85); border-radius: 2px; pointer-events: none; box-shadow: 0 0 0 1px rgba(0, 0, 0, .25); }
+.crop-box.on-slot .crop-safe { display: block; }
 .crop-modal .actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .crop-modal .actions .grow { flex: 1; }
 @media (max-width: 640px) {
@@ -798,7 +805,7 @@ video.thumb { width: 100%; height: auto; object-fit: cover; display: block; }
 
 /* touch screens: show photo controls without hovering */
 @media (hover: none) {
-  .tile .x, .tile .alt { opacity: 1; }
+  .tile .x, .tile .alt, .tile .crop { opacity: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {

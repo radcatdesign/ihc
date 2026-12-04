@@ -411,6 +411,70 @@
    ]
   },
   {
+   "title": "RENDER TO REALITY",
+   "pieces": [
+    {
+     "type": "fullGallery",
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/godzilla-minus-zero-premiere/picture1-NwOqflK7A1hlNAOxvMa3ztWwG8eGpq.webp",
+       "w": 1366,
+       "h": 685,
+       "orig": 1957969,
+       "bytes": 166756
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/godzilla-minus-zero-premiere/pic2-m2sFDz05l2HbLGOG6JuEjzQPXdTWhQ.webp",
+       "w": 924,
+       "h": 683,
+       "orig": 1120013,
+       "bytes": 107894
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/godzilla-minus-zero-premiere/3-suqtKcxyBdh8dO3VjKFdVPcMXZzvFG.webp",
+       "w": 1300,
+       "h": 685,
+       "orig": 1811011,
+       "bytes": 153316
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/godzilla-minus-zero-premiere/4-e8Fz4LMSPyHnKJzvdJUdLcO2UzVrNR.webp",
+       "w": 924,
+       "h": 685,
+       "orig": 1089416,
+       "bytes": 106536
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/godzilla-minus-zero-premiere/5-9HRIJqyN6SxIlgmWRhcvAJBkztQYyS.webp",
+       "w": 1337,
+       "h": 685,
+       "orig": 1889308,
+       "bytes": 158196
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/godzilla-minus-zero-premiere/6-yaGj5ZWTMNHyUJIRgISnz8nYWeBYpT.webp",
+       "w": 924,
+       "h": 685,
+       "orig": 1158262,
+       "bytes": 82968
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "WATCH THE RECAP",
    "pieces": [
     {
@@ -426,7 +490,7 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "For one night, the film cast and crew, industry elite, creators, and super fans came together to celebrate the unveiling of this latest chapter.",
    "href": "/case-study/godzilla-minus-zero-premiere",
@@ -454,6 +518,6 @@
    "video": ""
   }
  },
- "updatedAt": "2026-11-20T19:03:47.985Z",
+ "updatedAt": "2026-12-03T20:02:43.875Z",
  "awards": []
 }
