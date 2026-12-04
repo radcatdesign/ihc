@@ -1,0 +1,151 @@
+{
+ "slug": "mitski",
+ "pageId": "0298065e44e06f983f3fc22d",
+ "title": "Mitski",
+ "seoTitle": "Mitski",
+ "description": "Through a collaboration between Secretly Group and Spotify, the Tansy House became an immersive installation inspired by Mitski’s Nothing’s About to Happen to Me. First previewed by select fans, creators, and press, it later opened to the public, with interactive vignettes bringing the album’s narrative to life.\n",
+ "noindex": false,
+ "client": "Secretly Group",
+ "subtitle": "",
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-index-aXIAtVvkrngo9Y1HW4XPiRlOoG6MRD.webp",
+  "srcset": "",
+  "sizes": "",
+  "orig": 470625,
+  "bytes": 155092
+ },
+ "heroVimeo": "",
+ "stats": [
+  {
+   "value": "3.8K+",
+   "label": "Total Attendees"
+  },
+  {
+   "value": "11",
+   "label": "Days Live"
+  }
+ ],
+ "services": [
+  {
+   "name": "Creative Direction",
+   "slug": "creative-direction"
+  },
+  {
+   "name": "Environment Design",
+   "slug": "environment-design"
+  },
+  {
+   "name": "Technical Design",
+   "slug": "technical-design"
+  },
+  {
+   "name": "Narrative Development",
+   "slug": "narrative-development"
+  },
+  {
+   "name": "Event Production",
+   "slug": "event-production"
+  },
+  {
+   "name": "Fabrication",
+   "slug": "fabrication"
+  }
+ ],
+ "awards": [],
+ "headline": "",
+ "intro": "IHC BROUGHT THE TANSY HOUSE TO LIFE AS AN IMMERSIVE INSTALLATION TO CELEBRATE THE RELEASE OF MITSKI’S LATEST ALBUM.<br>",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [],
+   "html": "<p>Through a collaboration between Secretly Group and Spotify, the Tansy House came to life as an immersive experience for fans.</p><p>Set in the same venue as Mitski’s multi-day residency, the installation brought the central concept of her new album, Nothing’s About to Happen to Me, to life. A select group of fans, creators, and press got an early look before the installation opened to the public in the days that followed.</p><p>Inside, each room offered a vignette filled with discoveries and interactive elements, immersing guests in the album’s narrative.</p>"
+  }
+ ],
+ "sections": [
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text2",
+     "left": "",
+     "right": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "WATCH THE RECAP",
+   "pieces": [
+    {
+     "type": "video"
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "Through a collaboration between Secretly Group and Spotify, the Tansy House became an immersive installation inspired by Mitski’s Nothing’s About to Happen to Me.",
+   "href": "/case-study/mitski",
+   "month": "Feb",
+   "year": "2026",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Music",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-04T16:43:16.187Z"
+}
