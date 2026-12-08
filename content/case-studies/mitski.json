@@ -141,16 +141,80 @@
     {
      "type": "text2",
      "left": "<p>For opening night, we partnered with Spotify to offer an exclusive preview with a surprise performance, creating a memorable start to the experience. In collaboration with local artist Cate Pasquarelli, we created miniature dioramas that brought the Tansy House to life. They offered an eerie, stylized preview of the world inside and highlighted key elements of the installation. Each room revealed its own details.&nbsp;</p>",
-     "right": "The living room was layered with books and sculptural elements, with a vintage computer for guests to leave handwritten notes. In the kitchen, a table and china hutch sat beneath a suspended grid of chicken wire and cable, with fruit hanging overhead. The vanity featured a large mirror with scattered tchotchkes, vintage photographs, and newspaper clippings. The bedroom centered on an unmade bed surrounded by books, plants, and hidden easter eggs."
+     "right": "The living room showcased sculptural elements and books, with a vintage computer for guests to leave notes. In the kitchen, a table and china hutch sat beneath a suspended grid of chicken wire, with overhanging fruit. The vanity featured a large mirror with scattered tchotchkes, vintage photographs, and newspaper clippings. The bedroom centered on an unmade bed surrounded by books, plants, and hidden easter eggs."
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-01-iKpFc4TvcwPCM5C5s5rabGDKDBqryV.webp",
+       "w": 1200,
+       "h": 1500,
+       "orig": 361138,
+       "bytes": 102284
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-02-wLXPIhW1SYE94Hp5WwZQHZI7aFaGPF.webp",
+       "w": 1200,
+       "h": 1500,
+       "orig": 601903,
+       "bytes": 192536
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-03-lE35Fs4eMI1IPaUXystsS0lsbeCFSp.webp",
+       "w": 2000,
+       "h": 1600,
+       "orig": 9673992,
+       "bytes": 304994
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-06-s01ztABwGDqC9NW4rBP0wvyiRMqkkU.webp",
+       "w": 2000,
+       "h": 2497,
+       "orig": 5735496,
+       "bytes": 898808
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-07-pJp57XylOHbLW3CagB0daqPYmfgknE.webp",
+       "w": 1200,
+       "h": 1500,
+       "orig": 791914,
+       "bytes": 363102
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-09-xBoHW5XHize9lKpWkNqP1VKbVkOLoT.webp",
+       "w": 1200,
+       "h": 1500,
+       "orig": 446995,
+       "bytes": 130064
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-12-gTmE6fnQBijHNr04mqPAm7xn3bLwTv.webp",
+       "w": 1200,
+       "h": 1500,
+       "orig": 568605,
+       "bytes": 245648
+      }
+     ]
     }
    ]
   },
   {
-   "title": "photo moment",
+   "title": "Fan Moments",
    "pieces": [
     {
      "type": "text",
@@ -158,33 +222,53 @@
     },
     {
      "type": "gallery",
-     "media": []
-    }
-   ]
-  },
-  {
-   "title": "xxx",
-   "pieces": [
-    {
-     "type": "text",
-     "html": ""
-    },
-    {
-     "type": "gallery",
-     "media": []
-    }
-   ]
-  },
-  {
-   "title": "xxx",
-   "pieces": [
-    {
-     "type": "text",
-     "html": ""
-    },
-    {
-     "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-04-W036MfLBLq68KKTvcmkxzJvh2sPYI6.webp",
+       "w": 2000,
+       "h": 1600,
+       "orig": 4133677,
+       "bytes": 129250
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-08-dsbBGXlslMw51raJ2656vFLQ8fiFKH.webp",
+       "w": 1200,
+       "h": 1500,
+       "orig": 679374,
+       "bytes": 279718
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-10-Lzcg7r49XjUPcdljL3V2tIlyVaG6Z7.webp",
+       "w": 1200,
+       "h": 1500,
+       "orig": 659976,
+       "bytes": 294932
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-11-tOCdlfWtLVRCRMh6mqvnmeGhZia5fR.webp",
+       "w": 1200,
+       "h": 669,
+       "orig": 609411,
+       "bytes": 99508
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/mitski/mitski-activationdetails-11-HBectsxbtWgqfj24ly4JAMCz2v8KoT.webp",
+       "w": 1200,
+       "h": 816,
+       "orig": 609411,
+       "bytes": 114308
+      }
+     ]
     }
    ]
   },
@@ -192,7 +276,13 @@
    "title": "WATCH THE RECAP",
    "pieces": [
     {
-     "type": "video"
+     "type": "video",
+     "vimeo": "1251805472",
+     "hash": "",
+     "w": 1280,
+     "h": 1600,
+     "title": "Secretly Group: Mitski",
+     "thumb": "https://i.vimeocdn.com/video/2232773545-70b9f01276fac74e06365b7297bee41dcf3073992bab91583c178bbb8a7ea08c-d_1280?region=us"
     }
    ]
   }
@@ -220,5 +310,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-04T16:52:32.365Z"
+ "updatedAt": "2026-12-08T17:37:09.760Z"
 }
