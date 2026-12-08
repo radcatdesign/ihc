@@ -114,3 +114,26 @@
   window.addEventListener('resize', soon);
   [1300, 2500, 5000].forEach(function (ms) { setTimeout(fitAll, ms); });
 })();
+
+// Vertical intro videos: swap the thumbnail for the Vimeo player when someone clicks play.
+(function () {
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('.p-cs__x-vintro__play') : null;
+    if (!b) return;
+    var src = b.getAttribute('data-vimeo');
+    if (!src) return;
+    e.preventDefault();
+    var frame = document.createElement('div');
+    frame.className = 'p-cs__x-vintro__frame';
+    frame.style.aspectRatio = b.style.aspectRatio;
+    var f = document.createElement('iframe');
+    f.src = src + (src.indexOf('?') > -1 ? '&' : '?') + 'autoplay=1';
+    f.setAttribute('allow', 'autoplay; fullscreen; picture-in-picture');
+    f.setAttribute('allowfullscreen', '');
+    f.setAttribute('frameborder', '0');
+    f.title = b.getAttribute('data-title') || 'Video';
+    frame.appendChild(f);
+    b.parentNode.replaceChild(frame, b);
+    f.focus();
+  });
+})();

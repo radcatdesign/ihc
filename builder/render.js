@@ -179,9 +179,25 @@
   // Intro photos, vertical layout: for posters and other tall work. Every photo shown whole,
   // in a staggered wall next to the text (which stays put while the wall scrolls by).
   // On phones the text comes first and the photos swipe sideways.
+  // A video in the vertical intro wall. Vimeo shows its thumbnail with a play button and only loads
+  // the player when someone clicks it (cs-blocks.js), so a wall of clips doesn't load a wall of players.
+  function vintroVideo(m, i) {
+    var w = +m.w || 9, hh = +m.h || 16;
+    var ratio = ' style="aspect-ratio:' + w + ' / ' + hh + '"';
+    var cap = m.caption ? '<figcaption class="p-cs__x-cap">' + esc(m.caption) + '</figcaption>' : '';
+    var body;
+    if (m.file) body = nativeVideo(m, 'p-cs__x-vintro__media');
+    else if (m.embed) body = '<div class="p-cs__x-vintro__frame"' + ratio + '>' + m.embed + '</div>';
+    else if (m.thumb) body = '<button type="button" class="p-cs__x-vintro__play" data-vimeo="' + attr(vimeoSrc(m)) + '" data-title="' + attr(m.title || '') + '"' + ratio + ' aria-label="Play ' + attr(m.title || 'video') + '">' +
+      '<img class="p-cs__x-vintro__media" decoding="async" loading="lazy" src="' + attr(m.thumb) + '" alt="" width="' + w + '" height="' + hh + '" />' +
+      '<span class="p-cs__x-vintro__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.9l10.2-6.5a1 1 0 0 0 0-1.7L9.5 4.6A1 1 0 0 0 8 5.5z"/></svg></span></button>';
+    else body = '<div class="p-cs__x-vintro__frame"' + ratio + '><iframe src="' + attr(vimeoSrc(m)) + '" loading="lazy" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" title="' + attr(m.title || '') + '"></iframe></div>';
+    return '<figure class="p-cs__x-vintro__fig v--video" style="order:' + i + '">' + body + cap + '</figure>';
+  }
   function introVertical(p) {
     // figures go into two columns (1, 3, 5... and 2, 4, 6...); order keeps them in sequence when phones flatten the columns
-    var figs = (p.media || []).filter(function (m) { return m && m.src; }).map(function (m, i) {
+    var figs = (p.media || []).filter(function (m) { return m && (m.type === 'video' ? (m.vimeo || m.file || m.embed) : m.src); }).map(function (m, i) {
+      if (m.type === 'video') return vintroVideo(m, i);
       return figure(m, 'p-cs__x-vintro', m.caption).replace('<figure class="p-cs__x-vintro__fig"', '<figure class="p-cs__x-vintro__fig" style="order:' + i + '"');
     });
     var a = figs.filter(function (f, i) { return i % 2 === 0; }), b = figs.filter(function (f, i) { return i % 2 === 1; });
