@@ -3,9 +3,9 @@
  "pageId": "6fc21ebb5fe398ffee48b74e",
  "title": "Send Help",
  "seoTitle": "Send Help",
- "description": "",
+ "description": "We sourced and curated creators to interview stars Rachel McAdams, Dylan O’Brien, and director Sam Raimi ahead of the premiere of Disney and 20th Century Studios' film Send Help.\n",
  "noindex": false,
- "client": "Disney • 20th Century Studios",
+ "client": "20th Century Studios • Disney",
  "subtitle": "",
  "heroImage": {
   "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/send-help/send-help-fbakmt50-33a86a47-a401-4674-afd1-3410cee6f601-1024-SviWICkdJ8ylT4jNb1I28ciFVVxx3P.webp",
@@ -19,7 +19,7 @@
  "services": [],
  "awards": [],
  "headline": "",
- "intro": "Disney trusted IHC to curate creators to interview talent ahead of the film’s premiere.<br>",
+ "intro": "20th Century Studios trusted IHC to curate creators to interview talent ahead of the premiere of <em>Send Help</em>.<br>",
  "introPieces": [
   {
    "type": "introGallery",
@@ -52,80 +52,18 @@
      "thumb": "https://i.vimeocdn.com/video/2235284146-b13a6f89ded9e66b5b20606d6b12789a966d6553b4f3cdf0373dff717ac09cc2-d_1280?region=us"
     }
    ],
-   "html": "<p>Bru On The Radio sat down with Rachel McAdams and Dylan O’Brien for a workplace-inspired interview. The conversation brought out the cast’s candid stories, unexpected experiences, and personalities.</p><p>CinemaJoe sat down with director Sam Raimi for a&nbsp; dive into the filmmaking behind Send Help. The conversation explored how Raimi balances survival horror with comedic tension and how he crafts unexpected twists that keep viewers questioning where their allegiances lie.</p>",
+   "html": "<p><a href=\"https://www.instagram.com/bruontheradio/?hl=en\">Bru On The Radio</a> sat down with <strong>Rachel McAdams</strong> and <strong>Dylan O’Brien</strong> for a workplace-inspired interview. The conversation brought out the cast’s candid stories, unexpected experiences, and personalities.</p><p><a href=\"https://www.instagram.com/cinema.joe_/?hl=en\">Cinema Joe</a> sat down with director <strong>Sam Raimi</strong> for a&nbsp; dive into the filmmaking behind Send Help. The conversation explored how Raimi balances survival horror with comedic tension and how he crafts unexpected twists that keep viewers questioning where their allegiances lie.</p>",
    "layout": "vertical"
   }
  ],
- "sections": [
-  {
-   "title": "xxx",
-   "pieces": [
-    {
-     "type": "text",
-     "html": ""
-    },
-    {
-     "type": "gallery",
-     "media": []
-    }
-   ]
-  },
-  {
-   "title": "xxx",
-   "pieces": [
-    {
-     "type": "text2",
-     "left": "",
-     "right": ""
-    },
-    {
-     "type": "gallery",
-     "media": []
-    }
-   ]
-  },
-  {
-   "title": "xxx",
-   "pieces": [
-    {
-     "type": "text",
-     "html": ""
-    },
-    {
-     "type": "gallery",
-     "media": []
-    }
-   ]
-  },
-  {
-   "title": "xxx",
-   "pieces": [
-    {
-     "type": "text",
-     "html": ""
-    },
-    {
-     "type": "gallery",
-     "media": []
-    }
-   ]
-  },
-  {
-   "title": "WATCH THE RECAP",
-   "pieces": [
-    {
-     "type": "video"
-    }
-   ]
-  }
- ],
+ "sections": [],
  "listing": {
   "listed": false,
   "work": {
-   "summary": "",
+   "summary": "We sourced and curated creators to interview stars Rachel McAdams, Dylan O’Brien, and director Sam Raimi ahead of the premiere of 20th Century Studios and Disney's film Send Help.",
    "href": "/case-study/send-help",
-   "month": "",
-   "year": "",
+   "month": "Jan",
+   "year": "2026",
    "bg": null
   },
   "home": {
@@ -142,5 +80,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-08T20:08:57.767Z"
+ "updatedAt": "2026-12-08T20:13:39.345Z"
 }
