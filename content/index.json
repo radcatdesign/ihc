@@ -1827,14 +1827,22 @@
    "listed": false,
    "homepage": false,
    "noindex": false,
-   "thumb": "",
-   "updatedAt": "",
+   "thumb": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-index-zX0neiT1v2qtnvI68yshzEyGGTOtgf.webp",
+   "updatedAt": "2026-12-08T18:25:17.606Z",
    "category": "Events",
-   "year": "",
-   "month": "",
-   "services": [],
+   "year": "2026",
+   "month": "Jan",
+   "services": [
+    "Creative Direction",
+    "Environment Design",
+    "Technical Design",
+    "Experiential",
+    "Content Production",
+    "Fabrication",
+    "Guestlist"
+   ],
    "awards": [],
-   "sections": 5
+   "sections": 4
   },
   {
    "slug": "wakanda-forever",

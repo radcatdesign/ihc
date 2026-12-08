@@ -7,78 +7,458 @@
  "title": "Valorant Sound: Los Angeles",
  "client": "Riot Games",
  "subtitle": "",
- "heroImage": null,
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-index-zX0neiT1v2qtnvI68yshzEyGGTOtgf.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-index-jpg-1200-3tBy04ucIabCc4VySp3PIRhf5JyOVb.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-index-zX0neiT1v2qtnvI68yshzEyGGTOtgf.webp 2400w",
+  "sizes": "100vw",
+  "orig": 5492929,
+  "bytes": 403810
+ },
  "heroVimeo": "",
  "stats": [
   {
-   "value": "900",
+   "value": "896",
    "label": "total attendees"
   },
   {
-   "value": "600",
+   "value": "596",
    "label": "tickets sold"
   }
  ],
- "services": [],
+ "services": [
+  {
+   "name": "Creative Direction",
+   "slug": "creative-direction"
+  },
+  {
+   "name": "Environment Design",
+   "slug": "environment-design"
+  },
+  {
+   "name": "Technical Design",
+   "slug": "technical-design"
+  },
+  {
+   "name": "Experiential",
+   "slug": "experiential"
+  },
+  {
+   "name": "Content Production",
+   "slug": "content-production"
+  },
+  {
+   "name": "Fabrication",
+   "slug": "fabrication"
+  },
+  {
+   "name": "Guestlist",
+   "slug": "guestlist"
+  }
+ ],
  "headline": "",
- "intro": "<strong>riot games tapped ihc to launch VALORANT INTO 2026 WITH A FRESH CAMPAIGN.</strong>",
+ "intro": "IHC helped VALORANT LAUNCH INTO 2026 WITH A FRESH CAMPAIGN.<br>",
  "introPieces": [
   {
    "type": "introGallery",
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-01-NefzFGpONjBmSUWs8cjFyu8mBdsnOl.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 2987246,
+     "bytes": 90802
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-02-eCP4LsQxEwj94Se1bgKn7x1e0jOqtD.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 6344447,
+     "bytes": 349330
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-03-Ohfvv3RcJkeiPbUYxroALq8HQVc4Mt.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 3802545,
+     "bytes": 154096
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-04-EMib4yWy7eY5ELkjfJEjKihkL1E2c1.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 6144224,
+     "bytes": 350264
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-05-RK0GlezSiDWyihEIV4XH8inWGTMwk8.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 4071722,
+     "bytes": 147642
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-06-oij6lvIwEwsiLHrTqC4TvEMg0J7qSQ.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 5551735,
+     "bytes": 328952
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-07-rqN2MZsxRBDoACxYfIXUsfnwUw3UwP.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 5111479,
+     "bytes": 242040
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-08-1Bk29oTY3jT5kbjNTjqLv9ZxbpqHsE.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 4854842,
+     "bytes": 271100
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-09-RxZZSbBtCQdMkLBwPPu2wJEeg6tUle.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 5583202,
+     "bytes": 307940
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-10-3H4n3AizIkp1XxrgiC3bkrZP1ogvrt.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 4177272,
+     "bytes": 135648
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-11-dFVIdZlpMZ4fT1SfPN9kpKz4EXus6w.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 3860628,
+     "bytes": 98582
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-main-12-H4vz62i7JfGenorgcA7WO0cTt4oCBv.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 3459162,
+     "bytes": 113928
+    }
+   ],
    "html": "<p>To reinvigorate fans of Valorant, Riot Games is kicked the year off right with a creator and fan forward event full of teases.</p>\n<p>Based around the latest campaign, <strong>Why We Fight Back</strong>, this one night only jump off included exclusive content mixed with a fully immersive environment and headlined by a set from Grabbitz. </p>\n<p>To bring this to life for a fully in-world experience, this event was  called <strong>Valorant Sound: Los Angeles</strong>.</p>"
   }
  ],
  "sections": [
   {
-   "title": "TITLE HERE",
+   "title": "creative decor",
    "pieces": [
     {
-     "type": "text",
-     "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>"
+     "type": "text2",
+     "left": "<p>An LED flex neon V26 logo and large-scale Radianite cubes created an immersive welcome for guests. Inside, green Radianite cubes, steel drums, barrels, and custom wall decals grounded the space in the V26 universe, with hidden Easter eggs and visual details reinforcing the conflict between Alpha and Omega Earth. The Cypher Wall brought Cypher’s in-game camera network to life as a multi-screen grid of security-style feeds, encoded transmissions, and hidden Easter eggs.&nbsp;</p>",
+     "right": "<p>A Breeze Minimap highlighted key areas of the venue and set times. Five dynamic 3D motion screens powered the Arsenal reveal, spotlighting the Viper Knife, Bandit, Yokai Silhouette of Phantom, Kuranami Vandal, and Reaver 1.0 Vandal. A blacklight tunnel, enhanced with UV-reactive decals and controlled haze, created an in-world transition to the patio. Upstairs, an Easter egg-filled room teased upcoming Yokai skins and in-game items, with a stack of CRT TVs and recreated VHS tapes and briefcase props.&nbsp;</p>"
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-02-avcaoMpXfCBQzyxeFBXEkWrXPl5Xe6.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2546001,
+       "bytes": 72032
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-03-vYPqHrtfBRLyJHDGFWLQ0sC697AxY7.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 6620031,
+       "bytes": 254378
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-04-elJTtO9r6Crk45pWbNC4c2AwihfDR7.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 4765141,
+       "bytes": 171848
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-05-J5ATgTeoULFqUpJ6tqQJFMdx7Ypx2X.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2863474,
+       "bytes": 155134
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-06-HKis129LILz2OpKFht6OzOhadKbv2v.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 4458886,
+       "bytes": 231984
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-07-ser5cHL7Y8Fqq25W8dSHIT8oYcDwCG.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 4192859,
+       "bytes": 67926
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-08-IVnZbPDg5FlVN78lKGGRtNsQMCZq0W.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 1860009,
+       "bytes": 55116
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-09-bW8lvYRRWD0xA8RcgqKeSQukeaCKop.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3480178,
+       "bytes": 114968
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-10-yW8vLgL2KUzZRvVqsTdOoaUhG7Oyp3.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 4573419,
+       "bytes": 188246
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-11-2qVqZ4f7rICPmql3k3G7yXbIfcxQC1.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3974573,
+       "bytes": 124574
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-creativedecor-12-2yLJ81N43D3eaM7zPaQ4iG4M9uDH44.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2152655,
+       "bytes": 49834
+      }
+     ]
     }
    ]
   },
   {
-   "title": "TITLE HERE",
+   "title": "guest experience",
    "pieces": [
     {
-     "type": "text",
-     "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>"
+     "type": "text2",
+     "left": "<p>Every bar served V26 Viper-inspired cocktails, including the Sunset, New Dawn, Coup D’État, and Peacekeeper, while the upper level became Viper’s Lounge, complete with V26 branding, green lighting, and atmospheric smoke and serving two exclusive cocktails: Emerald Smoke and Beg for It.&nbsp;</p>",
+     "right": "&nbsp;At the Viper photo opp, guests could pose in front of a vertical beam of light cutting through controlled haze, which cast a glowing green, Viper-inspired silhouette. And at the on-site merch stand, guests could purchase printed VALORANT Sound: LA hats as a keepsake from the night.<br>"
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-programming-05-ZJ4Xha27qlN4FvQYLT8qUycnhyN62t.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 4182009,
+       "bytes": 114868
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-programming-08-Q1APAqkhtuxL9zsa557g4hFGLHm2YM.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 4776689,
+       "bytes": 137374
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/260103-2029-ihc-valorant-riot-games-25919-YwpkzJSsE4ipAaTvya2v5zAvzi4W9B.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 4328435,
+       "bytes": 153806
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/260103-2052-ihc-valorant-riot-games-26079-gowcIqN80jhd0q9FlUiAaKTGLuUCAU.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3974891,
+       "bytes": 135416
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-programming-02-iURPHgLAho4B5Nt5tWTHr2BNEN4Cow.webp",
+       "w": 2000,
+       "h": 2500,
+       "orig": 11516038,
+       "bytes": 1083546
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-programming-01-k7MzyQEMNcuLJDJb423KAsB6PLYziQ.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2786755,
+       "bytes": 51300
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-programming-03-d1lTdS6hosUk48o1EEIoloQfPiolv4.webp",
+       "w": 2000,
+       "h": 2500,
+       "orig": 1507169,
+       "bytes": 554378
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-programming-04-k1kU7FUFAs83sdADAtOHFed0RsVt9G.webp",
+       "w": 2000,
+       "h": 2500,
+       "orig": 1437190,
+       "bytes": 529084
+      }
+     ]
     }
    ]
   },
   {
-   "title": "TITLE HERE",
+   "title": "onstage programming",
    "pieces": [
     {
-     "type": "text",
-     "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>"
+     "type": "text2",
+     "left": "<p>The main stage had large screens wrapping around and extending to either side with industrial props and environmental details. Dynamic lighting and lasers surrounded the DJ booth with lighting effects evolving throughout the night, building anticipation through the event’s escalating energy. Key moments included a dramatic green laser reveal during Grabbitz’s set and a brief return to orange before the “Why We Fight Back” cinematic played.&nbsp;</p>",
+     "right": "<p>John Lock opened the night with a 30-min set featuring a surprise appearance from Brimstone, then returned for another set to close the event. Whipped Cream followed with a high-energy performance accompanied by on-screen visuals and dark, moody haze. Headliner Grabbitz brought the night to a peak with a dynamic set featuring fiery lighting, lasers, and V26 teaser content, including the “Why We Fight Back” cinematic.</p>"
     },
     {
      "type": "gallery",
-     "media": []
-    }
-   ]
-  },
-  {
-   "title": "TITLE HERE",
-   "pieces": [
-    {
-     "type": "text",
-     "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>"
-    },
-    {
-     "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-onstage-01-IXbAL92PWH8fzk2Zije68LkHlBkqcK.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 6239122,
+       "bytes": 314662
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-onstage-02-sRgvBAwffZ8i1cjhU74h9BPqC5ECqy.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 5776954,
+       "bytes": 319090
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-onstage-03-AGUO4h1W0YDvEgAMhLQ6GrRBsmWvZ3.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3789404,
+       "bytes": 153292
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-onstage-04-tTNoN1szV2ePCWgqVXzktCkUeLFYuN.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 4302434,
+       "bytes": 159222
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-onstage-05-63yZVSrBb9ZbGDwpXtxeE7Gi2kRDbH.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3337482,
+       "bytes": 126898
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-onstage-06-WW0ImXOrxlx35a6HQwn2dxCl2rpLnh.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2913842,
+       "bytes": 79652
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-onstage-07-R4QhyfjvT7VSyp8kvsvsa7v6xsgmdz.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3287504,
+       "bytes": 121014
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-onstage-08-32tyqKoeYzSAqyPQh7XtpWsXjsl7sF.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 3147427,
+       "bytes": 112082
+      }
+     ]
     }
    ]
   },
@@ -97,9 +477,13 @@
   "work": {
    "summary": "To reinvigorate fans of Valorant, Riot Games is kicked the year off right with a creator and fan forward event full of teases.",
    "href": "/case-study/valorant-sound-los-angeles",
-   "month": "",
-   "year": "",
-   "bg": null
+   "month": "Jan",
+   "year": "2026",
+   "bg": {
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-index-YyoNN6z3154drkRqw0QijXEcAgSPYg.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/valorant-sound-los-angeles/valorant-index-YyoNN6z3154drkRqw0QijXEcAgSPYg.webp",
+    "alt": ""
+   }
   },
   "home": {
    "showHomepage": false,
@@ -114,5 +498,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-08T18:25:17.606Z"
 }
