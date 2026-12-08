@@ -1,0 +1,98 @@
+{
+ "slug": "thundercat-distracted",
+ "pageId": "30d5c02e7d8a29b122e4c8b8",
+ "title": "Thundercat: Distracted",
+ "seoTitle": "Thundercat: Distracted",
+ "description": "To celebrate the release of Thundercat’s latest album, Distracted, we through an album release party in the heart of West Hollywood. ",
+ "noindex": false,
+ "client": "Really Happening • Brainfeeder",
+ "subtitle": "",
+ "heroImage": null,
+ "heroVimeo": "",
+ "stats": [],
+ "services": [
+  {
+   "name": "Event Production",
+   "slug": "event-production"
+  },
+  {
+   "name": "Talent Booking",
+   "slug": "talent-booking"
+  }
+ ],
+ "awards": [],
+ "headline": "",
+ "intro": "IHC was hired to bring the party for the release of Thundercat’s album, <em>Distracted</em>.",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [],
+   "html": "<p>To celebrate the release of Thundercat’s latest album, <em>Distracted, </em>we through an album release party in the heart of West Hollywood.&nbsp;</p><p>We booked Anderson .Paak and the Houston Brother's bar, <strong>Andys</strong>, as the home for the celebration. Bringing together fans, creators, press, and notable personalities for an evening of music and community.</p><br><p><a href=\"https://www.instagram.com/glenjamn/?hl=en\">Glen Han</a> and <a href=\"https://www.instagram.com/toastycakes/?hl=en\">Toasty Cakes</a> captured the energy of the evening, documenting the guests, performances, and moments that brought the celebration to life.</p>"
+  }
+ ],
+ "sections": [
+  {
+   "title": "atmosphere & Vibes",
+   "pieces": [
+    {
+     "type": "text",
+     "html": "<p><a href=\"https://www.instagram.com/andys_weho/?hl=en\">Andys</a> in West Hollywood provided the perfect vibes for the evening bringing together music, culture, and community.&nbsp; Additionally, a custom cake was created exclusively for the party, adding a personalized touch to the evening.</p>"
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "THE GUEST LIST ",
+   "pieces": [
+    {
+     "type": "text",
+     "html": "<p>IHC managed guest list coordination across all participating teams, creators, and press. With a carefully curated mix of attendees, the evening was designed to extend beyond the venue, generating social conversation and organic visibility around the album release. Notable guests included <strong>Steve Lacy,</strong>&nbsp;<strong>Willow Smith</strong>, <strong>Remi Wolf</strong>, and <strong>Mk.gee</strong>.</p>"
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "the lineup",
+   "pieces": [
+    {
+     "type": "text",
+     "html": "<p>We curated a DJ lineup of artists and tastemakers to soundtrack the evening featuring <a href=\"https://www.instagram.com/samandude/?hl=en\">Samantha Urbani</a>, <a href=\"https://www.instagram.com/iamtatyanajane/?hl=en\">Tatyana Jane</a>, <a href=\"https://www.instagram.com/channeltres/?hl=en\">Channel Tres</a>, <a href=\"https://www.instagram.com/tokimonsta/?hl=en\">TOKiMONSTA</a>, <a href=\"https://www.instagram.com/flyinglotus/?hl=en\">Flying Lotus</a>, and <a href=\"https://www.instagram.com/kaytranada/?hl=en\">Kaytranada</a>.</p>"
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "To celebrate the release of Thundercat’s latest album, Distracted, we through an album release party in the heart of West Hollywood. ",
+   "href": "/case-study/thundercat-distracted",
+   "month": "Apr",
+   "year": "2026",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Music",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-08T21:08:38.692Z"
+}
