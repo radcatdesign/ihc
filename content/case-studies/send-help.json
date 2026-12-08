@@ -1,0 +1,84 @@
+{
+ "slug": "send-help",
+ "pageId": "6fc21ebb5fe398ffee48b74e",
+ "title": "Send Help",
+ "seoTitle": "Send Help",
+ "description": "We sourced and curated creators to interview stars Rachel McAdams, Dylan O’Brien, and director Sam Raimi ahead of the premiere of Disney and 20th Century Studios' film Send Help.\n",
+ "noindex": false,
+ "client": "20th Century Studios • Disney",
+ "subtitle": "",
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/send-help/send-help-fbakmt50-33a86a47-a401-4674-afd1-3410cee6f601-1024-SviWICkdJ8ylT4jNb1I28ciFVVxx3P.webp",
+  "srcset": "",
+  "sizes": "",
+  "orig": 677375,
+  "bytes": 65198
+ },
+ "heroVimeo": "",
+ "stats": [],
+ "services": [],
+ "awards": [],
+ "headline": "",
+ "intro": "20th Century Studios trusted IHC to curate creators to interview talent ahead of the premiere of <em>Send Help</em>.<br>",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [
+    {
+     "type": "video",
+     "vimeo": "1253709000",
+     "hash": "",
+     "w": 1280,
+     "h": 2272,
+     "title": "Bruno on the Radio [1/2]",
+     "thumb": "https://i.vimeocdn.com/video/2235283913-c8b1f8acfa25cf929dc08b0c85450a18adee3e177608274cfb0d4aaac84fc7f0-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1253709115",
+     "hash": "",
+     "w": 1280,
+     "h": 2272,
+     "title": "Bruno on the Radio [2/2]",
+     "thumb": "https://i.vimeocdn.com/video/2235284088-2f68f175229c11bf70853edf8b028318d252734620b91b03212a3674d31d4310-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1253709153",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Cinema Joe",
+     "thumb": "https://i.vimeocdn.com/video/2235284146-b13a6f89ded9e66b5b20606d6b12789a966d6553b4f3cdf0373dff717ac09cc2-d_1280?region=us"
+    }
+   ],
+   "html": "<p><a href=\"https://www.instagram.com/bruontheradio/?hl=en\">Bru On The Radio</a> sat down with <strong>Rachel McAdams</strong> and <strong>Dylan O’Brien</strong> for a workplace-inspired interview. The conversation brought out the cast’s candid stories, unexpected experiences, and personalities.</p><p><a href=\"https://www.instagram.com/cinema.joe_/?hl=en\">Cinema Joe</a> sat down with director <strong>Sam Raimi</strong> for a&nbsp; dive into the filmmaking behind Send Help. The conversation explored how Raimi balances survival horror with comedic tension and how he crafts unexpected twists that keep viewers questioning where their allegiances lie.</p>",
+   "layout": "vertical"
+  }
+ ],
+ "sections": [],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "We sourced and curated creators to interview stars Rachel McAdams, Dylan O’Brien, and director Sam Raimi ahead of the premiere of 20th Century Studios and Disney's film Send Help.",
+   "href": "/case-study/send-help",
+   "month": "Jan",
+   "year": "2026",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Film",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-08T20:28:53.505Z"
+}
