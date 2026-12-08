@@ -1,0 +1,146 @@
+{
+ "slug": "send-help",
+ "pageId": "6fc21ebb5fe398ffee48b74e",
+ "title": "Send Help",
+ "seoTitle": "Send Help",
+ "description": "",
+ "noindex": false,
+ "client": "Disney • 20th Century Studios",
+ "subtitle": "",
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/send-help/send-help-fbakmt50-33a86a47-a401-4674-afd1-3410cee6f601-1024-SviWICkdJ8ylT4jNb1I28ciFVVxx3P.webp",
+  "srcset": "",
+  "sizes": "",
+  "orig": 677375,
+  "bytes": 65198
+ },
+ "heroVimeo": "",
+ "stats": [],
+ "services": [],
+ "awards": [],
+ "headline": "",
+ "intro": "Disney trusted IHC to curate creators to interview talent ahead of the film’s premiere.<br>",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [
+    {
+     "type": "video",
+     "vimeo": "1253709000",
+     "hash": "",
+     "w": 1280,
+     "h": 2272,
+     "title": "Bruno on the Radio [1/2]",
+     "thumb": "https://i.vimeocdn.com/video/2235283913-c8b1f8acfa25cf929dc08b0c85450a18adee3e177608274cfb0d4aaac84fc7f0-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1253709115",
+     "hash": "",
+     "w": 1280,
+     "h": 2272,
+     "title": "Bruno on the Radio [2/2]",
+     "thumb": "https://i.vimeocdn.com/video/2235284088-2f68f175229c11bf70853edf8b028318d252734620b91b03212a3674d31d4310-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1253709153",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Cinema Joe",
+     "thumb": "https://i.vimeocdn.com/video/2235284146-b13a6f89ded9e66b5b20606d6b12789a966d6553b4f3cdf0373dff717ac09cc2-d_1280?region=us"
+    }
+   ],
+   "html": "<p>Bru On The Radio sat down with Rachel McAdams and Dylan O’Brien for a workplace-inspired interview. The conversation brought out the cast’s candid stories, unexpected experiences, and personalities.</p><p>CinemaJoe sat down with director Sam Raimi for a&nbsp; dive into the filmmaking behind Send Help. The conversation explored how Raimi balances survival horror with comedic tension and how he crafts unexpected twists that keep viewers questioning where their allegiances lie.</p>",
+   "layout": "vertical"
+  }
+ ],
+ "sections": [
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text2",
+     "left": "",
+     "right": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "WATCH THE RECAP",
+   "pieces": [
+    {
+     "type": "video"
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "",
+   "href": "/case-study/send-help",
+   "month": "",
+   "year": "",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Film",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-08T20:08:57.767Z"
+}
