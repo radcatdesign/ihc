@@ -8,9 +8,11 @@
  "client": "Pixar",
  "subtitle": "",
  "heroImage": {
-  "src": "/images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-2000.jpeg",
-  "srcset": "/images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-500.jpeg 500w, /images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-800.jpeg 800w, /images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-1080.jpeg 1080w, /images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-1600.jpeg 1600w, /images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-2000.jpeg 2000w",
-  "sizes": "100vw"
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/22-dream-dinner-GUsBoSW51m63J1lppoctCB1y4ZL5lA.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/22-dream-dinner-jpg-1200-ZF94WVGy2McrKqDHGFmugeTyXUI3dB.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/22-dream-dinner-GUsBoSW51m63J1lppoctCB1y4ZL5lA.webp 2400w",
+  "sizes": "100vw",
+  "orig": 18429905,
+  "bytes": 317536
  },
  "heroVimeo": "",
  "stats": [
@@ -49,21 +51,12 @@
    "media": [
     {
      "type": "image",
-     "alt": "",
-     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/pixar-dpdinner-photo-by-meghanmcneer-181-ufRpWNbSOSKfZvz3LSkZHOxOwnaVGr.webp",
-     "w": 2000,
-     "h": 3000,
-     "orig": 6172902,
-     "bytes": 272428
-    },
-    {
-     "type": "image",
-     "src": "/images/6a1751723b109f5aabc2cb6f_dreamproductions_main_04-p-2000.avif",
+     "src": "/images/6a17a9b3eee56f95d90a75a0_pixar_DPdinner_photo-by-meghanmcneer_034-p-2000.avif",
      "alt": ""
     },
     {
      "type": "image",
-     "src": "/images/6a17a9b3eee56f95d90a75a0_pixar_DPdinner_photo-by-meghanmcneer_034-p-2000.avif",
+     "src": "/images/6a1751723b109f5aabc2cb6f_dreamproductions_main_04-p-2000.avif",
      "alt": ""
     },
     {
@@ -255,10 +248,8 @@
    "month": "",
    "year": "",
    "bg": {
-    "src": "/images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-2000.jpeg",
-    "srcset": "/images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-500.jpeg 500w, /images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-800.jpeg 800w, /images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-1080.jpeg 1080w, /images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-1600.jpeg 1600w, /images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-2000.jpeg 2000w",
-    "sizes": "100vw",
-    "data-bg": "/images/6a17ab924c5deaf6ef7a230a_pixar_DPdinner_photo-by-meghanmcneer_142-p-1600.jpeg",
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/22-dream-dinner-2FcWe8ua4eLDsoRyjK2TgFRzQjpIWT.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/dream-productions/22-dream-dinner-2FcWe8ua4eLDsoRyjK2TgFRzQjpIWT.webp",
     "alt": ""
    }
   },
@@ -277,5 +268,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-03T00:09:47.658Z"
+ "updatedAt": "2026-12-09T21:43:58.625Z"
 }
