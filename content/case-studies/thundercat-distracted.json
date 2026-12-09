@@ -7,7 +7,13 @@
  "noindex": false,
  "client": "Really Happening • Brainfeeder",
  "subtitle": "",
- "heroImage": null,
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-8V0jLxfHYFvTSP8dIfmpMEx2IUsA7Q.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-jpg-1200-uvAFYgZRCIVhyW9YoL2HkzBQdHGXV8.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-8V0jLxfHYFvTSP8dIfmpMEx2IUsA7Q.webp 2400w",
+  "sizes": "100vw",
+  "orig": 1997356,
+  "bytes": 390590
+ },
  "heroVimeo": "",
  "stats": [],
  "services": [
@@ -72,13 +78,17 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "To celebrate the release of Thundercat’s latest album, Distracted, we through an album release party in the heart of West Hollywood. ",
    "href": "/case-study/thundercat-distracted",
    "month": "Apr",
    "year": "2026",
-   "bg": null
+   "bg": {
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-DZrh79rKYqaatphzgy76TXXMzCOy1O.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-DZrh79rKYqaatphzgy76TXXMzCOy1O.webp",
+    "alt": ""
+   }
   },
   "home": {
    "showHomepage": false,
@@ -94,5 +104,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-08T21:11:24.613Z"
+ "updatedAt": "2026-12-09T22:58:10.289Z"
 }
