@@ -209,6 +209,15 @@
       {
        "type": "image",
        "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd7382-toastycakes-bFh5WjhOX4R1zmyfEGUxGEBfl97Gyj.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 650327,
+       "bytes": 215892
+      },
+      {
+       "type": "image",
+       "alt": "",
        "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/tatyana-jane-59vMWjEJkrrHJ3VZWa4tHUJ9nYv1OS.webp",
        "w": 2000,
        "h": 1333,
@@ -283,5 +292,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-10T01:29:57.318Z"
+ "updatedAt": "2026-12-10T18:42:01.052Z"
 }
