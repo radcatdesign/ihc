@@ -907,6 +907,25 @@
    "sections": 6
   },
   {
+   "slug": "hoppers",
+   "title": "Hoppers",
+   "client": "Disney",
+   "listed": false,
+   "homepage": false,
+   "noindex": false,
+   "thumb": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/hoppers/4-hoppers-c0cd8ez0z9k0mGCdMn0Pfhwu3L2xZ8.webp",
+   "updatedAt": "2026-12-10T02:19:00.616Z",
+   "category": "Film",
+   "year": "2026",
+   "month": "Feb",
+   "services": [
+    "Creative Direction",
+    "Development"
+   ],
+   "awards": [],
+   "sections": 2
+  },
+  {
    "slug": "how-to-with-john-wilson",
    "title": "How To With John Wilson",
    "client": "HBO",
