@@ -35,8 +35,24 @@
    "slug": "creative-direction"
   },
   {
-   "name": "Development",
-   "slug": "development"
+   "name": "Technical Design",
+   "slug": "technical-design"
+  },
+  {
+   "name": "Narrative Development",
+   "slug": "narrative-development"
+  },
+  {
+   "name": "Content Production",
+   "slug": "content-production"
+  },
+  {
+   "name": "Digital Strategy",
+   "slug": "digital-strategy"
+  },
+  {
+   "name": "Marketing",
+   "slug": "marketing"
   }
  ],
  "awards": [],
@@ -197,5 +213,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-10T02:19:00.616Z"
+ "updatedAt": "2026-12-10T18:09:54.655Z"
 }
