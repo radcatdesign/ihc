@@ -270,9 +270,9 @@
    }
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Music",
-   "image": "",
+   "image": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/25-thundercat-UAQcO3rFgcJDvWGALZJ0hsW4Xjp6y5.webp",
    "gif": "",
    "vimeo": "",
    "ip": "",
@@ -283,5 +283,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-10T01:28:09.482Z"
+ "updatedAt": "2026-12-10T01:29:57.318Z"
 }
