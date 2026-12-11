@@ -451,6 +451,11 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
           pointer-events: none;
         }
 
+        .p-home__news-tag { position: absolute; left: 50%; top: 9%; transform: translateX(-50%); z-index: 2; padding: 5px 12px 4px; border-radius: 999px; background: #ff142d; color: #fff; font-family: FoundersGroteskXCondensed, sans-serif; font-weight: 700; font-size: 18px; line-height: 1; letter-spacing: .02em; pointer-events: none; }
+        .p-home__infinity__cell__block.v--news h3 { font-size: 26px; line-height: .95; max-width: 82%; margin-left: auto; margin-right: auto; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+        .p-home__infinity__cell__block.v--news h5 { font-size: 11px; letter-spacing: .08em; }
+        @media (max-width: 766px) { .p-home__infinity__cell__block.v--news h3 { font-size: 19px; } .p-home__news-tag { font-size: 14px; } }
+
         #p-home__infinity {
           width: 100vw;
           height: 100vh;
@@ -2918,7 +2923,7 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
         <div class="c-top-nav__menu__link-w"><a data-splitting="" data-ref="work" data-page-transition="red" href="/?skip-anim=t" class="c-top-nav__menu__link">HOME</a></div>
         <div class="c-top-nav__menu__link-w"><a data-splitting="" data-ref="wor" data-page-transition="yellow" href="/work" class="c-top-nav__menu__link">work</a></div>
         <div class="c-top-nav__menu__link-w"><a data-splitting="" data-ref="about" data-page-transition="red" href="/about" class="c-top-nav__menu__link">about</a></div>
-        <div class="c-top-nav__menu__link-w hide"><a data-splitting="" data-ref="news" data-page-transition="neonpurp" href="/news-press" class="c-top-nav__menu__link">news</a></div>
+        <div class="c-top-nav__menu__link-w"><a data-splitting="" data-ref="news" data-page-transition="neonpurp" href="/news-press" class="c-top-nav__menu__link">news</a></div>
         <div class="c-top-nav__menu__link-w"><a data-splitting="" data-ref="merch" href="https://shop.iheartcomix.com/" target="_blank" class="c-top-nav__menu__link">merch</a></div>
         <div class="c-top-nav__menu__link-w"><a data-splitting="" data-ref="contact" href="mailto:info@iheartcomix.com" class="c-top-nav__menu__link">contact</a></div>
         <div class="c-top-nav__menu__social"><a href="https://twitter.com/IHEARTCOMIX" target="_blank" class="c-footer__top__b__social w-inline-block">
@@ -3284,8 +3289,37 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
             return list;
           }
 
+          // News bubbles come straight from the News page, so they stay in step with it.
+          async function getNews(url) {
+            const html = await fetch(url).then((r) => r.text());
+            const doc = new DOMParser().parseFromString(html, 'text/html');
+            const seen = new Set();
+            return [...doc.querySelectorAll('.p-np__item')].map((item) => {
+              const a = item.querySelector('.p-np__item__title-link') || item.querySelector('a');
+              const img = item.querySelector('img');
+              if (!a || !img) return null;
+              const href = a.getAttribute('href') || '';
+              // a mid-size copy of the photo when the srcset has one
+              const sizes = (img.getAttribute('srcset') || '').split(',').map((s) => s.trim().split(/\s+/)).filter((p) => p.length === 2).map(([u, w]) => [u, parseInt(w, 10)]);
+              const mid = sizes.filter(([, w]) => w >= 800).sort((x, y) => x[1] - y[1])[0];
+              let outlet = 'IHC News';
+              try { const u = new URL(href, location.origin); if (u.origin !== location.origin) outlet = u.hostname.replace(/^www\./, '').split('.').slice(-2)[0]; } catch (e) {}
+              return {
+                link: href, external: a.getAttribute('target') === '_blank' || /^https?:/.test(href) && href.indexOf(location.origin) !== 0,
+                title: (item.querySelector('.p-np__item__title') || a).textContent.trim(),
+                date: (item.querySelector('.p-np__item__date') || {}).textContent || '',
+                image: mid ? mid[0] : img.getAttribute('src'), outlet,
+              };
+            }).filter((n) => n && n.title && n.image && !seen.has(n.link) && seen.add(n.link));
+          }
+
           async function buildPage() {
-            window.csList = await getList(`${window.location.origin}/cms/cs`);
+            const [cs, news] = await Promise.all([
+              getList(`${window.location.origin}/cms/cs`),
+              getNews(`${window.location.origin}/news-press`).catch(() => []),
+            ]);
+            window.newsList = news;
+            window.csList = cs; // set last: the homepage builds once this is here
           }
           buildPage();
 
@@ -3656,6 +3690,37 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
           return gEl;
         }
 
+        // A news bubble: the story's photo with a NEWS tag; hover shows the headline and the outlet.
+        function createGridNews(data, i) {
+          const esc = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+          const mediaEl = document.createElement('div');
+          mediaEl.classList.add('p-home__infinity__cell__media');
+          mediaEl.innerHTML = `<img decoding="async" src="${esc(data.image)}" alt="" /><span class="p-home__news-tag">NEWS</span>`;
+
+          const blockEl = document.createElement('div');
+          blockEl.classList.add('p-home__infinity__cell__block', 'v--news');
+          blockEl.dataset.link = data.link;
+          blockEl.innerHTML = `
+      <h5>IN THE NEWS</h5>
+      <h3>${esc(data.title)}</h3>
+      <h6>${esc(data.outlet)}${data.date ? ' · ' + esc(data.date.trim()) : ''}</h6>
+      <div class="p-home__infinity__cell__block__bg" data-bg="${esc(data.image)}"></div>
+    `;
+          if (data.external) blockEl.dataset.linkExternal = 'true';
+          else { blockEl.dataset.pageTransition = 'red'; blockEl.dataset.pageTransitionDirection = 'vertical'; }
+
+          const gEl = document.createElement('div');
+          gEl.classList.add('p-home__infinity__g__el');
+          gEl.classList.add(`v${i}`);
+          gEl.dataset.startAnim = `${i%12}`;
+          gEl.dataset.type = 'news';
+          gEl.appendChild(blockEl);
+          gEl.appendChild(mediaEl);
+          gEl.appendChild(createAnimBubbleEls());
+          if (window.ihcObserveBg) window.ihcObserveBg(gEl);
+          return gEl;
+        }
+
         function createGridPow(data, i) {
           const blockEl = document.createElement('a');
           blockEl.classList.add('p-home__infinity__pow');
@@ -3774,52 +3839,66 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
             return out;
           }
 
-          // Choose the tile: the hand-placed slots inside a square of side S around the tile's centre (where
-          // the reel sits). S is as small as it can be while every picked project gets a slot, but never
-          // smaller than the screen plus a margin, so nothing repeats in view. Slots that would touch a
-          // neighbour once the tile repeats every S px are dropped, edge ones first.
-          function planTile(layout, needCs, quoteCount, powCount) {
-            const full = cSize, c0 = full / 2;
-            const biggest = Math.max(...layout.map((s) => Math.max(s.w, s.h)));
-            const minS = Math.min(full, Math.ceil(Math.max(window.innerWidth, window.innerHeight) + biggest + 40));
-            const isQuote = (j) => window.gridConfig.testimonialPositions.includes(j);
-            const isPow = (j) => window.gridConfig.powPositions.includes(j);
-            const build = (S) => {
-              const off = c0 - S / 2;
-              const inside = layout.map((p, j) => ({ j, x: p.x - off, y: p.y - off, w: p.w, h: p.h }))
-                .filter((s) => s.x >= 0 && s.x < S && s.y >= 0 && s.y < S);
-              const clash = (a, b) => {
-                let dx = Math.abs(a.x - b.x), dy = Math.abs(a.y - b.y);
-                dx = Math.min(dx, S - dx); dy = Math.min(dy, S - dy);
-                return dx < (a.w + b.w) * 0.46 && dy < (a.h + b.h) * 0.46;
-              };
-              const edge = (s) => Math.max(Math.abs(s.x - S / 2), Math.abs(s.y - S / 2));
-              const kept = [];
-              inside.sort((a, b) => edge(a) - edge(b)).forEach((s) => { if (kept.every((o) => !clash(s, o))) kept.push(s); });
-              const quotes = shuffle(kept.filter((s) => isQuote(s.j))).slice(0, quoteCount);
-              const pows = kept.filter((s) => isPow(s.j)).slice(0, powCount);
-              const cs = kept.filter((s) => !quotes.includes(s) && !pows.includes(s));
-              return { S, off, quotes, pows, cs };
-            };
-            let plan = null;
-            for (let S = minS; S <= full; S += 100) { plan = build(S); if (plan.cs.length >= needCs) break; }
-            if (!plan || plan.cs.length < needCs) plan = build(full);
-            // more project slots than projects: drop the most crowded ones so the gaps spread evenly
-            const gap = (a, b) => {
-              let dx = Math.abs(a.x - b.x), dy = Math.abs(a.y - b.y);
-              dx = Math.min(dx, plan.S - dx); dy = Math.min(dy, plan.S - dy);
-              return Math.hypot(dx, dy);
-            };
-            while (plan.cs.length > needCs) {
-              const others = plan.cs.concat(plan.quotes, plan.pows);
-              let worst = 0, worstD = Infinity;
-              plan.cs.forEach((s, k) => {
-                const d = Math.min(...others.filter((o) => o !== s).map((o) => gap(s, o)));
-                if (d < worstD) { worstD = d; worst = k; }
-              });
-              plan.cs.splice(worst, 1);
+          // Lay the tile out fresh on every load so the gaps come out even. Each item takes a size from the
+          // hand-placed spots of its kind, starts on a jittered grid in a random order, then everything
+          // pushes apart (and away from the reel in the middle) until the spacing evens out. The tile is
+          // sized to the number of items but always bigger than the screen plus one bubble, so nothing
+          // repeats in view.
+          const DENSITY = 0.7; // share of the tile the bubbles' boxes cover (the old hand-placed layout was about 0.6)
+          function layoutTile(items, reel) {
+            const n = items.length;
+            const biggest = Math.max(...items.map((i) => Math.max(i.w, i.h)));
+            const area = items.reduce((s, i) => s + i.w * i.h, 0) + reel.w * reel.h * 0.6;
+            const S = Math.round(Math.max(Math.sqrt(area / DENSITY), Math.max(window.innerWidth, window.innerHeight) + biggest + 40));
+            const rad = items.map((i) => (i.w + i.h) / 4);
+            // the gap that lets the pushed-apart bubbles fill the tile evenly
+            let lo = 0, hi = S / 2;
+            for (let k = 0; k < 40; k++) {
+              const g = (lo + hi) / 2;
+              const A = rad.reduce((s, r) => s + Math.PI * (r + g / 2) ** 2, 0) + Math.PI * (reel.w * 0.42 + g / 2) * (reel.h * 0.42 + g / 2);
+              if (A > 0.86 * S * S) hi = g; else lo = g;
             }
-            return plan;
+            const gap = Math.max(24, lo);
+            const cols = Math.max(1, Math.round(Math.sqrt(n))), rows = Math.ceil(n / cols);
+            const P = shuffle(items.map((_, k) => k)).map((k, idx) => ({
+              k, x: ((idx % cols) + 0.5 + (Math.random() - 0.5) * 0.6) * S / cols, y: (Math.floor(idx / cols) + 0.5 + (Math.random() - 0.5) * 0.6) * S / rows,
+            })).sort((p, q) => p.k - q.k);
+            const wrap = (d) => d - S * Math.round(d / S);
+            const cx = S / 2, cy = S / 2;
+            for (let it = 0; it < 320; it++) {
+              const f = 0.55 * (1 - it / 360);
+              for (let a = 0; a < n; a++) {
+                for (let b = a + 1; b < n; b++) {
+                  const dx = wrap(P[b].x - P[a].x), dy = wrap(P[b].y - P[a].y);
+                  const d = Math.hypot(dx, dy) || 0.01, want = rad[a] + rad[b] + gap;
+                  if (d < want) {
+                    const push = (want - d) / 2 * f, ux = dx / d, uy = dy / d;
+                    P[a].x -= ux * push; P[a].y -= uy * push; P[b].x += ux * push; P[b].y += uy * push;
+                  }
+                }
+                // the reel is an ellipse that stays put in the middle
+                // (its star points are thin, so bubbles may tuck in a little past its box)
+                const rx = reel.w * 0.42 + rad[a] + gap * 0.6, ry = reel.h * 0.42 + rad[a] + gap * 0.6;
+                const ex = wrap(P[a].x - cx) / rx, ey = wrap(P[a].y - cy) / ry;
+                const e = Math.hypot(ex, ey);
+                if (e < 1) {
+                  const s = e || 0.01;
+                  P[a].x += (ex / s) * (1 - e) * rx * f * 1.5;
+                  P[a].y += (ey / s) * (1 - e) * ry * f * 1.5;
+                }
+                P[a].x = ((P[a].x % S) + S) % S; P[a].y = ((P[a].y % S) + S) % S;
+              }
+            }
+            return { S, P };
+          }
+
+          function measureReel() {
+            const probe = createGridEl();
+            probe.style.visibility = 'hidden';
+            container.appendChild(probe);
+            const r = probe.querySelector('.p-home__infinity__reel').getBoundingClientRect();
+            probe.remove();
+            return { w: r.width || 700, h: r.height || 520 };
           }
 
           function createGrid() {
@@ -3830,29 +3909,55 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
 
             const uniq = (arr, key) => { const seen = new Set(); return arr.filter((x) => { const k = key(x); if (seen.has(k)) return false; seen.add(k); return true; }); };
             const projects = pickProjects(uniq((hasCategory ? window.csFilteredList : window.csList).filter(c => c.showOnHomePage === true), (c) => c.slug));
-            const quotes = shuffle(uniq(window.testimonialList || [], (t) => t.text));
+            const allNews = hasCategory ? [] : shuffle((window.newsList || []).slice());
+            const allQuotes = uniq(shuffle(uniq(window.testimonialList || [], (t) => t.text)), (t) => t.externalLink || t.cs || t.text); // one quote per article or project
+            const quotes = allQuotes.slice(0, window.innerWidth < 767 ? 3 : 4);
+            const quoted = new Set(allQuotes.map((q) => q.externalLink).filter(Boolean));
+            for (let k = allNews.length - 1; k >= 0; k--) if (quoted.has(allNews[k].link)) allNews.splice(k, 1);
+            const news = allNews.slice(0, window.innerWidth < 767 ? 5 : 8);
             const pows = window.innerWidth < 991 ? [] : (window.powList || []);
+
+            // sizes come from the hand-placed spots of each kind (they change with screen size)
             const layout = measureSlots();
-            const plan = planTile(layout, projects.length, quotes.length, pows.length);
+            const sizeOf = (j) => ({ w: layout[j].w, h: layout[j].h, j });
+            const quoteJ = window.gridConfig.testimonialPositions, powJ = window.gridConfig.powPositions;
+            const bubbleJ = shuffle(layout.map((_, j) => j).filter((j) => !quoteJ.includes(j) && !powJ.includes(j)));
+            const nextBubble = (k) => sizeOf(bubbleJ[k % bubbleJ.length]);
+            const items = [];
+            projects.forEach((p, k) => items.push(Object.assign(nextBubble(k), { item: p, make: p.isAward ? createGridAward : createGridCel })));
+            news.forEach((p, k) => items.push(Object.assign(nextBubble(projects.length + k), { item: p, make: createGridNews })));
+            quotes.forEach((q, k) => items.push(Object.assign(sizeOf(quoteJ[k % quoteJ.length]), { item: q, make: createGridTestimonial })));
+            pows.forEach((q, k) => items.push(Object.assign(sizeOf(powJ[k % powJ.length]), { item: q, make: createGridPow })));
+
+            // Big screens need a bigger tile (so nothing repeats in view). Fill it with more news and quotes
+            // rather than spreading the bubbles thin.
+            const reel = measureReel();
+            const minS = Math.max(window.innerWidth, window.innerHeight) + Math.max(...items.map((i) => Math.max(i.w, i.h))) + 40;
+            const covered = () => items.reduce((s, i) => s + i.w * i.h, 0) + reel.w * reel.h;
+            let ni = news.length, qi = quotes.length;
+            while (covered() / (minS * minS) < DENSITY && (ni < allNews.length || qi < allQuotes.length)) {
+              if (ni < allNews.length && (ni - news.length) <= (qi - quotes.length) * 2) { items.push(Object.assign(nextBubble(projects.length + ni), { item: allNews[ni], make: createGridNews })); ni++; }
+              else if (qi < allQuotes.length) { items.push(Object.assign(sizeOf(quoteJ[qi % quoteJ.length]), { item: allQuotes[qi], make: createGridTestimonial })); qi++; }
+              else { items.push(Object.assign(nextBubble(projects.length + ni), { item: allNews[ni], make: createGridNews })); ni++; }
+            }
+
+            const { S, P } = layoutTile(items, reel);
 
             // the tile repeats every S px; start with the reel in the middle of the screen
-            cellSize = cellHeight = plan.S;
-            const hm = plan.S / 2 + window.innerWidth / 2, vm = plan.S / 2 + window.innerHeight / 2;
+            cellSize = cellHeight = S;
+            const hm = S / 2 + window.innerWidth / 2, vm = S / 2 + window.innerHeight / 2;
             Object.assign(window.gridConfig, { startX: hm, startY: vm, current: { x: hm, y: vm }, target: { x: hm, y: vm }, position: { x: hm, y: vm } });
-
-            const placed = [];
-            shuffle(plan.cs.slice()).forEach((s, k) => { if (projects[k]) placed.push([s, projects[k], projects[k].isAward ? createGridAward : createGridCel]); });
-            plan.quotes.forEach((s, k) => placed.push([s, quotes[k], createGridTestimonial]));
-            plan.pows.forEach((s, k) => placed.push([s, pows[k], createGridPow]));
 
             for (let i = 0; i < cols * rows; i++) {
               const cell = createGridEl();
               cell.id = `cell-${i}`;
-              cell.style.width = cell.style.height = plan.S + 'px';
-              placed.forEach(([s, item, make]) => {
-                const el = make(item, s.j);
-                el.style.left = (s.x - s.w / 2) + 'px';
-                el.style.top = (s.y - s.h / 2) + 'px';
+              cell.style.width = cell.style.height = S + 'px';
+              items.forEach((it, k) => {
+                const el = it.make(it.item, it.j);
+                el.style.width = it.w + 'px';
+                el.style.height = it.h + 'px';
+                el.style.left = (P[k].x - it.w / 2) + 'px';
+                el.style.top = (P[k].y - it.h / 2) + 'px';
                 cell.append(el);
               });
               container.appendChild(cell);
