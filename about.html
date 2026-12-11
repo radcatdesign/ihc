@@ -3961,8 +3961,17 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
       });
 
       if (window.innerWidth > 1290) {
+        // Wide screens lay the page out once, so a real change in width reloads it. Only the width counts, and only
+        // once resizing has settled: Chrome's "sharing this tab" bar in Google Meet, the bookmarks bar or devtools
+        // docked below only change the height, and used to reload the page into the loader (over and over while the
+        // bar slid in).
+        const startW = window.innerWidth;
+        let resizeT;
         window.addEventListener('resize', () => {
-          window.location.reload();
+          clearTimeout(resizeT);
+          resizeT = setTimeout(() => {
+            if (Math.abs(window.innerWidth - startW) >= 2) window.location.reload();
+          }, 400);
         });
       }
     </script>
