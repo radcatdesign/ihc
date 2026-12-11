@@ -59,7 +59,7 @@ const session = {
 };
 
 // The builder's version. main is the live site (1.x); the next version is built on the next branch.
-const VERSION = '1.2.2';
+const VERSION = '1.2.3';
 
 function toast(msg, kind = '', ms = 4200) {
   const t = h('div', { class: 'toast ' + kind });
@@ -2466,11 +2466,14 @@ function openSettings() {
 
   workBits.append(
     h('label', { class: 'field' }, h('span', {}, 'Summary'), h('textarea', { class: 'textarea', rows: 3, placeholder: 'One line that shows when someone hovers the row', oninput: set((v) => { L.work.summary = R.esc(v); }) }, decodeHtml(L.work.summary)), h('small', {}, 'Shown next to the title on the Work page.')),
-    h('div', { class: 'field' }, h('span', {}, 'Hover photo'), mediaSlot({
-      get: () => (L.work.bg && L.work.bg.src ? { src: L.work.bg.src } : null),
-      set: (m) => { L.work.bg = m ? { src: m.src, 'data-bg': m.src, alt: '' } : null; },
-      kind: 'bg', label: 'Drop a photo', note: 'Fills the screen behind the list on hover',
-    })),
+    // The Work page shows the hero photo. The old separate photo only matters for a page with no hero photo.
+    cs.heroImage && cs.heroImage.src
+      ? h('div', { class: 'field' }, h('span', {}, 'Photo'), h('small', { class: 'note' }, 'The Work page uses the hero photo, on the grid and behind the list on hover.'))
+      : h('div', { class: 'field' }, h('span', {}, 'Photo'), mediaSlot({
+        get: () => (L.work.bg && L.work.bg.src ? { src: L.work.bg.src } : null),
+        set: (m) => { L.work.bg = m ? { src: m.src, 'data-bg': m.src, alt: '' } : null; },
+        kind: 'bg', label: 'Drop a photo', note: 'Add a hero photo and the Work page uses that instead.',
+      })),
     h('div', { class: 'row' },
       h('label', { class: 'field' }, h('span', {}, 'Month'), h('select', { class: 'select', onchange: set((v) => { L.work.month = v; }) }, h('option', { value: '' }, 'None'), ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'].map((mo) => h('option', { value: mo, selected: mo === L.work.month }, mo)))),
       h('label', { class: 'field' }, h('span', {}, 'Year'), h('input', { class: 'input', inputmode: 'numeric', value: L.work.year, placeholder: String(new Date().getFullYear()), oninput: set((v) => { L.work.year = v.replace(/\D/g, '').slice(0, 4); }) }))));

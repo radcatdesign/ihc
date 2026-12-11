@@ -505,6 +505,18 @@
   }
 
   // ---------- listings ----------
+  // The Work page photo (grid card and the background on hover) is the hero photo, at about 1200px.
+  // Pages without a hero photo fall back to the separate Work photo they used to have.
+  function workPhoto(d, w) {
+    var hi = d.heroImage;
+    if (!hi || !hi.src) return w.bg;
+    var pick = hi.src, best = Infinity;
+    String(hi.srcset || '').split(',').forEach(function (c) {
+      var m = /^\s*(\S+)\s+(\d+)w\s*$/.exec(c);
+      if (m && +m[2] >= 1200 && +m[2] < best) { best = +m[2]; pick = m[1]; }
+    });
+    return { src: pick, 'data-bg': pick, alt: hi.alt || '' };
+  }
   function workItem(d) {
     var w = (d.listing && d.listing.work) || {};
     var name = d.title || '';
@@ -512,7 +524,7 @@
     var services = (d.services || []).slice(0, 5); // the Work list shows up to five
     var awards = d.awards || [];
     var href = w.href || '/case-study/' + d.slug;
-    var bg = w.bg;
+    var bg = workPhoto(d, w);
     var cats = services.length || awards.length
       ? '    <div role="list" class="p-home__list__items-link__categories w-dyn-items">\n' + awards.map(function (a) {
         return '      <div data-btn-splitting="" data-filter-award="' + attr(a.slug || slugify(a.name)) + '" data-splitting="" role="listitem" class="p-home__list__items-link__category is-award w-dyn-item">\n        <div>' + esc(a.name) + '</div>\n      </div>';
