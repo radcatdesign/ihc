@@ -76,7 +76,7 @@ Hover a block in the left column to see a real render of it (on a phone, the Add
 
 **Awards** sit under Services in the hero card. They show as filled bubbles ahead of the service bubbles on the case study hero and the Work page, the Work page filter gets an Awards group, and `/work?awards=<slug>` links straight to a filtered list.
 
-**Page settings** holds the page title and description for Google and link previews, whether the page shows on the Work page (with its summary and hover photo) and whether it gets a homepage bubble (category, bubble photo, hover clip, award badge).
+**Page settings** holds the page title and description for Google and link previews, whether the page shows on the Work page (with its summary; the Work page uses the hero photo on the grid and behind the list on hover, and only a page with no hero photo keeps a separate Work photo) and whether it gets a homepage bubble (category, bubble photo, hover clip, award badge).
 
 **Publish** commits the page, its block data, and any changes to `work.html`, `cms/cs.html`, `sitemap.xml` and `content/index.json` to `main` in one commit. Vercel redeploys and the builder tells you when it's live, usually within a minute or two. If someone else published the same case study after you opened it, it stops and asks you to reload first.
 
