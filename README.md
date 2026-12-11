@@ -121,3 +121,13 @@ npx serve .
 - `news-press---test*.html` are test pages that were live on the old site. They're not in the sitemap and can be deleted any time.
 - New case studies use the default Related Work list at the bottom of the page. The hand-picked lists for older pages live in `case-studies-items/<slug>.html`.
 - The builder's drag and drop is SortableJS and its upload client is `@vercel/blob`, both vendored in `builder/vendor/` with their licenses.
+
+## Homepage Top 30 (1.3.0, on `staging` until approved)
+- **Top 30** (`listing.home.showHomepage`, `q-show-homepage` in cms/cs.html) puts a case study in the homepage pool. Set it in Page settings, or several at once with **Edit Top 30** on the case study list, which publishes every change in one commit (`publishTop30` in builder.js). Only pages on the Work page count.
+- Each load, the homepage shuffles the Top 30 and keeps one project per client (client names split on `•`, so "Universal Pictures • Peacock" blocks both), skipping any repeated photo. A client with several Top 30 projects shows a different one from load to load.
+- Bubbles use the hero photo (`q-image`, about 800px). No hover GIFs. Related work rows on case study pages use the hero photo too (`q-hero`, about 1200px).
+- Layout: the hand-placed slots inside a square around the tile centre, sized to fit the projects but always bigger than the screen plus one bubble, so nothing shows twice at once. See `pickProjects` and `planTile` in index.html.
+
+## Video player (1.3.0, on `staging` until approved)
+- Vimeo and YouTube embeds on case study pages (video blocks, gallery slides, vertical intro) become the IHC player: poster with the red speech-bubble play button, then a white control pill with play/pause, a scrubbable playhead, time, sound and full screen. Players load only on play. Vimeo through player.js with `controls=0` (needs a paid Vimeo plan on the video's account, otherwise Vimeo's own controls show as well), YouTube through the IFrame API. Code at the end of `builder/src/cs-blocks.js`; styles under "IHC video player" in `builder/src/cs-blocks.css`. Hero background videos are left alone.
+

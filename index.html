@@ -3592,7 +3592,7 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
 	  	</div>
     `;
 
-          const bgImage = window.innerWidth < 1200 ? data.image : data.gif ? data.gif : data.image;
+          const bgImage = data.image; // no hover GIFs: the bubble shows the hero photo
 
           const blockEl = document.createElement('div');
           blockEl.classList.add('p-home__infinity__cell__block');
@@ -3628,7 +3628,7 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
           mediaEl.classList.add('p-home__infinity__cell__media');
           mediaEl.appendChild(imgEl);
 
-          const bgImage = window.innerWidth < 1200 ? data.image : data.gif ? data.gif : data.image;
+          const bgImage = data.image; // no hover GIFs: the bubble shows the hero photo
 
           const blockEl = document.createElement('div');
           blockEl.classList.add('p-home__infinity__cell__block');
@@ -3722,8 +3722,8 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
           if (window.updatePosF) window.cancelAnimationFrame(window.updatePosF);
 
           const container = window.infinityGrid;
-          const cellSize = cSize;
-          const cellHeight = cSize;
+          let cellSize = cSize; // set to the tile size createGrid picks
+          let cellHeight = cSize;
           const cols = 2;
           const rows = 2;
           const cells = [];
@@ -3757,34 +3757,69 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
             return slots;
           }
 
-          // Hand out items so the same bubble never lands next to itself. The four tiles repeat
-          // forever, so distance wraps around their edges too. Each slot gets the item whose nearest
-          // copy is farthest away; everything gets used once before anything repeats.
-          function spreadOut(slots, items, W, H) {
-            const placed = new Map(); // item -> [slot, ...]
-            const out = new Map();
-            const dist = (a, b) => {
-              let dx = Math.abs(a.x - b.x), dy = Math.abs(a.y - b.y);
-              dx = Math.min(dx, W - dx); dy = Math.min(dy, H - dy);
-              return Math.hypot(dx, dy) - a.r - b.r;
-            };
-            if (!items.length) return out;
-            shuffle(slots.slice()).forEach((slot) => {
-              let best = [], bestScore = -Infinity;
-              items.forEach((item) => {
-                const mine = placed.get(item) || [];
-                let near = Infinity;
-                for (const o of mine) near = Math.min(near, dist(slot, o));
-                const score = near === Infinity ? Infinity : near - mine.length * 40;
-                if (score > bestScore + 1) { best = [item]; bestScore = score; }
-                else if (Math.abs(score - bestScore) <= 1 || (score === Infinity && bestScore === Infinity)) best.push(item);
-              });
-              const pick = best[Math.floor(Math.random() * best.length)];
-              out.set(slot, pick);
-              if (!placed.has(pick)) placed.set(pick, []);
-              placed.get(pick).push(slot);
+          // The homepage shows the Top 30 (the show-homepage switch): one project per client, in a new order on
+          // every load. A client with several Top 30 projects shows one of them, a different one from load to
+          // load. Every project sits in the tile once, and the tile is always bigger than the screen, so the
+          // same photo or client never shows twice at once.
+          const clientKeys = (c) => String(c.client || '').split(/[\u2022\u00b7|]/).map((s) => s.trim().toLowerCase()).filter(Boolean);
+          function pickProjects(list) {
+            const clients = new Set(), photos = new Set(), out = [];
+            shuffle(list.slice()).forEach((c) => {
+              const keys = clientKeys(c);
+              if (!c.image || photos.has(c.image) || keys.some((k) => clients.has(k))) return;
+              keys.forEach((k) => clients.add(k));
+              photos.add(c.image);
+              out.push(c);
             });
             return out;
+          }
+
+          // Choose the tile: the hand-placed slots inside a square of side S around the tile's centre (where
+          // the reel sits). S is as small as it can be while every picked project gets a slot, but never
+          // smaller than the screen plus a margin, so nothing repeats in view. Slots that would touch a
+          // neighbour once the tile repeats every S px are dropped, edge ones first.
+          function planTile(layout, needCs, quoteCount, powCount) {
+            const full = cSize, c0 = full / 2;
+            const biggest = Math.max(...layout.map((s) => Math.max(s.w, s.h)));
+            const minS = Math.min(full, Math.ceil(Math.max(window.innerWidth, window.innerHeight) + biggest + 40));
+            const isQuote = (j) => window.gridConfig.testimonialPositions.includes(j);
+            const isPow = (j) => window.gridConfig.powPositions.includes(j);
+            const build = (S) => {
+              const off = c0 - S / 2;
+              const inside = layout.map((p, j) => ({ j, x: p.x - off, y: p.y - off, w: p.w, h: p.h }))
+                .filter((s) => s.x >= 0 && s.x < S && s.y >= 0 && s.y < S);
+              const clash = (a, b) => {
+                let dx = Math.abs(a.x - b.x), dy = Math.abs(a.y - b.y);
+                dx = Math.min(dx, S - dx); dy = Math.min(dy, S - dy);
+                return dx < (a.w + b.w) * 0.46 && dy < (a.h + b.h) * 0.46;
+              };
+              const edge = (s) => Math.max(Math.abs(s.x - S / 2), Math.abs(s.y - S / 2));
+              const kept = [];
+              inside.sort((a, b) => edge(a) - edge(b)).forEach((s) => { if (kept.every((o) => !clash(s, o))) kept.push(s); });
+              const quotes = shuffle(kept.filter((s) => isQuote(s.j))).slice(0, quoteCount);
+              const pows = kept.filter((s) => isPow(s.j)).slice(0, powCount);
+              const cs = kept.filter((s) => !quotes.includes(s) && !pows.includes(s));
+              return { S, off, quotes, pows, cs };
+            };
+            let plan = null;
+            for (let S = minS; S <= full; S += 100) { plan = build(S); if (plan.cs.length >= needCs) break; }
+            if (!plan || plan.cs.length < needCs) plan = build(full);
+            // more project slots than projects: drop the most crowded ones so the gaps spread evenly
+            const gap = (a, b) => {
+              let dx = Math.abs(a.x - b.x), dy = Math.abs(a.y - b.y);
+              dx = Math.min(dx, plan.S - dx); dy = Math.min(dy, plan.S - dy);
+              return Math.hypot(dx, dy);
+            };
+            while (plan.cs.length > needCs) {
+              const others = plan.cs.concat(plan.quotes, plan.pows);
+              let worst = 0, worstD = Infinity;
+              plan.cs.forEach((s, k) => {
+                const d = Math.min(...others.filter((o) => o !== s).map((o) => gap(s, o)));
+                if (d < worstD) { worstD = d; worst = k; }
+              });
+              plan.cs.splice(worst, 1);
+            }
+            return plan;
           }
 
           function createGrid() {
@@ -3794,56 +3829,32 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
             };
 
             const uniq = (arr, key) => { const seen = new Set(); return arr.filter((x) => { const k = key(x); if (seen.has(k)) return false; seen.add(k); return true; }); };
-            const list = uniq((hasCategory ? window.csFilteredList : window.csList).filter(c => c.showOnHomePage === true), (c) => c.slug);
-            const pools = {
-              testimonial: uniq(window.testimonialList || [], (t) => t.text),
-              pow: window.powList || [],
-              cs: list.filter(item => item.isAward === false),
-              award: list.filter(item => item.isAward === true),
-            };
-            // every slot in all four tiles, positioned on the shared wrap-around canvas
+            const projects = pickProjects(uniq((hasCategory ? window.csFilteredList : window.csList).filter(c => c.showOnHomePage === true), (c) => c.slug));
+            const quotes = shuffle(uniq(window.testimonialList || [], (t) => t.text));
+            const pows = window.innerWidth < 991 ? [] : (window.powList || []);
             const layout = measureSlots();
-            const W = cols * cellSize, H = rows * cellHeight;
-            const at = (i, j) => ({ i, j, x: (i % cols) * cellSize + layout[j].x, y: Math.floor(i / cols) * cellHeight + layout[j].y, r: layout[j].r, w: layout[j].w, h: layout[j].h });
-            // quote bubbles keep their distance: some of the quote spots sit close together (or meet
-            // across a tile seam), so each tile keeps only the ones with clear space around them and
-            // the rest show a project instead
-            const boxGap = (a, b) => {
-              let dx = Math.abs(a.x - b.x), dy = Math.abs(a.y - b.y);
-              dx = Math.min(dx, W - dx); dy = Math.min(dy, H - dy);
-              return Math.max(dx - (a.w + b.w) / 2, dy - (a.h + b.h) / 2);
-            };
-            const quoteSpots = new Set();
-            if (pools.testimonial.length) {
-              const minGap = cellSize * 0.15;
-              const kept = [];
-              const cands = [];
-              for (let i = 0; i < cols * rows; i++) window.gridConfig.testimonialPositions.forEach((j) => { if (layout[j]) cands.push(at(i, j)); });
-              shuffle(cands).forEach((c) => { if (kept.every((o) => boxGap(c, o) >= minGap)) kept.push(c); });
-              kept.forEach((c) => quoteSpots.add(c.i + ':' + c.j));
-            }
-            const typeOf = (i, j) => {
-              if (window.gridConfig.testimonialPositions.includes(j)) return quoteSpots.has(i + ':' + j) ? 'testimonial' : 'cs';
-              if (window.gridConfig.powPositions.includes(j)) return 'pow';
-              if (pools.award.length && window.gridConfig.awardsPositions.includes(j)) return 'award';
-              return 'cs';
-            };
-            const all = [];
-            for (let i = 0; i < cols * rows; i++) layout.forEach((p, j) => all.push(Object.assign(at(i, j), { type: typeOf(i, j) })));
-            const plan = new Map();
-            Object.keys(pools).forEach((type) => {
-              const chosen = spreadOut(all.filter((s) => s.type === type), pools[type], W, H);
-              chosen.forEach((item, slot) => plan.set(slot.i + ':' + slot.j, item));
-            });
+            const plan = planTile(layout, projects.length, quotes.length, pows.length);
 
-            const make = { testimonial: createGridTestimonial, pow: createGridPow, award: createGridAward, cs: createGridCel };
+            // the tile repeats every S px; start with the reel in the middle of the screen
+            cellSize = cellHeight = plan.S;
+            const hm = plan.S / 2 + window.innerWidth / 2, vm = plan.S / 2 + window.innerHeight / 2;
+            Object.assign(window.gridConfig, { startX: hm, startY: vm, current: { x: hm, y: vm }, target: { x: hm, y: vm }, position: { x: hm, y: vm } });
+
+            const placed = [];
+            shuffle(plan.cs.slice()).forEach((s, k) => { if (projects[k]) placed.push([s, projects[k], projects[k].isAward ? createGridAward : createGridCel]); });
+            plan.quotes.forEach((s, k) => placed.push([s, quotes[k], createGridTestimonial]));
+            plan.pows.forEach((s, k) => placed.push([s, pows[k], createGridPow]));
+
             for (let i = 0; i < cols * rows; i++) {
               const cell = createGridEl();
               cell.id = `cell-${i}`;
-              for (let j = 0; j < window.gridConfig.elementsPerGrid; j++) {
-                const item = plan.get(i + ':' + j);
-                if (item) cell.append(make[typeOf(i, j)](item, j));
-              }
+              cell.style.width = cell.style.height = plan.S + 'px';
+              placed.forEach(([s, item, make]) => {
+                const el = make(item, s.j);
+                el.style.left = (s.x - s.w / 2) + 'px';
+                el.style.top = (s.y - s.h / 2) + 'px';
+                cell.append(el);
+              });
               container.appendChild(cell);
               cells.push(cell);
             }

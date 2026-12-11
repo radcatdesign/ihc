@@ -505,17 +505,23 @@
   }
 
   // ---------- listings ----------
-  // The Work page photo (grid card and the background on hover) is the hero photo, at about 1200px.
-  // Pages without a hero photo fall back to the separate Work photo they used to have.
-  function workPhoto(d, w) {
+  // The hero photo at the smallest size that's at least minW wide ('' when there's no hero photo).
+  function heroAt(d, minW) {
     var hi = d.heroImage;
-    if (!hi || !hi.src) return w.bg;
+    if (!hi || !hi.src) return '';
     var pick = hi.src, best = Infinity;
     String(hi.srcset || '').split(',').forEach(function (c) {
       var m = /^\s*(\S+)\s+(\d+)w\s*$/.exec(c);
-      if (m && +m[2] >= 1200 && +m[2] < best) { best = +m[2]; pick = m[1]; }
+      if (m && +m[2] >= minW && +m[2] < best) { best = +m[2]; pick = m[1]; }
     });
-    return { src: pick, 'data-bg': pick, alt: hi.alt || '' };
+    return pick;
+  }
+  // The Work page photo (grid card and the background on hover) is the hero photo, at about 1200px.
+  // Pages without a hero photo fall back to the separate Work photo they used to have.
+  function workPhoto(d, w) {
+    var src = heroAt(d, 1200);
+    if (!src) return w.bg;
+    return { src: src, 'data-bg': src, alt: (d.heroImage && d.heroImage.alt) || '' };
   }
   function workItem(d) {
     var w = (d.listing && d.listing.work) || {};
@@ -585,10 +591,13 @@
       '  <div class="q-item w-embed">',
       q('name', d.title),
       q('slug', d.slug),
+      // show-homepage is the Top 30 switch. Bubbles use the hero photo (about 800px), related-work rows
+      // use it at about 1200px (hero), and there's no hover GIF any more.
       q('show-homepage', c.showHomepage ? 'true' : 'false'),
       q('category', c.category),
-      q('image', c.image),
-      q('gif', c.gif),
+      q('image', heroAt(d, 800) || c.image),
+      q('hero', heroAt(d, 1200) || c.image),
+      q('gif', ''),
       q('client', d.client),
       q('vimeo', c.vimeo),
       q('ip', c.ip),
@@ -620,7 +629,7 @@
       listed: !!l.listed,
       homepage: !!(l.listed && home.showHomepage),
       noindex: !!d.noindex,
-      thumb: home.image || (d.heroImage && d.heroImage.src) || '',
+      thumb: heroAt(d, 800) || home.image || '',
       updatedAt: d.updatedAt || '',
       // for filtering and sorting the builder's list
       category: home.category || '',
@@ -719,6 +728,6 @@
   return {
     page: page, body: body, meta: meta, piece: piece, workItem: workItem, cmsItem: cmsItem, TONES: TONES,
     indexEntry: indexEntry, spliceWork: spliceWork, spliceCms: spliceCms, spliceSitemap: spliceSitemap, spliceIndex: spliceIndex,
-    esc: esc, attr: attr, slugify: slugify, sortKey: sortKey, newPageId: newPageId, ind: ind, absUrl: absUrl
+    heroAt: heroAt, esc: esc, attr: attr, slugify: slugify, sortKey: sortKey, newPageId: newPageId, ind: ind, absUrl: absUrl
   };
 });

@@ -811,3 +811,19 @@ video.thumb { width: 100%; height: auto; object-fit: cover; display: block; }
 .crumb .ver { margin-left: 8px; font-size: 11px; font-weight: 700; letter-spacing: .02em; color: rgba(255, 255, 255, .5); }
 #branch-flag { position: fixed; left: 50%; bottom: 14px; translate: -50% 0; z-index: 70; background: var(--yellow); color: var(--ink); font-size: 12.5px; font-weight: 700; padding: 7px 14px; border-radius: 99px; box-shadow: 0 6px 18px rgba(22, 5, 58, .25); pointer-events: none; white-space: nowrap; }
 @media (max-width: 760px) { #branch-flag { bottom: calc(76px + env(safe-area-inset-bottom)); font-size: 11.5px; max-width: calc(100vw - 24px); white-space: normal; text-align: center; } }
+
+/* ---------- Top 30 picking (case study list) ---------- */
+.t30-bar { position: sticky; bottom: 16px; z-index: 5; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 18px; padding: 12px 14px 12px 18px; border-radius: 16px; background: var(--ink); color: #fff; box-shadow: 0 18px 40px -18px rgba(22, 5, 58, .7); }
+.t30-bar[hidden] { display: none; }
+.t30-note { flex: 1 1 320px; font-size: 13.5px; line-height: 1.4; }
+.t30-note b { font-weight: 700; }
+.t30-note .over { color: var(--yellow); font-weight: 700; }
+.t30-note small { display: block; opacity: .7; font-size: 12px; }
+.t30-bar .btn:not(.primary) { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .35); }
+.t30-pick { position: absolute; top: 10px; left: 10px; padding: 4px 10px; border-radius: 99px; background: #fff; color: var(--ink); font-size: 11.5px; font-weight: 700; box-shadow: 0 0 0 1.5px var(--line-2); }
+.t30-pick.is-on { background: var(--red); color: #fff; box-shadow: none; }
+.t30-pick.off { opacity: .55; }
+.cs-card.picking[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--red); }
+.cs-row .c-thumb { position: relative; }
+.cs-row .t30-pick { top: auto; bottom: -6px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 2px 6px; font-size: 10px; }
+.cs-row.picking[aria-pressed="true"] { background: #fff4f3; }

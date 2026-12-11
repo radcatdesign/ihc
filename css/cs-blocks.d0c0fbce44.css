@@ -411,3 +411,68 @@ html .p-cs__hero:has(.p-cs__hero__vert) .p-cs__hero__bottom__left.v--content { p
   .p-cs__x-audio__cap { margin-left: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { .p-cs__x-audio__play, .p-cs__x-audio__wave i { transition: none; } }
+
+/* ---------- IHC video player (Vimeo and YouTube embeds) ---------- */
+.ihc-v { overflow: hidden; background: #16053a; border-radius: inherit; -webkit-tap-highlight-color: transparent; }
+.ihc-v .ihc-v__frame { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none !important; border: 0; pointer-events: none; }
+.ihc-v__start, .ihc-v__hit { position: absolute; inset: 0; display: grid; place-items: center; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.ihc-v__start { z-index: 3; background: #16053a; }
+.ihc-v__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
+.ihc-v__start:hover .ihc-v__poster { transform: scale(1.03); }
+.ihc-v__big { position: relative; display: block; width: clamp(96px, 11vw, 156px); aspect-ratio: 231 / 236; transition: transform .25s cubic-bezier(.3, 1.6, .5, 1); filter: drop-shadow(0 10px 24px rgba(22, 5, 58, .35)); }
+.ihc-v__big .ihc-v__blob { position: absolute; inset: 0; width: 100%; height: 100%; fill: #ff463d; }
+.ihc-v__big > svg:not(.ihc-v__blob) { position: absolute; left: 52%; top: 43%; width: 34%; height: 34%; transform: translate(-50%, -50%); fill: #fff; }
+.ihc-v__start:hover .ihc-v__big, .ihc-v__hit:hover .ihc-v__big { transform: scale(1.08) rotate(-3deg); }
+.ihc-v__start:focus-visible .ihc-v__big { outline: 3px solid #fff; outline-offset: 6px; border-radius: 40%; }
+.ihc-v.no-poster .ihc-v__start { background: radial-gradient(circle at 50% 45%, #3a1d7a, #16053a 70%); }
+.ihc-v__hit { z-index: 2; }
+.ihc-v__hit .ihc-v__big { opacity: 0; transform: scale(.8); transition: opacity .2s, transform .25s; }
+.ihc-v[data-state="paused"] .ihc-v__hit { background: rgba(22, 5, 58, .42); }
+.ihc-v[data-state="paused"] .ihc-v__hit .ihc-v__big { opacity: 1; transform: none; }
+.ihc-v[data-state="idle"] .ihc-v__hit, .ihc-v[data-state="idle"] .ihc-v__bar { display: none; }
+.ihc-v:not([data-state="idle"]) .ihc-v__start { display: none; }
+.ihc-v[data-state="loading"] .ihc-v__hit::after { content: ''; width: 46px; height: 46px; border-radius: 50%; border: 4px solid rgba(255, 255, 255, .3); border-top-color: #ff463d; animation: ihc-v-spin .8s linear infinite; }
+@keyframes ihc-v-spin { to { transform: rotate(360deg); } }
+
+.ihc-v__bar { position: absolute; z-index: 4; left: 16px; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 12px; padding: 8px 14px 8px 8px; border-radius: 999px; background: #fff; color: #16053a; box-shadow: 0 10px 30px -10px rgba(22, 5, 58, .45); font-family: Archivo, sans-serif; transition: opacity .3s, transform .3s; }
+.ihc-v.idle-ui .ihc-v__bar { opacity: 0; transform: translateY(10px); pointer-events: none; }
+.ihc-v.idle-ui { cursor: none; }
+.ihc-v__bar button { flex: none; display: grid; place-items: center; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.ihc-v__bar button:focus-visible, .ihc-v__track:focus-visible { outline: 3px solid #004fff; outline-offset: 2px; border-radius: 999px; }
+.ihc-v__pp { width: 44px; height: 44px; border-radius: 50% !important; background: #ff463d !important; color: #fff !important; transition: transform .15s; }
+.ihc-v__pp:hover { transform: scale(1.07); }
+.ihc-v__pp svg { width: 20px; height: 20px; fill: currentColor; }
+.ihc-v__pp svg:first-child { margin-left: 2px; }
+.ihc-v__pp svg + svg, .ihc-v[data-state="playing"] .ihc-v__pp svg:first-child { display: none; }
+.ihc-v[data-state="playing"] .ihc-v__pp svg + svg { display: block; }
+.ihc-v__track { position: relative; flex: 1 1 auto; height: 28px; cursor: pointer; touch-action: none; }
+.ihc-v__track::before, .ihc-v__buf, .ihc-v__fill { content: ''; position: absolute; left: 0; top: 50%; height: 8px; margin-top: -4px; border-radius: 99px; }
+.ihc-v__track::before { right: 0; background: rgba(22, 5, 58, .12); }
+.ihc-v__buf { width: 0; background: rgba(22, 5, 58, .14); }
+.ihc-v__fill { width: 0; background: #ff463d; }
+.ihc-v__head { position: absolute; top: 50%; left: 0; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; background: #ff463d; box-shadow: 0 0 0 4px #fff, 0 2px 8px rgba(22, 5, 58, .35); transition: transform .15s; }
+.ihc-v__track:hover .ihc-v__head, .ihc-v__track:active .ihc-v__head { transform: scale(1.2); }
+.ihc-v__time { flex: none; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ihc-v__mute svg, .ihc-v__fs svg { width: 24px; height: 24px; fill: currentColor; }
+.ihc-v__mute, .ihc-v__fs { width: 36px; height: 36px; border-radius: 50% !important; }
+.ihc-v__mute:hover, .ihc-v__fs:hover { background: rgba(22, 5, 58, .08) !important; }
+.ihc-v__mute svg + svg, .ihc-v.is-muted .ihc-v__mute svg:first-child { display: none; }
+.ihc-v.is-muted .ihc-v__mute svg + svg { display: block; }
+.ihc-v:fullscreen { padding-top: 0 !important; width: 100vw; height: 100vh; border-radius: 0; background: #000; }
+.ihc-v:-webkit-full-screen { padding-top: 0 !important; width: 100vw; height: 100vh; border-radius: 0; background: #000; }
+.swiper-slide.v--social-selects-video:has(.ihc-v) { width: 700px; }
+@media (max-width: 991px) { .swiper-slide.v--social-selects-video:has(.ihc-v) { width: 300px; } }
+@media (max-width: 600px) {
+  .ihc-v__big { width: 84px; }
+  .ihc-v__bar { left: 6px; right: 6px; bottom: 6px; gap: 4px; padding: 3px 6px 3px 3px; }
+  .ihc-v__pp { width: 30px; height: 30px; }
+  .ihc-v__pp svg { width: 14px; height: 14px; }
+  .ihc-v__track { height: 24px; margin: 0 4px; }
+  .ihc-v__track::before, .ihc-v__buf, .ihc-v__fill { height: 6px; margin-top: -3px; }
+  .ihc-v__head { width: 14px; height: 14px; margin: -7px 0 0 -7px; box-shadow: 0 0 0 3px #fff, 0 2px 6px rgba(22, 5, 58, .35); }
+  .ihc-v__time { font-size: 11.5px; letter-spacing: -.01em; }
+  .ihc-v__mute, .ihc-v__fs { width: 28px; height: 28px; }
+  .ihc-v__mute svg, .ihc-v__fs svg { width: 18px; height: 18px; }
+}
+@media (max-width: 380px) { .ihc-v__time { display: none; } }
+@media (prefers-reduced-motion: reduce) { .ihc-v__poster, .ihc-v__big, .ihc-v__bar { transition: none; } }

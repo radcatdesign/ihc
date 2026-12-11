@@ -59,7 +59,7 @@ const session = {
 };
 
 // The builder's version. main is the live site (1.x); the next version is built on the next branch.
-const VERSION = '1.2.3';
+const VERSION = '1.3.0';
 
 function toast(msg, kind = '', ms = 4200) {
   const t = h('div', { class: 'toast ' + kind });
@@ -325,6 +325,37 @@ function renderLogin(app) {
 }
 
 /* ---------------- library ---------------- */
+// Publish Top 30 changes in one commit: each case study's JSON, the homepage's project list and the index.
+async function publishTop30(changes) {
+  const slugs = [...changes.keys()];
+  const paths = slugs.map((s) => `content/case-studies/${s}.json`);
+  const shared = ['content/index.json', 'cms/cs.html'];
+  const F = (await readFiles([...paths, ...shared])).files;
+  for (const p of [...paths, ...shared]) if (!F[p]) throw new Error(`Couldn’t read ${p} from the site.`);
+  let idx = F['content/index.json'].text, cms = F['cms/cs.html'].text;
+  const files = [], expect = {};
+  slugs.forEach((slug, i) => {
+    const d = JSON.parse(F[paths[i]].text);
+    d.listing = d.listing || { listed: false, work: {}, home: defaultHome() };
+    d.listing.home = Object.assign(defaultHome(), d.listing.home || {}, { showHomepage: changes.get(slug) });
+    files.push({ path: paths[i], content: JSON.stringify(d, null, 1) + '\n' });
+    expect[paths[i]] = F[paths[i]].sha;
+    idx = R.spliceIndex(idx, d);
+    cms = R.spliceCms(cms, d);
+  });
+  files.push({ path: 'content/index.json', content: idx });
+  expect['content/index.json'] = F['content/index.json'].sha;
+  if (cms !== F['cms/cs.html'].text) { files.push({ path: 'cms/cs.html', content: cms }); expect['cms/cs.html'] = F['cms/cs.html'].sha; }
+  const added = slugs.filter((s) => changes.get(s)).length, removed = slugs.length - added;
+  try {
+    await api('publish', { method: 'POST', body: { message: 'Top 30: ' + [added ? `added ${added}` : '', removed ? `removed ${removed}` : ''].filter(Boolean).join(', '), files, expect } });
+  } catch (e) {
+    if (e.status === 409) throw new Error('Someone published one of these at the same time. Reload and try again.');
+    throw e;
+  }
+  return JSON.parse(idx);
+}
+
 async function loadIndex() {
   const r = await readFiles(['content/index.json']);
   S.index = JSON.parse(r.files['content/index.json'].text);
@@ -379,7 +410,7 @@ async function renderLibrary(app) {
   const SHOW = [
     ['all', 'All', () => true],
     ['listed', 'On the Work page', (c) => c.listed],
-    ['homepage', 'On the homepage', (c) => c.homepage],
+    ['homepage', 'Top 30', (c) => c.homepage],
     ['hidden', 'Hidden', (c) => !c.listed],
     ['drafts', 'Unpublished changes', (c) => drafts.has(c.slug)],
   ].filter(([k]) => k !== 'drafts' || drafts.size);
@@ -413,7 +444,17 @@ async function renderLibrary(app) {
   const grid = h('div', { class: 'grid' });
   const count = h('p', { class: 'lib-count', 'aria-live': 'polite' });
   const clearBtn = h('button', { class: 'btn ghost small', type: 'button', onclick: () => { Object.assign(v, blank, { sort: v.sort, layout: v.layout }); q = ''; search.value = ''; sync(); } }, 'Clear filters');
-  const shows = (c) => (c.listed ? (c.homepage ? 'Work + homepage' : 'On Work page') : 'Hidden');
+  // Top 30 editing: pending changes (slug -> in or out) until they're published together
+  let t30 = null;
+  const inTop = (c) => (t30 && t30.has(c.slug) ? t30.get(c.slug) : c.homepage);
+  const shows = (c) => (c.listed ? (inTop(c) ? 'Work + Top 30' : 'On Work page') : 'Hidden');
+  const toggleTop = (c) => {
+    if (!c.listed) { toast('Turn on Show on the Work page first (Page settings). The Top 30 come from the Work page.'); return; }
+    const want = !inTop(c);
+    if (want === c.homepage) t30.delete(c.slug); else t30.set(c.slug, want);
+    draw(); t30Status();
+  };
+  const t30Pick = (c) => h('span', { class: 't30-pick' + (inTop(c) ? ' is-on' : '') + (c.listed ? '' : ' off'), 'aria-hidden': 'true' }, inTop(c) ? '✓ Top 30' : 'Top 30');
   const published = (c) => {
     if (!c.updatedAt) return '';
     const d = new Date(c.updatedAt);
@@ -437,8 +478,8 @@ async function renderLibrary(app) {
     }));
   const row = (c) => {
     const date = [c.month, c.year].filter(Boolean).join(' ');
-    return h('button', { class: 'cs-row', role: 'row', type: 'button', onclick: () => { location.hash = '#/cs/' + c.slug; } },
-      h('span', { class: 'c-thumb', style: { backgroundImage: c.thumb ? `url("${c.thumb}")` : '' } }),
+    return h('button', { class: 'cs-row' + (t30 ? ' picking' : ''), role: 'row', type: 'button', 'aria-pressed': t30 ? String(inTop(c)) : null, onclick: () => { if (t30) toggleTop(c); else location.hash = '#/cs/' + c.slug; } },
+      h('span', { class: 'c-thumb', style: { backgroundImage: c.thumb ? `url("${c.thumb}")` : '' } }, t30 ? t30Pick(c) : null),
       h('span', { class: 'c-case' }, h('b', {}, c.title || c.slug), drafts.has(c.slug) ? h('em', { class: 'draft' }, 'Unpublished changes') : null),
       h('span', { class: 'c-client' }, c.client || ''),
       h('span', { class: 'c-category' }, c.category || ''),
@@ -449,9 +490,9 @@ async function renderLibrary(app) {
   };
   const card = (c) => {
     const date = [c.month, c.year].filter(Boolean).join(' ');
-    return h('button', { class: 'cs-card', onclick: () => { location.hash = '#/cs/' + c.slug; } },
+    return h('button', { class: 'cs-card' + (t30 ? ' picking' : ''), 'aria-pressed': t30 ? String(inTop(c)) : null, onclick: () => { if (t30) toggleTop(c); else location.hash = '#/cs/' + c.slug; } },
       h('div', { class: 'thumb', style: { backgroundImage: c.thumb ? `url("${c.thumb}")` : '' } }),
-      h('span', { class: 'tag' + (c.listed ? '' : ' hidden') }, c.listed ? (c.homepage ? 'Work + homepage' : 'On Work page') : 'Hidden'),
+      t30 ? t30Pick(c) : h('span', { class: 'tag' + (c.listed ? '' : ' hidden') }, shows(c)),
       drafts.has(c.slug) ? h('span', { class: 'tag draft' }, 'Unpublished changes') : null,
       h('div', { class: 'meta' }, h('b', {}, c.title || c.slug), h('span', {}, c.client || ' '),
         (c.category || date) ? h('small', {}, [c.category, date].filter(Boolean).join(', ')) : null));
@@ -463,7 +504,7 @@ async function renderLibrary(app) {
     grid.className = asList ? 'cs-list' : 'grid';
     grid.setAttribute('role', asList ? 'table' : 'list');
     // the New card only leads an ungrouped grid; lists and grouped grids use the button up top
-    const kids = asList ? [listHead()] : g ? [] : [h('button', { class: 'cs-card new-card', onclick: () => newCaseStudyModal() }, h('span', {}, h('span', { class: 'plus' }, '+'), 'New case study'))];
+    const kids = asList ? [listHead()] : g || t30 ? [] : [h('button', { class: 'cs-card new-card', onclick: () => newCaseStudyModal() }, h('span', {}, h('span', { class: 'plus' }, '+'), 'New case study'))];
     let last = null;
     list.forEach((c) => {
       if (g) { const k = g(c); if (k !== last) { kids.push(h('h2', { class: asList ? 'list-h' : 'grid-h' }, k)); last = k; } }
@@ -504,15 +545,46 @@ async function renderLibrary(app) {
   }
   SHOW.forEach(([k, label, fn]) => chips.append(h('button', { type: 'button', 'data-k': k, onclick: () => { v.show = k; sync(); } }, label, h('span', { class: 'n' }, String(all.filter(fn).length)))));
 
+  // Top 30: pick which case studies go in the homepage pool, several at once, then publish them together
+  const t30Note = h('span', { class: 't30-note', 'aria-live': 'polite' });
+  const t30Save = h('button', { class: 'btn primary small', type: 'button' }, 'Publish Top 30');
+  const t30Bar = h('div', { class: 't30-bar', hidden: true }, t30Note,
+    h('button', { class: 'btn small', type: 'button', onclick: () => { t30 = null; t30Bar.hidden = true; t30Btn.hidden = false; draw(); } }, 'Cancel'), t30Save);
+  function t30Status() {
+    const n = all.filter((c) => c.listed && inTop(c)).length;
+    const k = t30.size;
+    t30Note.replaceChildren(h('b', {}, `Top 30: ${n} picked`), n > 30 ? h('span', { class: 'over' }, ` (${n - 30} over)`) : null,
+      h('span', {}, k ? `, ${k} change${k === 1 ? '' : 's'} to publish. ` : '. Click case studies to add or remove them. '),
+      h('small', {}, 'The homepage shows one project per client at a time.'));
+    t30Save.disabled = !k;
+  }
+  const t30Btn = h('button', { class: 'btn', type: 'button', onclick: () => {
+    t30 = new Map(); t30Bar.hidden = false; t30Btn.hidden = true;
+    if (v.show === 'hidden' || v.show === 'drafts') v.show = 'listed';
+    sync(); t30Status();
+  } }, 'Edit Top 30');
+  t30Save.addEventListener('click', async () => {
+    t30Save.disabled = true; t30Save.textContent = 'Publishing…';
+    try {
+      const idx2 = await publishTop30(t30);
+      S.index = idx2;
+      toast(S.local ? 'Top 30 published (local).' : 'Top 30 published. The homepage updates in about a minute.', 'ok', 8000);
+      renderLibrary(app);
+    } catch (e) {
+      toast(e.message, 'err', 9000);
+      t30Save.disabled = false; t30Save.textContent = 'Publish Top 30';
+    }
+  });
+
   const search = h('input', { class: 'input', type: 'search', placeholder: 'Find a case study', 'aria-label': 'Find a case study', oninput: (e) => { q = e.target.value.trim().toLowerCase(); draw(); } });
   $('.library', app).replaceChildren(
     h('div', { class: 'library-head' },
       h('div', {}, libTabs('cs'), h('h1', {}, 'Case studies'), h('p', {}, 'Open one to rearrange it, or start a new one.')),
-      h('div', { class: 'library-tools' }, search, h('button', { class: 'btn primary', onclick: () => newCaseStudyModal() }, 'New case study'))),
+      h('div', { class: 'library-tools' }, search, t30Btn, h('button', { class: 'btn primary', onclick: () => newCaseStudyModal() }, 'New case study'))),
     chips,
     h('div', { class: 'lib-bar' }, picks, h('span', { class: 'lib-spacer' }), sortPick, views),
     h('div', { class: 'lib-status' }, count, clearBtn),
-    grid);
+    grid, t30Bar);
   sync();
 }
 
@@ -2445,15 +2517,20 @@ function openSettings() {
   const workBits = h('div', { style: { display: 'grid', gap: '14px' } });
   const homeBits = h('div', { style: { display: 'grid', gap: '14px' } });
   const showWork = () => { workBits.hidden = !L.listed; homeSec.hidden = !L.listed; };
+  const others = S.index ? S.index.caseStudies.filter((c) => c.homepage && c.slug !== cs.slug).length : null;
+  const topCount = h('small', {});
+  const showCount = () => {
+    if (others == null) return;
+    const n = others + (L.home.showHomepage ? 1 : 0);
+    topCount.textContent = n > 30 ? `${n} picked, ${n - 30} over 30.` : `${n} of 30 picked.`;
+  };
   const homeSec = h('section', {},
     h('h3', {}, 'Homepage'),
-    h('label', { class: 'switch' }, h('span', {}, h('b', {}, 'Show a bubble on the homepage'), h('small', {}, 'It floats in the project field on the front page.')),
-      h('input', { type: 'checkbox', checked: L.home.showHomepage, onchange: set((v) => { L.home.showHomepage = v; homeBits.hidden = !v; }) })),
+    h('label', { class: 'switch' }, h('span', {}, h('b', {}, 'Top 30'), h('small', {}, 'Puts it in the homepage pool. The bubble uses the hero photo, and one project per client shows at a time. '), topCount),
+      h('input', { type: 'checkbox', checked: L.home.showHomepage, onchange: set((v) => { L.home.showHomepage = v; homeBits.hidden = !v; showCount(); }) })),
     homeBits);
+  showCount();
   homeBits.append(
-    h('div', { class: 'row' },
-      h('div', { class: 'field' }, h('span', {}, 'Bubble photo'), mediaSlot({ get: () => (L.home.image ? { src: L.home.image } : null), set: (m) => { L.home.image = m ? m.src : ''; }, kind: 'bubble', label: 'Drop a photo', note: 'Square-ish crops best' })),
-      h('div', { class: 'field' }, h('span', {}, 'Hover clip'), mediaSlot({ get: () => (L.home.gif ? { src: L.home.gif } : null), set: (m) => { L.home.gif = m ? m.src : ''; }, kind: 'gif', raw: true, accept: 'image/gif,image/webp', label: 'Drop a GIF or animated WebP', note: 'Plays when someone hovers the bubble' }))),
     h('label', { class: 'switch' }, h('span', {}, h('b', {}, 'Award badge'), h('small', {}, 'Adds a badge with up to two logos.')), h('input', { type: 'checkbox', checked: L.home.award, onchange: set((v) => { L.home.award = v; awardBits.hidden = !v; }) })));
   const awardBits = h('div', { style: { display: 'grid', gap: '14px' } },
     h('label', { class: 'field' }, h('span', {}, 'Badge text'), h('input', { class: 'input', value: L.home.awardTitle, placeholder: 'Featured work', oninput: set((v) => { L.home.awardTitle = v; }) })),
@@ -2626,7 +2703,7 @@ function problems(cs) {
   if (!cs.description) warn.push('There’s no description for Google and link previews (Page settings).');
   const L = cs.listing;
   if (L.listed && !L.work.summary) warn.push('It’s on the Work page without a summary.');
-  if (L.listed && L.home.showHomepage && !L.home.image) warn.push('It has a homepage bubble but no bubble photo.');
+  if (L.listed && L.home.showHomepage && !(cs.heroImage && cs.heroImage.src)) warn.push('It’s in the Top 30 but has no hero photo, so it won’t show on the homepage.');
   const all = [...cs.introPieces, ...cs.sections.flatMap((s) => s.pieces)];
   const emptyGal = all.filter((p) => Array.isArray(p.media) && !p.media.length).length;
   if (emptyGal) warn.push(`${emptyGal} photo block${emptyGal === 1 ? ' is' : 's are'} still empty. Galleries show as blank space; grids, rows and logos are left off.`);
@@ -2644,7 +2721,7 @@ function publishFlow() {
   const what = [
     `${S.isNew ? 'Creates' : 'Updates'} the page at /case-study/${cs.slug}`,
     L.listed ? 'Lists it on the Work page' : 'Keeps it off the Work page',
-    L.listed && L.home.showHomepage ? 'Shows its bubble on the homepage' : 'No homepage bubble',
+    L.listed && L.home.showHomepage ? 'In the Top 30 on the homepage' : 'Not in the Top 30',
   ];
   const go = h('button', { class: 'btn primary', disabled: stop.length > 0 }, 'Publish');
   const body = h('div', { style: { display: 'grid', gap: '14px' } },
