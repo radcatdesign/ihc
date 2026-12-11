@@ -167,7 +167,71 @@
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "video",
+       "vimeo": "1254426858",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Tom In The Wild 1",
+       "thumb": "https://i.vimeocdn.com/video/2236243732-84a3f8850ea2ae78368a98684517884d42678fde97d61e3e2411981abc368cb4-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1254427033",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Tom In The Wild 2",
+       "thumb": "https://i.vimeocdn.com/video/2236244049-7d06802c9cffe6d7f34d89e653cf8a2d1f6507836b47cd96c84c21fccf26dee8-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1254427078",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Tom In The Wild 3",
+       "thumb": "https://i.vimeocdn.com/video/2236244109-e1939a8f8ac373a92200e3c27f8f65b67ce70c8c965fff15d7a17ab0caedb904-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1254427108",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Tom In The Wild 4",
+       "thumb": "https://i.vimeocdn.com/video/2236244152-4a5d6cf934a16aac5395a57e01335238d476e0cb6d22b3e81440679598ba47f6-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1254427150",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Tom In The Wild 5",
+       "thumb": "https://i.vimeocdn.com/video/2236244191-144545e1fe00b0bc228ea6b04a69f8de1907d7bae76691f9d621a845d1e66642-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1254427053",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Tom In The Wild 6",
+       "thumb": "https://i.vimeocdn.com/video/2236244376-6761c0bcdfb27aff8473a42deafb46bc8507c45ea878779e1555fe500667f697-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1254427190",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Tom In The Wild 7",
+       "thumb": "https://i.vimeocdn.com/video/2236244316-620f1d8c9f3e09f9827c7b856e23eb0dd5bb6ad14066ecdd7c0ac19c26a0ecb3-d_1280?region=us"
+      }
+     ]
     }
    ]
   },
@@ -213,5 +277,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-10T18:09:54.655Z"
+ "updatedAt": "2026-12-11T01:42:43.461Z"
 }
