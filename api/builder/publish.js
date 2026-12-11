@@ -2,7 +2,8 @@
 //   { message, files: [{ path, content }], expect: { path: sha | null } }
 // Commits the files to the site repo in one commit. Vercel then redeploys.
 // 409 { conflicts: [paths] } when one of the files changed since the builder read it.
-const { guard, send, readBody, commitFiles, allowed, WRITABLE } = require('./_lib');
+// 426 { outdated: true } when the builder tab is older than the deployed builder (builderVersion).
+const { guard, send, readBody, commitFiles, allowed, WRITABLE, VERSION } = require('./_lib');
 
 const MAX = 3.5 * 1024 * 1024;
 
@@ -11,6 +12,9 @@ module.exports = async (req, res) => {
   if (!(await guard(req, res))) return;
   let body;
   try { body = await readBody(req); } catch (e) { return send(res, 400, { error: 'Bad JSON' }); }
+  // A builder tab opened before an update still runs the old page renderer. Make it reload first.
+  // Builders older than 1.2.2 send no version at all, so a missing one counts as old too.
+  if (body.builderVersion !== VERSION) return send(res, 426, { error: 'The builder was updated since this tab was opened. Reload the page to publish. Your changes are saved in this browser.', outdated: true, version: VERSION });
   const files = Array.isArray(body.files) ? body.files : [];
   if (!files.length || files.length > 12) return send(res, 400, { error: 'Send 1 to 12 files.' });
   const bad = files.filter((f) => !f || !allowed(WRITABLE, f.path) || (f.content != null && typeof f.content !== 'string'));
