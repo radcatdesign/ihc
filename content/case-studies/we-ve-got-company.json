@@ -8,9 +8,13 @@
  "client": "Amazon Music",
  "subtitle": "LIVE STREAM SERIES HOSTED BY MARC REBILLET",
  "heroImage": {
-  "src": "/images/660b6f6aab7517b3d7d925a3_65ea35672345e04f369e86c3_1-case-studies-_-wgc-_-general-_-main-gallery-_-finale-group-photo.avif"
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/we-ve-got-company/20-we-ve-got-company-1cH5NmqzJmxbPi7hJuMwjq1oPOeO4N.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/we-ve-got-company/20-we-ve-got-company-jpg-1200-hGCMZP6JCyp1AFtpYGGbXQWvaUYmcP.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/we-ve-got-company/20-we-ve-got-company-1cH5NmqzJmxbPi7hJuMwjq1oPOeO4N.webp 2400w",
+  "sizes": "100vw",
+  "orig": 20343747,
+  "bytes": 603178
  },
- "heroVimeo": "773929170?h=a3daf42cb8",
+ "heroVimeo": "",
  "stats": [
   {
    "value": "6",
@@ -296,7 +300,7 @@
   "home": {
    "showHomepage": true,
    "category": "Music",
-   "image": "/images/660b6f6aab7517b3d7d925a3_65ea35672345e04f369e86c3_1-case-studies-_-wgc-_-general-_-main-gallery-_-finale-group-photo-t800.webp",
+   "image": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/we-ve-got-company/20-we-ve-got-company-clVeatflwsQqc4GIdcaR6ZAxhUk3vs.webp",
    "gif": "",
    "vimeo": "773929170?h=a3daf42cb8",
    "ip": "",
@@ -306,5 +310,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-09T21:32:17.542Z"
 }

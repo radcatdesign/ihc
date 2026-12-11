@@ -8,9 +8,13 @@
  "client": "Marvel Studios",
  "subtitle": "TASTE OF WAKANDA",
  "heroImage": {
-  "src": "/images/66c47f1989ccf0ba814855c4_blackpanther.avif"
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/black-panther/black-panther-EkZDxemGT2PDYTp30xoxz3MzhfQ423.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/black-panther/black-panther-jpeg-1200-1phtevCWI59lGHV2crQ21OUYs9A64H.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/black-panther/black-panther-EkZDxemGT2PDYTp30xoxz3MzhfQ423.webp 1600w",
+  "sizes": "100vw",
+  "orig": 156763,
+  "bytes": 116430
  },
- "heroVimeo": "773955764?h=6396697322",
+ "heroVimeo": "",
  "stats": [],
  "services": [
   {
@@ -256,7 +260,8 @@
    "month": "Mar",
    "year": "2018",
    "bg": {
-    "src": "/images/66c47f1989ccf0ba814855c4_blackpanther.avif",
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/black-panther/black-panther-WRA7JlJeqKXMDJTqTMeAqYOUCSFtdy.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/black-panther/black-panther-WRA7JlJeqKXMDJTqTMeAqYOUCSFtdy.webp",
     "alt": ""
    }
   },
@@ -273,5 +278,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-09T22:05:55.730Z"
 }

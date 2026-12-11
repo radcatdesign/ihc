@@ -195,16 +195,46 @@ async function api(path, opts = {}) {
   const r = await fetch('/api/builder/' + path, {
     method: opts.method || 'GET',
     headers: { 'x-builder-key': S.key, ...(opts.body ? { 'content-type': 'application/json' } : {}) },
-    body: opts.body ? JSON.stringify(opts.body) : undefined,
+    body: opts.body ? JSON.stringify(path === 'publish' ? { ...opts.body, builderVersion: VERSION } : opts.body) : undefined,
   });
   const data = await r.json().catch(() => ({ error: `The server answered ${r.status}.` }));
   if (r.status === 401) { session.set(''); S.key = ''; route(); throw new Error('Signed out. Enter the password again.'); }
+  if (r.status === 426 && data.outdated) {
+    updateNotice(data.version);
+    throw Object.assign(new Error(data.error), { status: 426 });
+  }
   if (!r.ok) throw Object.assign(new Error(data.error || `Request failed (${r.status})`), { status: r.status, data });
   return data;
 }
 async function readFiles(paths) {
   return api('files?' + paths.map((p) => 'path=' + encodeURIComponent(p)).join('&'));
 }
+
+/* ---------------- updates ----------------
+   A builder tab can stay open for days. When a newer builder goes live, offer a reload, so pages
+   aren't published with an old copy of the renderer. */
+let updateShown = false;
+function updateNotice(version) {
+  if (updateShown) return;
+  updateShown = true;
+  const reload = () => {
+    if (S.cs && isDirty()) store.set(draftKey(), { savedAt: new Date().toISOString(), baseSha: S.loadedSha, data: cleanForSave(S.cs) });
+    location.reload();
+  };
+  toast(h('span', {}, `The builder was updated${version ? ' to v' + version : ''}. Reload to get it. Your changes are saved in this browser. `,
+    h('button', { type: 'button', class: 'btn small on-dark', onclick: reload }, 'Reload')), 'ok', 0);
+}
+async function checkVersion() {
+  if (updateShown || document.hidden) return;
+  try {
+    const r = await fetch('/api/builder/version', { cache: 'no-store' });
+    if (!r.ok) return;
+    const { version } = await r.json();
+    if (version && version !== VERSION) updateNotice(version);
+  } catch (e) { /* offline: try again later */ }
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) checkVersion(); });
+setInterval(checkVersion, 10 * 60 * 1000);
 
 /* ---------------- routing ---------------- */
 window.addEventListener('hashchange', () => route());

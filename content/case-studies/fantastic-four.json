@@ -8,9 +8,11 @@
  "client": "Marvel Studios",
  "subtitle": "",
  "heroImage": {
-  "src": "/images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-2000.webp",
-  "srcset": "/images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-500.webp 500w, /images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-800.webp 800w, /images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-1080.webp 1080w, /images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-1600.webp 1600w, /images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-2000.webp 2000w",
-  "sizes": "100vw"
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/fantastic-four/23-fantastic-four-8v4rwC0HG3ys6POOwp4hMusLl6PLo2.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/fantastic-four/23-fantastic-four-jpg-1200-5COyVoZMTCV1yt7irgZZc9VlbtQy41.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/fantastic-four/23-fantastic-four-8v4rwC0HG3ys6POOwp4hMusLl6PLo2.webp 2400w",
+  "sizes": "100vw",
+  "orig": 9110046,
+  "bytes": 497806
  },
  "heroVimeo": "",
  "stats": [
@@ -156,10 +158,8 @@
    "month": "Jul",
    "year": "2025",
    "bg": {
-    "src": "/images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-2000.webp",
-    "srcset": "/images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-500.webp 500w, /images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-800.webp 800w, /images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-1080.webp 1080w, /images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-1600.webp 1600w, /images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-2000.webp 2000w",
-    "sizes": "100vw",
-    "data-bg": "/images/69dfd5cc2f7d49702f7f7ea2_IHC2025_0704_124054-2582_KKB-p-1600.webp",
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/fantastic-four/23-fantastic-four-GSgizfL3vxlRGWiOHShxPHDvdehieP.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/fantastic-four/23-fantastic-four-GSgizfL3vxlRGWiOHShxPHDvdehieP.webp",
     "alt": ""
    }
   },
@@ -176,5 +176,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-09T22:04:52.569Z"
 }

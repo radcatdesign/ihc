@@ -7,7 +7,13 @@
  "noindex": false,
  "client": "Really Happening • Brainfeeder",
  "subtitle": "",
- "heroImage": null,
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-8V0jLxfHYFvTSP8dIfmpMEx2IUsA7Q.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-jpg-1200-uvAFYgZRCIVhyW9YoL2HkzBQdHGXV8.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-8V0jLxfHYFvTSP8dIfmpMEx2IUsA7Q.webp 2400w",
+  "sizes": "100vw",
+  "orig": 1997356,
+  "bytes": 390590
+ },
  "heroVimeo": "",
  "stats": [],
  "services": [
@@ -26,24 +32,84 @@
  "introPieces": [
   {
    "type": "introGallery",
-   "media": [],
-   "html": "<p>To celebrate the release of Thundercat’s latest album, <em>Distracted, </em>we through an album release party in the heart of West Hollywood.&nbsp;</p><p>We booked Anderson .Paak and the Houston Brother's bar, <strong>Andys</strong>, as the home for the celebration. Bringing together fans, creators, press, and notable personalities for an evening of music and community.</p><p><a href=\"https://www.instagram.com/glenjamn/?hl=en\">Glen Han</a> and <a href=\"https://www.instagram.com/toastycakes/?hl=en\">Toasty Cakes</a> captured the energy of the evening, documenting the guests, performances, and moments that brought the celebration to life.</p>"
+   "media": [
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/glen640039436-r1-168-h4dsplfzAMSHvBqIjTwHFCV40EJdoq.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 7351783,
+     "bytes": 588860
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/glen640039436-r1-054-o9IFUA52wCctmAIAZJ76swtFdC6p9M.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 5468250,
+     "bytes": 241422
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/glen640039436-r1-341-bnj8rihk0oZfYmgZbzjQxylYPoIYHF.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 6290414,
+     "bytes": 346860
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd6992-toastycakes-JAjCKYRnBpItIljJCtT0wuEviOEKlN.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 1687691,
+     "bytes": 195884
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/glen640039436-r1-373-pgRPltMRELGQJSNboWkW9G3o0iMbxq.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 6933432,
+     "bytes": 424118
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/glen640039436-r1-066-KBzwFKWnXfHzKUnap8pmqucFMuhnBx.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 5220092,
+     "bytes": 157460
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/glen640039436-r1-152-eEkcYCLWxBVYQ5FOHV7kSzkqA74GNn.webp",
+     "w": 1535,
+     "h": 1017,
+     "orig": 5693371,
+     "bytes": 223902
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/glen640039436-r1-155-8JwDxCMAgIwrae7SgpISZj3HuNYgdo.webp",
+     "w": 1535,
+     "h": 1017,
+     "orig": 6854542,
+     "bytes": 327350
+    }
+   ],
+   "html": "<p>To celebrate the release of Thundercat’s latest album, <em>Distracted, </em>we through an album release party in the heart of West Hollywood.&nbsp;</p><p>We booked Anderson .Paak and the Houston Brother's bar, <strong>Andys</strong>, to create the perfect vibes for the evening. Bringing together fans, creators, press, and notable personalities for an evening of music, culture, and community.</p><p><a href=\"https://www.instagram.com/glenjamn/?hl=en\">Glen Han</a> and <a href=\"https://www.instagram.com/toastycakes/?hl=en\">Toasty Cakes</a> captured the energy of the evening, documenting the guests, performances, and moments that brought the celebration to life including a custom cake created exclusively for the event.&nbsp;</p>"
   }
  ],
  "sections": [
-  {
-   "title": "atmosphere & Vibes",
-   "pieces": [
-    {
-     "type": "text",
-     "html": "<p><a href=\"https://www.instagram.com/andys_weho/?hl=en\">Andys</a> in West Hollywood provided the perfect vibes for the evening bringing together music, culture, and community.&nbsp; Additionally, a custom cake was created exclusively for the party, adding a personalized touch to the evening.</p>"
-    },
-    {
-     "type": "gallery",
-     "media": []
-    }
-   ]
-  },
   {
    "title": "THE GUEST LIST ",
    "pieces": [
@@ -53,7 +119,80 @@
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd7197-toastycakes-56UdqmXegpMGOK2e0YAJFv36yu6Jy8.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2602305,
+       "bytes": 450504
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd7762-toastycakes-dmTttsgprLp18rINDAYPdf6VlkDKc4.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2222210,
+       "bytes": 351668
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd7059-toastycakes-OcGXn5jMaMLkcyguEPsDciGCpTJMIu.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2213441,
+       "bytes": 422438
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd6942-toastycakes-Y6Szwf6CCLjccs5vGfhiPdSO7f3OH8.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 1608538,
+       "bytes": 206334
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd7437-toastycakes-ghp1ZTUXFO9il0uvPN6Vgb6v2KZIIu.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2114775,
+       "bytes": 285238
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8182-toastycakes-b5K2AMZ4IF2S2qlNz1u0sksT7zZYcw.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2362094,
+       "bytes": 351734
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/glen640039436-r1-069-Ygl6XBgbPIgIh35v5X0s4ncZ0ZjK7j.webp",
+       "w": 2000,
+       "h": 1351,
+       "orig": 7509519,
+       "bytes": 556810
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/glen640039436-r1-053-nb3wdhoU78CMLcrHj3twHiQBLzrWQQ.webp",
+       "w": 2000,
+       "h": 1351,
+       "orig": 6113604,
+       "bytes": 271368
+      }
+     ]
     }
    ]
   },
@@ -66,7 +205,62 @@
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd7382-toastycakes-bFh5WjhOX4R1zmyfEGUxGEBfl97Gyj.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 650327,
+       "bytes": 215892
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/tatyana-jane-59vMWjEJkrrHJ3VZWa4tHUJ9nYv1OS.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2591886,
+       "bytes": 429176
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/channel-tres-qkpKsaZ1OrC8lBe6R34sQgQUcWqAUE.webp",
+       "w": 2000,
+       "h": 1351,
+       "orig": 6921308,
+       "bytes": 475932
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/toki-ZPQw7LHOmyrG6rAv76vkWbu1fJw5du.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 1788637,
+       "bytes": 281778
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/fly-lotus-WGQAbyZdYomlYjb9xY3iYTUy6HFONQ.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2654642,
+       "bytes": 429846
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/katrynada-PKKhhDw5qYkmDK6wLIcF88WXToNO9f.webp",
+       "w": 2000,
+       "h": 1333,
+       "orig": 2103118,
+       "bytes": 292436
+      }
+     ]
     }
    ]
   }
@@ -78,12 +272,16 @@
    "href": "/case-study/thundercat-distracted",
    "month": "Apr",
    "year": "2026",
-   "bg": null
+   "bg": {
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-DZrh79rKYqaatphzgy76TXXMzCOy1O.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/2026-thundercat-distracted-smd8190-toastycakes-DZrh79rKYqaatphzgy76TXXMzCOy1O.webp",
+    "alt": ""
+   }
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Music",
-   "image": "",
+   "image": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/thundercat-distracted/25-thundercat-UAQcO3rFgcJDvWGALZJ0hsW4Xjp6y5.webp",
    "gif": "",
    "vimeo": "",
    "ip": "",
@@ -94,5 +292,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-08T21:11:24.613Z"
+ "updatedAt": "2026-12-10T18:42:01.052Z"
 }

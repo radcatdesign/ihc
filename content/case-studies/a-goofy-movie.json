@@ -8,9 +8,11 @@
  "client": "Disney",
  "subtitle": "30th Anniversary Mailer",
  "heroImage": {
-  "src": "/images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-2000.webp",
-  "srcset": "/images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-500.webp 500w, /images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-800.webp 800w, /images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-1080.webp 1080w, /images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-1600.webp 1600w, /images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-2000.webp 2000w",
-  "sizes": "100vw"
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/a-goofy-movie/img-1107-n9HJryk0DQYayRicrBT9o2fCypjIOM.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/a-goofy-movie/img-1107-jpg-1200-TH4MkkaCkbnZoTDeZSWXhnL1L1qKjs.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/a-goofy-movie/img-1107-n9HJryk0DQYayRicrBT9o2fCypjIOM.webp 2400w",
+  "sizes": "100vw",
+  "orig": 18073731,
+  "bytes": 754868
  },
  "heroVimeo": "",
  "stats": [
@@ -212,10 +214,8 @@
    "month": "Apr",
    "year": "2025",
    "bg": {
-    "src": "/images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-2000.webp",
-    "srcset": "/images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-500.webp 500w, /images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-800.webp 800w, /images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-1080.webp 1080w, /images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-1600.webp 1600w, /images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-2000.webp 2000w",
-    "sizes": "100vw",
-    "data-bg": "/images/69d454700e4411023b6cfaab_20250402_MFG_IHC_0439-p-1600.webp",
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/a-goofy-movie/img-1107-e67qBRYigFitewMvW3djgU3OVEgXAg.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/a-goofy-movie/img-1107-e67qBRYigFitewMvW3djgU3OVEgXAg.webp",
     "alt": ""
    }
   },
@@ -238,5 +238,6 @@
    "name": "Silver Clio",
    "slug": "silver-clio"
   }
- ]
+ ],
+ "updatedAt": "2026-12-09T21:25:40.197Z"
 }

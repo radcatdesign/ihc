@@ -506,7 +506,11 @@
    "href": "/case-study/crystal-lake",
    "month": "Oct",
    "year": "2026",
-   "bg": null
+   "bg": {
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/12-crystal-lake-xtNlqvlcfcjZf9619dc7fxfJkQSEJS.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/crystal-lake/12-crystal-lake-xtNlqvlcfcjZf9619dc7fxfJkQSEJS.webp",
+    "alt": ""
+   }
   },
   "home": {
    "showHomepage": false,
@@ -522,5 +526,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-03T21:47:14.211Z"
+ "updatedAt": "2026-12-09T22:14:43.212Z"
 }

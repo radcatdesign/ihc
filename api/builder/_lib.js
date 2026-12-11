@@ -219,4 +219,7 @@ async function commitFiles(files, expect, message) {
   throw Object.assign(new Error('The branch kept moving while publishing. Try again.'), { status: 409 });
 }
 
-module.exports = { WRITABLE, READABLE, allowed, checkPassword, guard, send, readBody, readFiles, commitFiles, gitSha, REPO, BRANCH, LOCAL };
+// The builder version this deployment serves (builder.js keeps the same number in VERSION).
+const VERSION = require('../../package.json').version;
+
+module.exports = { WRITABLE, READABLE, allowed, checkPassword, guard, send, readBody, readFiles, commitFiles, gitSha, REPO, BRANCH, LOCAL, VERSION };

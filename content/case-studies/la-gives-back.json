@@ -8,9 +8,13 @@
  "client": "IHEARTCOMIX",
  "subtitle": "A SPECIAL HOLIDAY BENEFIT FOR LA’S HOMELESS",
  "heroImage": {
-  "src": "/images/660b6f6f339b1e206c9ca651_65ea2e336157e007c77f6edd_case-studies-lagb-origins-2016-1.avif"
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/la-gives-back/b-and-l-catch-one-la-december-20-2023-44-y8Y6sBV6hJM4CZAz9gLYbXDufBcjlv.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/la-gives-back/b-and-l-catch-one-la-december-20-2023-44-jpg-1200-WrYetc3gkfqXnUSFPaJDxgZpXSKUlY.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/la-gives-back/b-and-l-catch-one-la-december-20-2023-44-y8Y6sBV6hJM4CZAz9gLYbXDufBcjlv.webp 2400w",
+  "sizes": "100vw",
+  "orig": 22856962,
+  "bytes": 557210
  },
- "heroVimeo": "774517021?h=dd73acacf8",
+ "heroVimeo": "",
  "stats": [
   {
    "value": "850K+",
@@ -789,7 +793,8 @@
    "month": "",
    "year": "",
    "bg": {
-    "src": "/images/660b6f6f339b1e206c9ca651_65ea2e336157e007c77f6edd_case-studies-lagb-origins-2016-1.avif",
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/la-gives-back/b-and-l-catch-one-la-december-20-2023-44-30cQKIo8Pytf8SM1H9RxHtovoGBn4G.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/la-gives-back/b-and-l-catch-one-la-december-20-2023-44-30cQKIo8Pytf8SM1H9RxHtovoGBn4G.webp",
     "alt": ""
    }
   },
@@ -806,5 +811,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-09T21:39:52.809Z"
 }

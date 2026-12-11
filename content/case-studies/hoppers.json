@@ -1,0 +1,217 @@
+{
+ "slug": "hoppers",
+ "pageId": "28b8b01a146098c6de51f803",
+ "title": "Hoppers",
+ "seoTitle": "Hoppers",
+ "description": "",
+ "noindex": false,
+ "client": "Disney",
+ "subtitle": "",
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/hoppers/4-hoppers-c0cd8ez0z9k0mGCdMn0Pfhwu3L2xZ8.webp",
+  "srcset": "",
+  "sizes": "",
+  "orig": 326369,
+  "bytes": 180450
+ },
+ "heroVimeo": "",
+ "stats": [
+  {
+   "value": "30.5M+",
+   "label": "Social Reach"
+  },
+  {
+   "value": "12.3M+",
+   "label": "Social impressions"
+  },
+  {
+   "value": "12",
+   "label": "appearances"
+  }
+ ],
+ "services": [
+  {
+   "name": "Creative Direction",
+   "slug": "creative-direction"
+  },
+  {
+   "name": "Technical Design",
+   "slug": "technical-design"
+  },
+  {
+   "name": "Narrative Development",
+   "slug": "narrative-development"
+  },
+  {
+   "name": "Content Production",
+   "slug": "content-production"
+  },
+  {
+   "name": "Digital Strategy",
+   "slug": "digital-strategy"
+  },
+  {
+   "name": "Marketing",
+   "slug": "marketing"
+  }
+ ],
+ "awards": [],
+ "headline": "",
+ "intro": "dISNEY HIRED IHC TO BRING TOM THE LIZARD INTO THE REAL WORLD FOR THEIR ANIMATED FEATURE, <em>HOPPERS.</em><br>",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [
+    {
+     "type": "video",
+     "vimeo": "1254099441",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [1/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235806723-31aa45cecaf27a1c99e685763f3c02b6d986bc2b0d582dd498f639b1e21a1831-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1254099653",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [2/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235806884-5fae8634bc9f4f3cb02024f2c79aad526884ec2af03c1917fe982f2d1c493d09-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1254099697",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [3/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235806877-f7713627d510592a1c1696eada8f160bc2a0fa1da15c675c2fab4d6cdddb0967-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1254099934",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [4/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235807264-a6a9f82e4b8e83c442ee3b96ed1f84d0fde1d4859c0e94c612015b2e5c1092b2-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1254100030",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [5/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235807483-91328fe091b3a44c2dac67068e366de926f95a46369b5f1ab4cb903219ac3f02-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1254100174",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [6/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235807612-71571a875757872e65bbaeeed4cb0f986b1be6ef34a45483c0aac6a4a9db15ea-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1254100243",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [7/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235807686-166c3531f72a3558f14758c1b179f2aefbbf694fa0594509dc01f397f18537b7-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1254101245",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [8/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235808848-ff123e01e162a6cfa7674b77a07200235f196106a9c082b82fe89d178ae388ac-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1254101331",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [9/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235808931-768402f0370ef0aeaf7bd7576a6107595c9592503117a5d57c542bd233b01884-d_1280?region=us"
+    },
+    {
+     "type": "video",
+     "vimeo": "1254101460",
+     "hash": "",
+     "w": 1280,
+     "h": 2276,
+     "title": "Hoppers: Tom Lizard [10/?]",
+     "thumb": "https://i.vimeocdn.com/video/2235809096-290623a2a9237d4a1bf19643d4a8ed783d18bf2492847991a97a3efba10b12e5-d_1280?region=us"
+    }
+   ],
+   "html": "<p>In collaboration with the team behind Yo Gabba Gabba, we developed an original Tom the Lizard costume. In addition, we created a custom voice pad with symbols and a connected speaker to amplify Tom’s voice.&nbsp;</p><p>Tom’s debuted during Super Bowl weekend in SF, where he appeared on live sports broadcasts, in a Bad Bunny look-alike competition, and onstage at Pier 80 with DJ Crank Dat. LA became his home base, where he visited the El Capitan Theatre, Amoeba Music, a red-carpet premiere, and theaters across the city.</p><p>Tom traveled to NYC &amp; Philly through street stunts, creator collabs, and TV appearances, before continuing to Beaverton to accept the key to the city. Lastly, he flew to the Denver International Airport, where he surprised travelers.</p>",
+   "layout": "vertical"
+  }
+ ],
+ "sections": [
+  {
+   "title": "TOM IN THE WILD",
+   "pieces": [
+    {
+     "type": "text",
+     "html": "In May, Tom returned to LA for a new round of content, being filmed wheat-pasting Hoppers posters around Downtown LA. Tom then hosted Pond Talk, a custom-set talk show at the Disney Studio lot featuring Stitch and characters from Zootopia 2. The videos brought Tom’s antics into fans’ feeds and left everyone wondering where he might pop up next."
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "WATCH THE RECAP",
+   "pieces": [
+    {
+     "type": "video",
+     "vimeo": "1253759691",
+     "hash": "",
+     "w": 1280,
+     "h": 720,
+     "title": "Disney: Hoppers",
+     "thumb": "https://i.vimeocdn.com/video/2235355982-b024ac4942f02478c236c627c5d4f24f3e2ce4c3d4d08cd91c8ab5d71c3c5a92-d_1280?region=us"
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "",
+   "href": "/case-study/hoppers",
+   "month": "Feb",
+   "year": "2026",
+   "bg": {
+    "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/hoppers/4-hoppers-yhOLD4F7H2KjCMGQIIkk0flbOH9kjV.webp",
+    "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/hoppers/4-hoppers-yhOLD4F7H2KjCMGQIIkk0flbOH9kjV.webp",
+    "alt": ""
+   }
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Film",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-10T18:09:54.655Z"
+}
