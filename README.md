@@ -133,3 +133,8 @@ npx serve .
 - `news-press---test*.html` are test pages that were live on the old site. They're not in the sitemap and can be deleted any time.
 - New case studies use the default Related Work list at the bottom of the page. The hand-picked lists for older pages live in `case-studies-items/<slug>.html`.
 - The builder's drag and drop is SortableJS and its upload client is `@vercel/blob`, both vendored in `builder/vendor/` with their licenses.
+
+### Sharing a preview
+The builder's preview bar has **Copy a share link** (link icon) and **Open in a new tab**. Both save the preview as it looks right now, published or not, and give it an address anyone can open: `www.iheartcomix.com/preview/<id>` (not indexed). Each case study keeps one link per browser, so sharing again updates the page behind a link that was already sent. Snapshots live in the Blob store under `previews/` and are served by `api/preview.js`; `api/builder/share.js` saves them.
+
+Before 1.2.4, Open in a new tab made a `blob:` page that only existed in that browser. Pasted elsewhere those addresses became `www.iheartcomix.com/<id>` and gave a 404; they now show a page explaining how to get a share link.

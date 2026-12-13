@@ -268,8 +268,8 @@
   "home": {
    "showHomepage": true,
    "category": "Film",
-   "image": "/images/66c47f1989ccf0ba814855c4_blackpanther-t800.webp",
-   "gif": "/images/673ce3aa1d982ff2807a81cb_Black-Panther-min.webp",
+   "image": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/black-panther/30-black-panther-rpA1veTTJYXVcop9C2mxFAAb14hDCs.webp",
+   "gif": "",
    "vimeo": "773955764?h=6396697322",
    "ip": "",
    "award": false,
@@ -280,5 +280,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-09T22:05:55.730Z"
+ "updatedAt": "2026-12-11T21:17:16.744Z"
 }

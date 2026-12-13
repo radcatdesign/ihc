@@ -94,6 +94,7 @@ const ICON = {
   redo: I('<path d="M15 14l5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/>'),
   refresh: I('<path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/>'),
   open: I('<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
+  link: I('<path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/>'),
   text: I('<path d="M4 6h16M4 11h16M4 16h10"/>'),
   cols: I('<path d="M3 6h7M3 10h7M3 14h7M3 18h5M14 6h7M14 10h7M14 14h7M14 18h5"/>'),
   gallery: I('<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M5 20h3M10.5 20h3M16 20h3"/>'),
@@ -2568,6 +2569,7 @@ function renderPreviewPane() {
       h('span', { class: 'desk-only' }, seg([['desktop', 'Desktop'], ['phone', 'Phone']], S.device, (v) => { S.device = v; stage.classList.toggle('phone', v === 'phone'); fitPreview(); refreshPreview(); })),
       h('span', { class: 'grow' }, 'Updates as you build'),
       h('button', { class: 'icon-btn', title: 'Refresh', 'aria-label': 'Refresh preview', onclick: () => refreshPreview() }, svg('refresh')),
+      h('button', { class: 'icon-btn', title: 'Copy a share link', 'aria-label': 'Copy a link to this preview that anyone can open', onclick: copyShareLink }, svg('link')),
       h('button', { class: 'icon-btn', title: 'Open in a new tab', 'aria-label': 'Open preview in a new tab', onclick: openPreviewTab }, svg('open'))),
     stage);
   new ResizeObserver(() => fitPreview()).observe(stage);
@@ -2611,11 +2613,13 @@ const PREVIEW_HELPER = `<script>(function(){
 // The page's scripts build some fetch URLs from location.origin and location.pathname,
 // which are 'null' and 'srcdoc' in a preview frame. Point those back at the site.
 const fetchShim = (slug) => `<script>(function(){var f=window.fetch;window.fetch=function(u,o){if(typeof u==='string'){if(/srcdoc$|[0-9a-f-]{36}$/.test(u))u='/case-studies-items/${slug}';else if(u.indexOf('null/')===0)u=u.slice(4);}return f.call(this,u,o);};})();</` + `script>`;
-function previewHtml() {
+function previewHtml(forShare) {
   const d = cleanForSave(S.cs);
   d.introPieces = S.cs.introPieces.map((p) => JSON.parse(JSON.stringify(p, (k, v) => (k === '_id' || k === '_up' ? undefined : v))));
   d.sections = S.cs.sections.map((s) => JSON.parse(JSON.stringify(s, (k, v) => (k === '_id' || k === '_up' ? undefined : v))));
-  return R.page(S.template, d).replace('<head>', '<head>' + fetchShim(d.slug)).replace('</body>', PREVIEW_HELPER + '\n</body>');
+  const html = R.page(S.template, d).replace('<head>', '<head>' + fetchShim(d.slug));
+  if (forShare) return html.replace('<head>', `<head><base href="${location.origin}/"><meta name="robots" content="noindex, nofollow">`);
+  return html.replace('</body>', PREVIEW_HELPER + '\n</body>');
 }
 let lastFocus = 'hero';
 let previewReadyAt = 0;
@@ -2642,11 +2646,61 @@ function focusPreview(target, force) {
   if (!f || !f.contentWindow || (!force && Date.now() < previewReadyAt)) return;
   f.contentWindow.postMessage({ type: 'ihc-focus', target }, '*');
 }
-function openPreviewTab() {
-  const html = previewHtml().replace('<head>', `<head><base href="${location.origin}/">`);
-  const url = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
-  window.open(url, '_blank', 'noopener');
-  setTimeout(() => URL.revokeObjectURL(url), 60000);
+/* Share links. The preview is saved as it looks right now (published or not) and gets an address
+   anyone can open: www.iheartcomix.com/preview/<id>. Each case study keeps one link per browser, so
+   sharing again updates the page behind a link that was already sent instead of making a new one. */
+const shareKey = () => 'ihc-share:' + S.cs.slug;
+async function sharePreview() {
+  const html = previewHtml(true);
+  if (html.includes('blob:' + location.origin)) throw new Error('A photo is still uploading. Share again once it’s done.');
+  const id = store.get(shareKey()) || undefined;
+  const r = await api('share', { method: 'POST', body: { slug: S.cs.slug, html, id } });
+  store.set(shareKey(), r.id);
+  return r.url;
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) { return false; }
+}
+function linkToast(url, copied) {
+  const field = h('input', { class: 'share-url', value: url, readonly: true, onfocus: (e) => e.target.select(), 'aria-label': 'Preview link' });
+  const t = toast(h('span', { class: 'share-toast' },
+    h('span', {}, copied ? 'Preview link copied. Anyone with it can see this version, even before you publish.' : 'Here’s the preview link. Anyone with it can see this version, even before you publish.'),
+    field,
+    h('span', { class: 'share-actions' },
+      h('a', { class: 'btn small on-dark', href: url, target: '_blank', rel: 'noopener' }, 'Open'),
+      h('button', { type: 'button', class: 'btn small on-dark', onclick: () => t.remove() }, 'Done'))), 'ok', 0);
+  if (!copied) setTimeout(() => field.focus(), 50);
+}
+let sharing = false;
+async function copyShareLink() {
+  if (sharing) return;
+  sharing = true;
+  const busy = toast('Making a share link…', '', 0);
+  try {
+    const url = await sharePreview();
+    busy.remove();
+    linkToast(url, await copyText(url));
+  } catch (e) {
+    busy.remove();
+    toast(e.message, 'err', 7000);
+  } finally { sharing = false; }
+}
+// Opens the share link, so the address in the new tab is one that works anywhere. (It used to open a
+// blob: page that only existed in this browser, and pasting that address elsewhere gave a 404.)
+async function openPreviewTab() {
+  const w = window.open('', '_blank');
+  if (w) {
+    w.opener = null;
+    w.document.write('<!doctype html><title>Preview</title><body style="margin:0;display:grid;place-items:center;min-height:100vh;background:#ffb728;color:#16053a;font:600 18px/1.4 Helvetica,Arial,sans-serif">Getting the preview ready…</body>');
+    w.document.close();
+  }
+  try {
+    const url = await sharePreview();
+    if (w) w.location.replace(url); else window.open(url, '_blank', 'noopener');
+  } catch (e) {
+    if (w) w.close();
+    toast(e.message, 'err', 7000);
+  }
 }
 
 /* ---------------- publish ---------------- */
