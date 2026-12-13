@@ -3,7 +3,9 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/builder", "destination": "/builder/index.html" }
+    { "source": "/builder", "destination": "/builder/index.html" },
+    { "source": "/preview/:id", "destination": "/api/preview?id=:id" },
+    { "source": "/:id([0-9a-fA-F]+-[0-9a-fA-F]+-[0-9a-fA-F]+-[0-9a-fA-F]+-[0-9a-fA-F]+)", "destination": "/api/preview?id=:id&legacy=1" }
   ],
   "headers": [
     {
@@ -13,7 +15,7 @@
       ]
     },
     {
-      "source": "/(builder|content|api|sweepstakes)/(.*)",
+      "source": "/(builder|content|api|sweepstakes|preview)/(.*)",
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
       ]
