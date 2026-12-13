@@ -133,3 +133,7 @@ npx serve .
 ## Video player (1.3.0, on `staging` until approved)
 - Vimeo and YouTube embeds on case study pages (video blocks, gallery slides, vertical intro) become the IHC player: poster with the red speech-bubble play button, then a white control pill with play/pause, a scrubbable playhead, time, sound and full screen. Players load only on play. Vimeo through player.js with `controls=0` (needs a paid Vimeo plan on the video's account, otherwise Vimeo's own controls show as well), YouTube through the IFrame API. Code at the end of `builder/src/cs-blocks.js`; styles under "IHC video player" in `builder/src/cs-blocks.css`. Hero background videos are left alone.
 
+### Sharing a preview
+The builder's preview bar has **Copy a share link** (link icon) and **Open in a new tab**. Both save the preview as it looks right now, published or not, and give it an address anyone can open: `www.iheartcomix.com/preview/<id>` (not indexed). Each case study keeps one link per browser, so sharing again updates the page behind a link that was already sent. Snapshots live in the Blob store under `previews/` and are served by `api/preview.js`; `api/builder/share.js` saves them.
+
+Before 1.2.4, Open in a new tab made a `blob:` page that only existed in that browser. Pasted elsewhere those addresses became `www.iheartcomix.com/<id>` and gave a 404; they now show a page explaining how to get a share link.
