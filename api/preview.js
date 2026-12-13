@@ -41,7 +41,7 @@ module.exports = async (req, res) => {
   if (!html) {
     return page(res, 404, legacy ? 'This preview only worked on one computer' : 'Preview not found',
       legacy
-        ? '<p>This link came from “Open in a new tab” in the case study builder. Those previews only open in the browser that made them, so the link can’t be shared.</p><p>To share a preview, use <b>Share</b> in the builder’s preview bar. It gives you a link anyone can open.</p>'
+        ? '<p>This link came from “Open in a new tab” in the case study builder. Those previews only open in the browser that made them, so the link can’t be shared.</p><p>The builder now makes links that work anywhere. In the preview bar, click the link icon (<b>Copy a share link</b>) or <b>Open in a new tab</b>, then share that address.</p>'
         : '<p>This preview link doesn’t exist any more. Ask whoever sent it for a new one.</p>');
   }
   res.statusCode = 200;
