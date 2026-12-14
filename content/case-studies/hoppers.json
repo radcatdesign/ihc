@@ -251,7 +251,7 @@
   }
  ],
  "listing": {
-  "listed": true,
+  "listed": false,
   "work": {
    "summary": "",
    "href": "/case-study/hoppers",
@@ -277,5 +277,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-12T00:49:30.908Z"
+ "updatedAt": "2026-12-14T18:16:37.086Z"
 }
