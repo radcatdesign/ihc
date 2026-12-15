@@ -53,7 +53,7 @@
  ],
  "awards": [],
  "headline": "",
- "intro": "",
+ "intro": "We helped <em>ebenezer</em> take manhattan ahead of it's theatrical release.",
  "introPieces": [
   {
    "type": "introGallery",
@@ -80,8 +80,8 @@
    "pieces": [
     {
      "type": "text2",
-     "left": "Ebenezer entered the Winter Village and immediately took issue with all of the holiday cheer. A charity worker dressed as Santa asked Ebenezer to donate. Disgusted, he yanked down Santa’s beard and confiscated his bell. A Last Crumb staffer offered him a cookie, which he promptly tossed. Ebenezer spotted a “free gift wrapping” station and tore it apart. Ebenezer complained about the excessive decor and pulled it all down.",
-     "right": "&nbsp;Just as Ebenezer was making his way through the wreckage, a group of festive carolers descended on him. He tried to silence them, knocking the songbooks out of their hands. Fed up, he fled toward the exit, with the carolers right behind him spreading even more cheer. Just before leaving, he grabbed a stash of snowballs and lobbed them at the carolers until he ran out."
+     "left": "Ebenezer entered the Winter Village and immediately took issue with the holiday cheer. A charity worker dressed as Santa asked Ebenezer to donate. Disgusted, he yanked down Santa’s beard and confiscated his bell. A Last Crumb staffer offered him a cookie, which he tossed. Ebenezer spotted a “gift wrapping” station and tore it apart. He complained about the excessive decor and pulled it all down.",
+     "right": "Just as Ebenezer was making his way through the wreckage, a group of festive carolers descended on him. He tried to silence them, knocking the songbooks out of their hands. Fed up, he fled toward the exit, with the carolers right behind him spreading even more cheer. Just before leaving, he grabbed a stash of snowballs and lobbed them at the carolers until he ran out."
     },
     {
      "type": "gallery",
@@ -94,7 +94,7 @@
    "pieces": [
     {
      "type": "text",
-     "html": ""
+     "html": "<p>Over six hours, the Bah-Hum-Bus covered both the downtown and uptown loops of Manhattan. At each stop, carolers stepped off the bus to perform a quick Scrooge-ified set to bewitched onlookers.&nbsp;</p>"
     },
     {
      "type": "gallery",
@@ -106,7 +106,13 @@
    "title": "WATCH THE RECAP",
    "pieces": [
     {
-     "type": "video"
+     "type": "video",
+     "vimeo": "1255587909",
+     "hash": "",
+     "w": 1280,
+     "h": 720,
+     "title": "Paramount: Ebenezer NYC",
+     "thumb": "https://i.vimeocdn.com/video/2237879684-8fd1fc0ab5d8f6ab461ba1f29fedddabaddee583b0ddf715677dce92a35e26cd-d_1280?region=us"
     }
    ]
   }
@@ -134,5 +140,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-11-21T00:43:52.814Z"
+ "updatedAt": "2026-12-15T18:57:05.222Z"
 }
