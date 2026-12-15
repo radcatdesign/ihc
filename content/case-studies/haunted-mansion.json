@@ -181,6 +181,15 @@
        "h": 1334,
        "orig": 3098916,
        "bytes": 102892
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-144720-25503-rsh-eVjoZfNTY23ZAsScZwoj3f6AsZ0bWd.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 3027964,
+       "bytes": 192804
       }
      ]
     }
@@ -195,7 +204,62 @@
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-124323-11895-rsh-PGAI6PZccKHFumwJoYIGOvRaxXzsL6.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2954337,
+       "bytes": 324572
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-133219-11945-rsh-OHkRo7uzV1D9M0cNfcLp1976T7TuM9.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 1581048,
+       "bytes": 119322
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-140609-25426-rsh-BYedeZaCLlltqhIta6bTtewnsxz2ju.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2192191,
+       "bytes": 80672
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-154017-25578-rsh-dh5pvu0qBiVsuTsvCoKGHUPDiLecHZ.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 3655461,
+       "bytes": 470334
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-151122-12086-rsh-77Vr6ofY3PHlgeE67ByKXoOrBwuQmS.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2893738,
+       "bytes": 162804
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-162629-12242-rsh-dtmEvF6T84z97sN5c1lnQqiRSrkOhO.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2113632,
+       "bytes": 107572
+      }
+     ]
     }
    ]
   },
@@ -210,16 +274,12 @@
      "h": 720,
      "title": "Disney: Haunted Mansion",
      "thumb": "https://i.vimeocdn.com/video/2237484291-bf7190dce34eef687b88e5327f5de4643473180113f13c66d1374682357db878-d_1280?region=us"
-    },
-    {
-     "type": "gallery",
-     "media": []
     }
    ]
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": " IHC brought Haunted Mansion to San Diego Comic Con with an advanced screening and exciting 3-day immersive experience which was shortlisted for a Clio Entertainment award.",
    "href": "/case-study/haunted-mansion",
@@ -241,5 +301,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-15T01:42:25.212Z"
+ "updatedAt": "2026-12-15T01:46:13.654Z"
 }
