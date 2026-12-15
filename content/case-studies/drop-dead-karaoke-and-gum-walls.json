@@ -1,0 +1,119 @@
+{
+ "slug": "drop-dead-karaoke-and-gum-walls",
+ "pageId": "a3261296654b65ad047b082b",
+ "title": "Drop Dead Karaoke & Gum Walls",
+ "seoTitle": "Drop Dead Karaoke & Gum Walls",
+ "description": "",
+ "noindex": false,
+ "client": "UMG",
+ "subtitle": "",
+ "heroImage": null,
+ "heroVimeo": "",
+ "stats": [],
+ "services": [
+  {
+   "name": "Creative Direction",
+   "slug": "creative-direction"
+  },
+  {
+   "name": "Content Production",
+   "slug": "content-production"
+  },
+  {
+   "name": "Event Production",
+   "slug": "event-production"
+  },
+  {
+   "name": "Fabrication",
+   "slug": "fabrication"
+  }
+ ],
+ "awards": [],
+ "headline": "",
+ "intro": "IHC produced fan experiences to help Olivia ROdrigo's new single&nbsp;<em>drop dead&nbsp;</em>&nbsp;TAKE OVER worldwide.<br>",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [],
+   "html": "<p>To celebrate the release of Olivia’s new single, “Drop Dead,” we brought her latest era to life with a global fan experience spanning karaoke parties, fan kits, and an interactive gum wall mural.</p><p>We transformed local bars into pink, fan-powered sing-along spaces for the ultimate Livies’ night out, and to bring the celebration beyond the venues, we sent fully loaded karaoke kits to creators and fans around the world, inviting them to join in.</p><p>The weekend culminated in an interactive mural on Melrose in partnership with Hubba Bubba, inviting fans to leave their mark on the “Drop Dead” era.</p>"
+  }
+ ],
+ "sections": [
+  {
+   "title": "karaoke kits",
+   "pieces": [
+    {
+     "type": "text",
+     "html": "<p>To celebrate the release of “Drop Dead,” we created custom Karaoke Kits for fans, creators, and 12 curated venues nationwide. Designed around Olivia’s pink single artwork, each box included a personal invitation to host a karaoke night and a QR code linking to a dedicated online hub with everything needed to join the sing-along. Select creators and fans received premium kits with a JBL PartyBox speaker, two microphones, and custom branded mic flags to get the party started.</p>"
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "drop dead karaoke",
+   "pieces": [
+    {
+     "type": "text2",
+     "left": "<p>The campaign launched with an intimate surprise karaoke session with Olivia, livestreamed on TikTok to celebrate the release of “Drop Dead.” The livestream was followed by the announcement of karaoke activations at 12 venues nationwide where we partnered with each location to create a high-energy experience.</p>",
+     "right": "Each location received a custom songbook featuring Olivia’s music and favorite songs and confetti cannons for standout performances. Guests could enjoy photo opps and custom mocktails and took home branded fabric ribbons and branded Hubba Bubba gum on their way out."
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "gum walls",
+   "pieces": [
+    {
+     "type": "text",
+     "html": "<p>Inspired by Olivia’s lyrics, “’Cause I got chewing gum and a bunch of stuff I’d like to know,” we transformed her Melrose mural into an interactive gum wall, designed a second wall in New York City, and sent custom gumball machines to New York and Paris. Signage invited fans to “Chew it. Stick it. Leave your mark.” with provided limited-edition Hubba Bubba gum building a growing, tactile tribute to the music.</p>"
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "WATCH THE karaoke RECAP",
+   "pieces": [
+    {
+     "type": "video"
+    }
+   ]
+  },
+  {
+   "title": "watch the gum walls recap",
+   "pieces": []
+  }
+ ],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "",
+   "href": "/case-study/drop-dead-karaoke-and-gum-walls",
+   "month": "",
+   "year": "",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Music",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-15T17:57:56.461Z"
+}
