@@ -49,6 +49,15 @@
     {
      "type": "image",
      "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid152-xBYyksVsIjuyX780wQReKgpUg4Tqke.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 1951230,
+     "bytes": 300474
+    },
+    {
+     "type": "image",
+     "alt": "",
      "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid104-0k8djFORjdYQnAlT4IXvqdbTz7vkyS.webp",
      "w": 2000,
      "h": 1325,
@@ -63,15 +72,6 @@
      "h": 1325,
      "orig": 1721916,
      "bytes": 279676
-    },
-    {
-     "type": "image",
-     "alt": "",
-     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid152-xBYyksVsIjuyX780wQReKgpUg4Tqke.webp",
-     "w": 2000,
-     "h": 1325,
-     "orig": 1951230,
-     "bytes": 300474
     },
     {
      "type": "image",
@@ -134,5 +134,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-15T17:58:57.652Z"
+ "updatedAt": "2026-12-15T17:59:48.018Z"
 }
