@@ -847,22 +847,27 @@
   {
    "slug": "haunted-mansion",
    "title": "Haunted Mansion",
-   "client": "Disney",
+   "client": "L",
    "listed": false,
    "homepage": false,
    "noindex": true,
-   "thumb": "",
-   "updatedAt": "2026-12-02T16:01:56.000Z",
+   "thumb": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-204437-25162-rsh-t4GSQms0pI4AVa6rDe3yzzmIWns6ZP.webp",
+   "updatedAt": "2026-12-15T01:42:25.212Z",
    "category": "Film",
    "year": "2023",
-   "month": "Aug",
+   "month": "Jul",
    "services": [
+    "Event Production",
     "Creative Direction",
     "Environment Design",
-    "Event Production"
+    "Technical Design",
+    "Narrative Development",
+    "Fabrication"
    ],
-   "awards": [],
-   "sections": 1
+   "awards": [
+    "Clio Shortlist"
+   ],
+   "sections": 3
   },
   {
    "slug": "heart-of-the-beast",
