@@ -337,7 +337,7 @@
    }
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Events",
    "image": "",
    "gif": "",
@@ -351,5 +351,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-11-21T01:10:42.771Z"
+ "updatedAt": "2026-12-16T22:43:10.089Z"
 }
