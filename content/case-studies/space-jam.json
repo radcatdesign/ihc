@@ -10,7 +10,7 @@
  "heroImage": {
   "src": "/images/667e1bf737459472806c86f1_space-jam.avif"
  },
- "heroVimeo": "774035419?h=64c96dbce2",
+ "heroVimeo": "",
  "stats": [
   {
    "value": "2,000+",
@@ -240,7 +240,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/667e1bf737459472806c86f1_space-jam-t800.webp",
    "gif": "/images/673ce49f8901bd420db81caa_Space-Jam-min.webp",
@@ -252,5 +252,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:29:29.371Z"
 }
