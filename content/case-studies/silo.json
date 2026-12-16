@@ -132,8 +132,8 @@
   "work": {
    "summary": "We welcomed SDCC fans into Level 143 of Apple TV’s show Silo.",
    "href": "/case-studies-items/silo",
-   "month": "",
-   "year": "",
+   "month": "Jul",
+   "year": "2024",
    "bg": {
     "src": "/images/6a7398d02bdf4edb85760c4d_20240727-Silo_116-p-2000.jpg",
     "srcset": "/images/6a7398d02bdf4edb85760c4d_20240727-Silo_116-p-500.jpg 500w, /images/6a7398d02bdf4edb85760c4d_20240727-Silo_116-p-800.jpg 800w, /images/6a7398d02bdf4edb85760c4d_20240727-Silo_116-p-1080.jpg 1080w, /images/6a7398d02bdf4edb85760c4d_20240727-Silo_116-p-1600.jpg 1600w, /images/6a7398d02bdf4edb85760c4d_20240727-Silo_116-p-2000.jpg 2000w",
@@ -155,5 +155,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:59:29.366Z"
 }
