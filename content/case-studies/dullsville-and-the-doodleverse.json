@@ -254,8 +254,8 @@
   "work": {
    "summary": "A Pink Carpet premiere for Doodles' debut original film at TIFF.",
    "href": "/case-studies-items/dullsville-and-the-doodleverse",
-   "month": "",
-   "year": "",
+   "month": "Sep",
+   "year": "2024",
    "bg": {
     "src": "/images/67530d98c543a1f2ed24edf8_doodles-index.webp",
     "srcset": "/images/67530d98c543a1f2ed24edf8_doodles-index-p-500.webp 500w, /images/67530d98c543a1f2ed24edf8_doodles-index-p-800.webp 800w, /images/67530d98c543a1f2ed24edf8_doodles-index-p-1080.webp 1080w, /images/67530d98c543a1f2ed24edf8_doodles-index.webp 1138w",
@@ -265,7 +265,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/67530d98c543a1f2ed24edf8_doodles-index-t800.webp",
    "gif": "",
@@ -277,5 +277,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:09:36.528Z"
 }
