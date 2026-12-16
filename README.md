@@ -95,6 +95,10 @@ Optional: `GITHUB_REPO` (default `radcatdesign/ihc`) and `GITHUB_BRANCH` (defaul
 
 Case study pages are rendered from `builder/case-study.template` by `builder/render.js`. Styles for the newer blocks live in `builder/src/cs-blocks.css` and a small helper script in `builder/src/cs-blocks.js`. After changing any of these, run `npm run case-studies` to rebuild every page (and re-hash the CSS/JS), then commit. Hand edits to `case-study/*.html` get replaced the next time that page is published, so make content changes in the builder or the JSON.
 
+### The Hatstack hat
+
+Once you're signed in to the live builder, a flower hat sits in the bottom right. It's the client's line to the Hatstack team: ask for a change, report a bug or book time, and the answer comes back in the same chat. It's loaded by `hatChat()` in `builder/builder.js` from `hatstack.work/hat.js`, and never on the sign-in screen, a local copy or a test build.
+
 ## Editing content
 
 Case studies are edited in the builder (above). Everything else is plain HTML.

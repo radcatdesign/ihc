@@ -59,7 +59,7 @@ const session = {
 };
 
 // The builder's version. main is the live site (1.x); the next version is built on the next branch.
-const VERSION = '1.2.4';
+const VERSION = '1.2.5';
 
 function toast(msg, kind = '', ms = 4200) {
   const t = h('div', { class: 'toast ' + kind });
@@ -236,12 +236,25 @@ async function checkVersion() {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) checkVersion(); });
 setInterval(checkVersion, 10 * 60 * 1000);
 
+/* ---------------- the Hatstack hat ---------------- */
+// The flower hat in the bottom right: ask for a change, report a bug or book time, and get the
+// answer back in the same chat. It loads once you're signed in, and never on a local or test build.
+function hatChat() {
+  if (S.local || S.branch !== 'main' || document.querySelector('script[data-hatstack]')) return;
+  const s = document.createElement('script');
+  s.src = 'https://www.hatstack.work/hat.js';
+  s.async = true;
+  s.dataset.hatstack = 'hs_RYehABFZ-u39BfgZ';
+  document.head.appendChild(s);
+}
+
 /* ---------------- routing ---------------- */
 window.addEventListener('hashchange', () => route());
 function route() {
   branchFlag();
   const app = $('#app');
   if (!S.key) return renderLogin(app);
+  hatChat();
   const m = location.hash.match(/^#\/cs\/([a-z0-9-]+)/);
   if (m) return openCaseStudy(m[1]);
   const t = location.hash.match(/^#\/template\/([a-z0-9-]+)/);
