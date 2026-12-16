@@ -242,7 +242,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/67531ee4df926fab7dc394e7_08222023-Bottoms-108274-t800.webp",
    "gif": "",
@@ -254,5 +254,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:07:48.018Z"
 }

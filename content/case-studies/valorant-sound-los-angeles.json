@@ -179,7 +179,7 @@
    "pieces": [
     {
      "type": "text2",
-     "left": "<p>An LED flex neon V26 logo and large-scale Radianite cubes created an immersive welcome for guests. Inside, green Radianite cubes, steel drums, barrels, and custom wall decals grounded the space in the V26 universe, with hidden Easter eggs and visual details reinforcing the conflict between Alpha and Omega Earth. The Cypher Wall brought Cypher’s in-game camera network to life as a multi-screen grid of security-style feeds, encoded transmissions, and hidden Easter eggs.&nbsp;</p>",
+     "left": "<p>An LED flex neon V26 logo created an immersive welcome for guests. Inside, green Radianite cubes, steel drums, barrels, and custom wall decals grounded the space in the V26 universe, with hidden Easter eggs and visual details reinforcing the conflict between Alpha and Omega Earth. The Cypher Wall brought Cypher’s in-game camera network to life as a multi-screen grid of security-style feeds, encoded transmissions, and hidden Easter eggs.&nbsp;</p>",
      "right": "<p>A Breeze Minimap highlighted key areas of the venue and set times. Five dynamic 3D motion screens powered the Arsenal reveal, spotlighting the Viper Knife, Bandit, Yokai Silhouette of Phantom, Kuranami Vandal, and Reaver 1.0 Vandal. A blacklight tunnel, enhanced with UV-reactive decals and controlled haze, created an in-world transition to the patio. Upstairs, an Easter egg-filled room teased upcoming Yokai skins and in-game items, with a stack of CRT TVs and recreated VHS tapes and briefcase props.&nbsp;</p>"
     },
     {
@@ -473,7 +473,7 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "To reinvigorate fans of Valorant, Riot Games is kicked the year off right with a creator and fan forward event full of teases.",
    "href": "/case-study/valorant-sound-los-angeles",
@@ -500,5 +500,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-08T18:25:17.606Z"
+ "updatedAt": "2026-12-16T06:20:21.709Z"
 }

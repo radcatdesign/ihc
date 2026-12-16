@@ -160,7 +160,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Music",
    "image": "/images/675193d6a40f201e8db8e725_cxoxo_index-t800.webp",
    "gif": "",
@@ -172,5 +172,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:08:02.808Z"
 }

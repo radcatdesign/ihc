@@ -186,8 +186,8 @@
   "work": {
    "summary": "Lancôme brought back the GUTS Tour Bus to celebrate their first stateside partnership with Olivia Rodrigo and promote two new products from the collection.",
    "href": "/case-studies-items/guts-bus-college-tour",
-   "month": "",
-   "year": "",
+   "month": "Mar",
+   "year": "2024",
    "bg": {
     "src": "/images/69fa4bc47f4b19095b505fb9_YASI7589-p-2000.jpg",
     "srcset": "/images/69fa4bc47f4b19095b505fb9_YASI7589-p-500.jpg 500w, /images/69fa4bc47f4b19095b505fb9_YASI7589-p-800.jpg 800w, /images/69fa4bc47f4b19095b505fb9_YASI7589-p-1080.jpg 1080w, /images/69fa4bc47f4b19095b505fb9_YASI7589-p-1600.jpg 1600w, /images/69fa4bc47f4b19095b505fb9_YASI7589-p-2000.jpg 2000w",
@@ -197,7 +197,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Music",
    "image": "/images/69fa4bc47f4b19095b505fb9_YASI7589-t800.webp",
    "gif": "",
@@ -220,5 +220,5 @@
    "slug": "clio-music-gold"
   }
  ],
- "updatedAt": "2026-12-03T01:12:30.279Z"
+ "updatedAt": "2026-12-16T22:21:39.190Z"
 }

@@ -288,7 +288,7 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "Through a collaboration between Secretly Group and Spotify, the Tansy House became an immersive installation inspired by Mitski’s Nothing’s About to Happen to Me.",
    "href": "/case-study/mitski",
@@ -297,7 +297,7 @@
    "bg": null
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Music",
    "image": "",
    "gif": "",
@@ -310,5 +310,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-08T17:37:09.760Z"
+ "updatedAt": "2026-12-16T22:42:24.910Z"
 }

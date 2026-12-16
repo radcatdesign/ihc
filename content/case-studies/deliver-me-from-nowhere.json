@@ -220,9 +220,9 @@
    }
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Film",
-   "image": "/images/6a73cb0385ca250abee7efb2_dmfn_index-t800.webp",
+   "image": "",
    "gif": "",
    "vimeo": "",
    "ip": "",
@@ -232,5 +232,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:43:55.901Z"
 }

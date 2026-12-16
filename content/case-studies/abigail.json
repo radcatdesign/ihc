@@ -244,8 +244,8 @@
   "work": {
    "summary": "We produced an immersive influencer event for Universal for their latest horror offering, 'Abigail.\"",
    "href": "/case-studies-items/abigail",
-   "month": "",
-   "year": "",
+   "month": "Apr",
+   "year": "2024",
    "bg": {
     "src": "/images/69cc58aba71c7a7a2b79804c_TR021026-p-2000.webp",
     "srcset": "/images/69cc58aba71c7a7a2b79804c_TR021026-p-500.webp 500w, /images/69cc58aba71c7a7a2b79804c_TR021026-p-800.webp 800w, /images/69cc58aba71c7a7a2b79804c_TR021026-p-1080.webp 1080w, /images/69cc58aba71c7a7a2b79804c_TR021026-p-1600.webp 1600w, /images/69cc58aba71c7a7a2b79804c_TR021026-p-2000.webp 2000w",
@@ -255,7 +255,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/69cc58aba71c7a7a2b79804c_TR021026-t800.webp",
    "gif": "",
@@ -267,5 +267,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:48:29.258Z"
 }

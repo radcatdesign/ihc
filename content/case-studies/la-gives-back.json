@@ -791,7 +791,7 @@
    "summary": "Our annual benefit concert and auction brings together the city’s most iconic nightlife brands, record labels and artistic talent together as a celebration of the community the city has provided us, and to raise funds to support the homeless population in Los Angeles.",
    "href": "/case-studies-items/la-gives-back",
    "month": "",
-   "year": "",
+   "year": "2016",
    "bg": {
     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/la-gives-back/b-and-l-catch-one-la-december-20-2023-44-30cQKIo8Pytf8SM1H9RxHtovoGBn4G.webp",
     "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/la-gives-back/b-and-l-catch-one-la-december-20-2023-44-30cQKIo8Pytf8SM1H9RxHtovoGBn4G.webp",
@@ -801,8 +801,8 @@
   "home": {
    "showHomepage": true,
    "category": "Events",
-   "image": "/images/660b6f6f339b1e206c9ca651_65ea2e336157e007c77f6edd_case-studies-lagb-origins-2016-1-t800.webp",
-   "gif": "/images/673ce44b3a7ffd737caab7a1_LA-Gives-Back-min.webp",
+   "image": "",
+   "gif": "",
    "vimeo": "774517021?h=dd73acacf8",
    "ip": "",
    "award": false,
@@ -813,5 +813,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-09T21:39:52.809Z"
+ "updatedAt": "2026-12-16T22:18:03.448Z"
 }

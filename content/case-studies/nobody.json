@@ -10,7 +10,7 @@
  "heroImage": {
   "src": "/images/66c47c79e185c587f5212093_Nobody.avif"
  },
- "heroVimeo": "773945960?h=bdd80bfb78",
+ "heroVimeo": "",
  "stats": [
   {
    "value": "2.8M+",
@@ -414,7 +414,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/66c47c79e185c587f5212093_Nobody-t800.webp",
    "gif": "/images/673ce480db636b812cfd3978_Nobody-min.webp",
@@ -426,5 +426,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:23:16.632Z"
 }

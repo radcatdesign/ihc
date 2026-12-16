@@ -3,14 +3,37 @@
  "pageId": "e7b1daafa82521e63305c120",
  "title": "Haunted Mansion",
  "seoTitle": "Haunted Mansion",
- "description": "",
+ "description": " IHC brought Haunted Mansion to San Diego Comic Con with an advanced screening and exciting 3-day immersive experience which was shortlisted for a Clio Entertainment award.",
  "noindex": true,
  "client": "Disney",
  "subtitle": "",
- "heroImage": null,
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-204437-25162-rsh-t4GSQms0pI4AVa6rDe3yzzmIWns6ZP.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-204437-25162-rsh-jpg-1200-AodwcjqmE0KHfX8h2prfMQnqtwSvdJ.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-204437-25162-rsh-t4GSQms0pI4AVa6rDe3yzzmIWns6ZP.webp 2400w",
+  "sizes": "100vw",
+  "orig": 3283771,
+  "bytes": 275408
+ },
  "heroVimeo": "",
- "stats": [],
+ "stats": [
+  {
+   "value": "1.64B+",
+   "label": "Earned Media Impressions"
+  },
+  {
+   "value": "7M+",
+   "label": "Social Impressions"
+  },
+  {
+   "value": "27",
+   "label": "Press Hits"
+  }
+ ],
  "services": [
+  {
+   "name": "Event Production",
+   "slug": "event-production"
+  },
   {
    "name": "Creative Direction",
    "slug": "creative-direction"
@@ -20,41 +43,247 @@
    "slug": "environment-design"
   },
   {
-   "name": "Event Production",
-   "slug": "event-production"
+   "name": "Technical Design",
+   "slug": "technical-design"
+  },
+  {
+   "name": "Narrative Development",
+   "slug": "narrative-development"
+  },
+  {
+   "name": "Fabrication",
+   "slug": "fabrication"
   }
  ],
- "awards": [],
- "headline": "",
- "intro": "",
+ "awards": [
+  {
+   "name": "Clio Shortlist",
+   "slug": "clio-shortlist"
+  }
+ ],
+ "headline": "“This is the best thing I’ve seen at Comic-Con.” - guest",
+ "intro": "IHC BROUGHT HAUNTED MANSION TO SAN DIEGO COMIC CON WITH A SPOOK-ILY EXCITING 3 DAY IMMERSIVE EXPERIENCE.&nbsp;",
  "introPieces": [
   {
    "type": "introGallery",
-   "html": "",
-   "media": []
+   "html": "Disney wanted to capitalize on the theatrical release date and harness fan’s attentions at the Con, so they tapped us to transform two local venues into a glowing haunt-fest, allowing fans and influencers alike to enter the eerie and comically wondrous space for an experience filled with ghouls, ghosts and even a frightful way to preview the film.&nbsp;<div><br><div>Two special advanced screenings were capped off by a private tour of the Haunted Mansion experience and exclusive after-party. A two-day fan experience followed, in which we opened our doors to the public for guests to explore and capture content, driving excitement and earning press coverage in NPR, Bizbash and LA Weekly.&nbsp;</div><div><br></div><div>The project was shortlisted for a 2023 Clio Entertainment Award for Fan Engagement!&nbsp;</div></div>",
+   "media": [
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-220630-11690-rsh-yLDUpA5ZXsWDSgSYqTCp1nr8ItURHh.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 2001301,
+     "bytes": 170682
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-204218-11450-rsh-sPgHy158K1xj5PX65V8bQPSEAycYIH.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 4226295,
+     "bytes": 352382
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-204710-25167-rsh-dMO2sgXxAFQwZGmyb3VVJX6CeSz9aW.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 3376529,
+     "bytes": 182282
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-175333-12298-rsh-sn1wGNGCrBupwpaniOGGR6k2ajjElN.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 3014110,
+     "bytes": 157274
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-192455-11334-rsh-jsf3eilUZnvIEaWRqoLF3lfzUS3dhm.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 3704902,
+     "bytes": 232278
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-191932-11308-rsh-zC9IxkH3MrP2X4bztE09Qp91Vg51FN.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 2458862,
+     "bytes": 259118
+    }
+   ]
   }
  ],
  "sections": [
   {
-   "title": "The idea",
+   "title": "screening & afterparty",
    "pieces": [
     {
-     "type": "text",
-     "html": ""
+     "type": "text2",
+     "left": "IHC transformed a local nightclub, NOVA SD, into a theater to host 2 private screenings for VIPs, influencers and other special guests. Director, Justin Simien, introduced the film and at the end, a New Orleans-style marching band led the guests to the afterparty location at Luce Loft.&nbsp;",
+     "right": "Guests were immediately immersed inside the Haunted Mansion and had the opportunity to explore the spooky set pieces and jump scares in the backdrop of a party setting, complete with DJ, a custom photo booth, themed cocktails, and fresh pizza!&nbsp;"
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-194122-11364-rsh-4NNOfqa7kFATXvP3At3cTeA2OGGFeY.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 4123851,
+       "bytes": 282626
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-194250-11379-rsh-cuLT7SVdlccOlJ3CG25yB0dAJKsQnZ.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 3185261,
+       "bytes": 208536
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-203535-25151-rsh-E36EUuMkJFVtjEqwOPgYH6utfPfLIz.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2048399,
+       "bytes": 119508
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-213724-11575-rsh-IrAHA7QO83uUffvEKv88xAtfQm4ubw.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2712255,
+       "bytes": 230126
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0720-222423-25262-rsh-A4k37XzkVvIwC3yCAJUFl0SaOTotMo.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 3098916,
+       "bytes": 102892
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-144720-25503-rsh-eVjoZfNTY23ZAsScZwoj3f6AsZ0bWd.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 3027964,
+       "bytes": 192804
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "consumer experience",
+   "pieces": [
+    {
+     "type": "text",
+     "html": "On Friday &amp; Saturday,, we opened doors to the public for fans to step inside and explore the Haunted Mansion themselves. We paid homage to the original ride while including several easter eggs to discover, including a Madame Leota Crystal Ball, ghosts in the mirror, a suit of armor, and props from the ride. The experience was complete with a coordinated jump scare to keep everyone on their toes."
+    },
+    {
+     "type": "gallery",
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-124323-11895-rsh-PGAI6PZccKHFumwJoYIGOvRaxXzsL6.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2954337,
+       "bytes": 324572
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-133219-11945-rsh-OHkRo7uzV1D9M0cNfcLp1976T7TuM9.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 1581048,
+       "bytes": 119322
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-140609-25426-rsh-BYedeZaCLlltqhIta6bTtewnsxz2ju.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2192191,
+       "bytes": 80672
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-154017-25578-rsh-dh5pvu0qBiVsuTsvCoKGHUPDiLecHZ.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 3655461,
+       "bytes": 470334
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-151122-12086-rsh-77Vr6ofY3PHlgeE67ByKXoOrBwuQmS.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2893738,
+       "bytes": 162804
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/haunted-mansion/hm2023-0721-162629-12242-rsh-dtmEvF6T84z97sN5c1lnQqiRSrkOhO.webp",
+       "w": 2000,
+       "h": 1334,
+       "orig": 2113632,
+       "bytes": 107572
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "watch the recap",
+   "pieces": [
+    {
+     "type": "video",
+     "vimeo": "1255348643",
+     "hash": "",
+     "w": 1280,
+     "h": 720,
+     "title": "Disney: Haunted Mansion",
+     "thumb": "https://i.vimeocdn.com/video/2237484291-bf7190dce34eef687b88e5327f5de4643473180113f13c66d1374682357db878-d_1280?region=us"
     }
    ]
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
-   "summary": "",
+   "summary": " IHC brought Haunted Mansion to San Diego Comic Con with an advanced screening and exciting 3-day immersive experience which was shortlisted for a Clio Entertainment award.",
    "href": "/case-study/haunted-mansion",
-   "month": "Aug",
+   "month": "Jul",
    "year": "2023",
    "bg": null
   },
@@ -72,5 +301,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-02T16:01:56.000Z"
+ "updatedAt": "2026-12-15T01:47:20.939Z"
 }

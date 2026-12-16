@@ -222,8 +222,8 @@
   "work": {
    "summary": "Inspired by Ryan Coogler’s Sinners, we partnered with Juju Green to host a soulful Juneteenth celebration.",
    "href": "/case-studies-items/jujus-juneteenth-juke",
-   "month": "",
-   "year": "",
+   "month": "Jun",
+   "year": "2025",
    "bg": {
     "src": "/images/69ceca9510ee015f64b2785f_20250619-juju_juke_075-p-2000.webp",
     "srcset": "/images/69ceca9510ee015f64b2785f_20250619-juju_juke_075-p-500.webp 500w, /images/69ceca9510ee015f64b2785f_20250619-juju_juke_075-p-800.webp 800w, /images/69ceca9510ee015f64b2785f_20250619-juju_juke_075-p-1080.webp 1080w, /images/69ceca9510ee015f64b2785f_20250619-juju_juke_075-p-1600.webp 1600w, /images/69ceca9510ee015f64b2785f_20250619-juju_juke_075-p-2000.webp 2000w",
@@ -245,5 +245,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:16:08.826Z"
 }

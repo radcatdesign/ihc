@@ -438,7 +438,7 @@
    }
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Television",
    "image": "/images/6ac054684b73a87c95694989__NTS7832-t800.webp",
    "gif": "",
@@ -450,5 +450,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:41:06.035Z"
 }

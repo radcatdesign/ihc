@@ -3,7 +3,7 @@
  "pageId": "28b8b01a146098c6de51f803",
  "title": "Hoppers",
  "seoTitle": "Hoppers",
- "description": "",
+ "description": "In collaboration with the team behind Yo Gabba Gabba, we developed an original Tom the Lizard costume.",
  "noindex": false,
  "client": "Disney",
  "subtitle": "",
@@ -57,7 +57,7 @@
  ],
  "awards": [],
  "headline": "",
- "intro": "dISNEY HIRED IHC TO BRING TOM THE LIZARD INTO THE REAL WORLD FOR THEIR ANIMATED FEATURE, <em>HOPPERS.</em><br>",
+ "intro": "dISNEY HIRED IHC TO BRING TOM LIZARD INTO THE REAL WORLD FOR THEIR ANIMATED FEATURE, <em>HOPPERS.</em><br>",
  "introPieces": [
   {
    "type": "introGallery",
@@ -153,7 +153,7 @@
      "thumb": "https://i.vimeocdn.com/video/2235809096-290623a2a9237d4a1bf19643d4a8ed783d18bf2492847991a97a3efba10b12e5-d_1280?region=us"
     }
    ],
-   "html": "<p>In collaboration with the team behind Yo Gabba Gabba, we developed an original Tom the Lizard costume. In addition, we created a custom voice pad with symbols and a connected speaker to amplify Tom’s voice.&nbsp;</p><p>Tom’s debuted during Super Bowl weekend in SF, where he appeared on live sports broadcasts, in a Bad Bunny look-alike competition, and onstage at Pier 80 with DJ Crank Dat. LA became his home base, where he visited the El Capitan Theatre, Amoeba Music, a red-carpet premiere, and theaters across the city.</p><p>Tom traveled to NYC &amp; Philly through street stunts, creator collabs, and TV appearances, before continuing to Beaverton to accept the key to the city. Lastly, he flew to the Denver International Airport, where he surprised travelers.</p>",
+   "html": "<p>In collaboration with the team behind Yo Gabba Gabba, we developed an original Tom Lizard costume. In addition, we created a custom voice pad with symbols and a connected speaker to amplify Tom’s voice.&nbsp;</p><p>Tom debuted during Super Bowl weekend in SF, where he appeared on live sports broadcasts, in a Bad Bunny look-alike competition, and onstage at Pier 80 with DJ Crank Dat. LA became his home base, where he visited the El Capitan Theatre, Amoeba Music, a red-carpet premiere, and theaters across the city.</p><p>Tom traveled to NYC &amp; Philly through street stunts, creator collabs, and TV appearances, before continuing to Beaverton to accept the key to the city. Lastly, he flew to the Denver International Airport, where he surprised travelers.</p>",
    "layout": "vertical"
   }
  ],
@@ -253,7 +253,7 @@
  "listing": {
   "listed": true,
   "work": {
-   "summary": "",
+   "summary": "In collaboration with the team behind Yo Gabba Gabba, we developed an original Tom the Lizard costume.",
    "href": "/case-study/hoppers",
    "month": "Feb",
    "year": "2026",
@@ -264,7 +264,7 @@
    }
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Film",
    "image": "",
    "gif": "",
@@ -277,5 +277,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-12T00:49:30.908Z"
+ "updatedAt": "2026-12-16T22:40:18.046Z"
 }

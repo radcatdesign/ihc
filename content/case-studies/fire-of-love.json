@@ -247,7 +247,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/6751b5a833c1e000ea08ddda_CNL_8685-t800.webp",
    "gif": "",
@@ -259,5 +259,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:13:21.874Z"
 }

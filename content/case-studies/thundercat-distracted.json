@@ -266,7 +266,7 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "To celebrate the release of Thundercat’s latest album, Distracted, we through an album release party in the heart of West Hollywood. ",
    "href": "/case-study/thundercat-distracted",
@@ -292,5 +292,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-10T18:42:01.052Z"
+ "updatedAt": "2026-12-16T01:32:52.303Z"
 }
