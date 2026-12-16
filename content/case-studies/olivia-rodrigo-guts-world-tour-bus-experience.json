@@ -347,8 +347,8 @@
   "work": {
    "summary": "An interactive, fan-forward tour bus experience complemented Olivia Rodrigo's sold out GUTS arena tour.",
    "href": "/case-studies-items/olivia-rodrigo-guts-world-tour-bus-experience",
-   "month": "",
-   "year": "",
+   "month": "Mar",
+   "year": "2024",
    "bg": {
     "src": "/images/6752e25c4cc305ab69f886e6_olivia_buscreative-09.webp",
     "srcset": "/images/6752e25c4cc305ab69f886e6_olivia_buscreative-09-p-500.webp 500w, /images/6752e25c4cc305ab69f886e6_olivia_buscreative-09-p-800.webp 800w, /images/6752e25c4cc305ab69f886e6_olivia_buscreative-09-p-1080.webp 1080w, /images/6752e25c4cc305ab69f886e6_olivia_buscreative-09.webp 1365w",
@@ -372,5 +372,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-02T01:11:20.951Z"
+ "updatedAt": "2026-12-16T22:22:37.520Z"
 }
