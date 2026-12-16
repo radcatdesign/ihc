@@ -9,7 +9,24 @@
  "subtitle": "",
  "heroImage": null,
  "heroVimeo": "",
- "stats": [],
+ "stats": [
+  {
+   "value": "12",
+   "label": "Karaoke Parties"
+  },
+  {
+   "value": "2K+",
+   "label": "Karaokie Livies IRL"
+  },
+  {
+   "value": "100+",
+   "label": "Fan Kits"
+  },
+  {
+   "value": "4K+",
+   "label": "Gum Wall Attendees"
+  }
+ ],
  "services": [
   {
    "name": "Creative Direction",
@@ -131,5 +148,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-16T01:09:26.557Z"
+ "updatedAt": "2026-12-16T01:32:14.439Z"
 }
