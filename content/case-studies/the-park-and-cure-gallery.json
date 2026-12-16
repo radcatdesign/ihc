@@ -1,0 +1,117 @@
+{
+ "slug": "the-park-and-cure-gallery",
+ "pageId": "d5373992ae611d23457d625a",
+ "title": "The Park & Cure Gallery",
+ "seoTitle": "The Park & Cure Gallery",
+ "description": "",
+ "noindex": false,
+ "client": "UMG",
+ "subtitle": "",
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/the-park-and-cure-gallery/olivia-rodrigo-park-1q0a5266-MSSPvR4XKuFS8rbUvQqzz4ZOwX3UFt.webp",
+  "srcset": "",
+  "sizes": "",
+  "orig": 1790641,
+  "bytes": 190310
+ },
+ "heroVimeo": "",
+ "stats": [],
+ "services": [],
+ "awards": [],
+ "headline": "YOU GUYS HAVE TO GO SEE IT BEFORE IT’S GONE!! - Thaddeus<br>",
+ "intro": "",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [],
+   "html": ""
+  }
+ ],
+ "sections": [
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text2",
+     "left": "",
+     "right": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "xxx",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "WATCH THE RECAP",
+   "pieces": [
+    {
+     "type": "video"
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "",
+   "href": "/case-study/the-park-and-cure-gallery",
+   "month": "",
+   "year": "",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Music",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-16T23:08:20.508Z"
+}
