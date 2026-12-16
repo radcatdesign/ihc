@@ -156,7 +156,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/69cef10926e85ecc6f37c4d4_20240512-Babes_032-t800.webp",
    "gif": "",
@@ -168,5 +168,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:07:23.356Z"
 }

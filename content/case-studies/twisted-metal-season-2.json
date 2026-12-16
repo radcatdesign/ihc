@@ -197,8 +197,8 @@
   "work": {
    "summary": "To launch Twisted Metal Season 2 into high gear, we crashed Comic-Con with an all-out bumper car battle and immersive wasteland experience that drew fans, press, and cast alike.",
    "href": "/case-studies-items/twisted-metal-season-2",
-   "month": "",
-   "year": "",
+   "month": "Jul",
+   "year": "2025",
    "bg": {
     "src": "/images/69dd62465715231748b5e00b_twistedmetal2_index-p-2000.webp",
     "srcset": "/images/69dd62465715231748b5e00b_twistedmetal2_index-p-500.webp 500w, /images/69dd62465715231748b5e00b_twistedmetal2_index-p-800.webp 800w, /images/69dd62465715231748b5e00b_twistedmetal2_index-p-1080.webp 1080w, /images/69dd62465715231748b5e00b_twistedmetal2_index-p-1600.webp 1600w, /images/69dd62465715231748b5e00b_twistedmetal2_index-p-2000.webp 2000w",
@@ -220,5 +220,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:35:40.417Z"
 }

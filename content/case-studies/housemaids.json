@@ -1,0 +1,138 @@
+{
+ "slug": "housemaids",
+ "pageId": "e325665657d6a9019332b946",
+ "title": "the Housemaid",
+ "seoTitle": "Housemaids",
+ "description": " IHC supported a steamy advanced screening of The Housemaid, designed to draw big reactions and all filmed for social cut downs to drive ticket sales ahead of theatrical release. ",
+ "noindex": false,
+ "client": "Lionsgate",
+ "subtitle": "",
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid35-Ro5BVnPgnNsmLgkfykOQ4D3j4obRc1.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid35-jpg-1200-A1n08Nl2kMPoyz8aDem3B0kWqxoI8u.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid35-Ro5BVnPgnNsmLgkfykOQ4D3j4obRc1.webp 2400w",
+  "sizes": "100vw",
+  "orig": 1644020,
+  "bytes": 363066
+ },
+ "heroVimeo": "",
+ "stats": [
+  {
+   "value": "2.2M+",
+   "label": "Social Impressions"
+  },
+  {
+   "value": "60",
+   "label": "total guests"
+  }
+ ],
+ "services": [
+  {
+   "name": "Event Production",
+   "slug": "event-production"
+  },
+  {
+   "name": "Guestlist",
+   "slug": "guestlist"
+  },
+  {
+   "name": "Content Production",
+   "slug": "content-production"
+  }
+ ],
+ "awards": [],
+ "headline": "",
+ "intro": "ihc produced A SPICY ADVANCED SCREENING THAT FACILITATED DEDICATED CONTENT TO DRIVE TICKET SALES.&nbsp;",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid152-xBYyksVsIjuyX780wQReKgpUg4Tqke.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 1951230,
+     "bytes": 300474
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid104-0k8djFORjdYQnAlT4IXvqdbTz7vkyS.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 2069529,
+     "bytes": 272040
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid138-BXu62a8cNl7lU0r0in95TKgOljhcCG.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 1721916,
+     "bytes": 279676
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid171-yUxT4yGGqjJ0NrSbuQZHlzenrRVNS4.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 2492664,
+     "bytes": 271108
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/housemaids/housemaid208-nfJPkEr61eKtwcUuAioROOv8Effy4n.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 1936214,
+     "bytes": 267966
+    }
+   ],
+   "html": "IHC partnered with Lionsgate to produce a special advanced screening of The Housemaid in their studio HQ. Designed against the idea that this film is off the charts steamy, we curated an intimate guestlist that was a mix of creators and actual serving firefighters.&nbsp;<div><br>We developed a curated host script that set the scene and encouraged big, animated reactions. Cameras were installed in the theater in advance and crews were poised to capture reactions immediately post screening, all to be cut down into short clips built to drive social conversation.</div><div><br>Big red fans, a “hot-o-meter” prop, branded back drops and complimentary refreshments supplemented the experience.&nbsp;</div>"
+  }
+ ],
+ "sections": [
+  {
+   "title": "WATCH THE RECAP",
+   "pieces": [
+    {
+     "type": "video",
+     "vimeo": "1255353947",
+     "hash": "",
+     "w": 1280,
+     "h": 720,
+     "title": "Lionsgate: Housemaids",
+     "thumb": "https://i.vimeocdn.com/video/2237492226-d68a4442aceebc4f99f2a020230b438a4b16a95d411bad1c3f76ef19fb98d228-d_1280?region=us"
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "listed": true,
+  "work": {
+   "summary": " IHC supported a steamy advanced screening of The Housemaid, designed to draw big reactions and all filmed for social cut downs to drive ticket sales ahead of theatrical release. ",
+   "href": "/case-study/housemaids",
+   "month": "Dec",
+   "year": "2025",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Film",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-16T01:34:12.570Z"
+}

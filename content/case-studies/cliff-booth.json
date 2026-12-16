@@ -433,7 +433,7 @@
    }
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "",
    "image": "",
    "gif": "",
@@ -446,5 +446,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-02T03:51:43.976Z"
+ "updatedAt": "2026-12-16T22:40:03.506Z"
 }

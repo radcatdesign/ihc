@@ -275,9 +275,9 @@
    }
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Television",
-   "image": "/images/6a7426e52f13080ad241398f_zombies_index-t800.webp",
+   "image": "",
    "gif": "",
    "vimeo": "",
    "ip": "",
@@ -287,5 +287,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:42:06.238Z"
 }

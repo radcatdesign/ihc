@@ -230,7 +230,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/6a0502f5eb7942ccefb0743b_IMG_5208-t800.webp",
    "gif": "",
@@ -244,5 +244,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-02T01:11:06.274Z"
+ "updatedAt": "2026-12-16T22:10:01.030Z"
 }

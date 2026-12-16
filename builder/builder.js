@@ -237,12 +237,25 @@ async function checkVersion() {
 document.addEventListener('visibilitychange', () => { if (!document.hidden) checkVersion(); });
 setInterval(checkVersion, 10 * 60 * 1000);
 
+/* ---------------- the Hatstack hat ---------------- */
+// The flower hat in the bottom right: ask for a change, report a bug or book time, and get the
+// answer back in the same chat. It loads once you're signed in, and never on a local or test build.
+function hatChat() {
+  if (S.local || S.branch !== 'main' || document.querySelector('script[data-hatstack]')) return;
+  const s = document.createElement('script');
+  s.src = 'https://www.hatstack.work/hat.js';
+  s.async = true;
+  s.dataset.hatstack = 'hs_RYehABFZ-u39BfgZ';
+  document.head.appendChild(s);
+}
+
 /* ---------------- routing ---------------- */
 window.addEventListener('hashchange', () => route());
 function route() {
   branchFlag();
   const app = $('#app');
   if (!S.key) return renderLogin(app);
+  hatChat();
   const m = location.hash.match(/^#\/cs\/([a-z0-9-]+)/);
   if (m) return openCaseStudy(m[1]);
   const t = location.hash.match(/^#\/template\/([a-z0-9-]+)/);
@@ -2489,7 +2502,10 @@ function openSettings() {
     homeBits);
   homeBits.append(
     h('div', { class: 'row' },
-      h('div', { class: 'field' }, h('span', {}, 'Bubble photo'), mediaSlot({ get: () => (L.home.image ? { src: L.home.image } : null), set: (m) => { L.home.image = m ? m.src : ''; }, kind: 'bubble', label: 'Drop a photo', note: 'Square-ish crops best' })),
+      // The bubble shows the hero photo. The old separate photo only matters for a page with no hero photo.
+      cs.heroImage && cs.heroImage.src
+        ? h('div', { class: 'field', style: { alignSelf: 'start' } }, h('span', {}, 'Bubble photo'), h('small', { class: 'note' }, 'The bubble uses the hero photo, cropped to a circle from the middle.'))
+        : h('div', { class: 'field' }, h('span', {}, 'Bubble photo'), mediaSlot({ get: () => (L.home.image ? { src: L.home.image } : null), set: (m) => { L.home.image = m ? m.src : ''; }, kind: 'bubble', label: 'Drop a photo', note: 'Or add a hero photo and the bubble uses that' })),
       h('div', { class: 'field' }, h('span', {}, 'Hover clip'), mediaSlot({ get: () => (L.home.gif ? { src: L.home.gif } : null), set: (m) => { L.home.gif = m ? m.src : ''; }, kind: 'gif', raw: true, accept: 'image/gif,image/webp', label: 'Drop a GIF or animated WebP', note: 'Plays when someone hovers the bubble' }))),
     h('label', { class: 'switch' }, h('span', {}, h('b', {}, 'Award badge'), h('small', {}, 'Adds a badge with up to two logos.')), h('input', { type: 'checkbox', checked: L.home.award, onchange: set((v) => { L.home.award = v; awardBits.hidden = !v; }) })));
   const awardBits = h('div', { style: { display: 'grid', gap: '14px' } },
@@ -2716,7 +2732,7 @@ function problems(cs) {
   if (!cs.description) warn.push('There’s no description for Google and link previews (Page settings).');
   const L = cs.listing;
   if (L.listed && !L.work.summary) warn.push('It’s on the Work page without a summary.');
-  if (L.listed && L.home.showHomepage && !L.home.image) warn.push('It has a homepage bubble but no bubble photo.');
+  if (L.listed && L.home.showHomepage && !L.home.image && !(cs.heroImage && cs.heroImage.src)) warn.push('It has a homepage bubble but no hero photo for it.');
   const all = [...cs.introPieces, ...cs.sections.flatMap((s) => s.pieces)];
   const emptyGal = all.filter((p) => Array.isArray(p.media) && !p.media.length).length;
   if (emptyGal) warn.push(`${emptyGal} photo block${emptyGal === 1 ? ' is' : 's are'} still empty. Galleries show as blank space; grids, rows and logos are left off.`);

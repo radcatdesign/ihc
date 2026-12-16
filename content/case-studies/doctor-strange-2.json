@@ -196,7 +196,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/660b6f6b2e4378d942130670_65ea23efc884ffbb0b2452d7_case-studies-_-dr.-strange-2-_-general-_-hero-image-_-benedict-olsen-t800.webp",
    "gif": "",
@@ -208,5 +208,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:08:52.086Z"
 }

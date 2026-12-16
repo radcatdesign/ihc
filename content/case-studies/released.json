@@ -10,7 +10,7 @@
  "heroImage": {
   "src": "/images/660b6f6db97718d3dddd9558_65ea236fc455d9defabc9554_1-case-studies-released-1.-premise-house.avif"
  },
- "heroVimeo": "774036537?h=1795ee505f",
+ "heroVimeo": "",
  "stats": [
   {
    "value": "267K",
@@ -309,7 +309,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Music",
    "image": "/images/660b6f6db97718d3dddd9558_65ea236fc455d9defabc9554_1-case-studies-released-1.-premise-house-t800.webp",
    "gif": "/images/673ce4964933a362f861e775_Released-Phoebe-Bridgers-min.webp",
@@ -321,5 +321,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:23:44.923Z"
 }

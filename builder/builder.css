@@ -768,6 +768,8 @@ video.thumb { width: 100%; height: auto; object-fit: cover; display: block; }
   .modal-wrap { align-items: end; padding: 10px; }
 
   .toasts { bottom: calc(90px + env(safe-area-inset-bottom)); width: calc(100% - 20px); }
+  /* the Hatstack hat sits above the dock */
+  #hatstack-chat { --hs-lift: calc(72px + env(safe-area-inset-bottom)); }
   .toast { width: 100%; }
 
   /* library */

@@ -289,7 +289,7 @@
    "summary": "For over a decade, we supported the Adult Swim team across multiple activations, digital campaigns and its marquee festival.",
    "href": "/case-studies-items/adult-swim-festival",
    "month": "",
-   "year": "",
+   "year": "2019",
    "bg": {
     "src": "/images/660b6f6f2289a18ea440f672_65ea2ddce4a8795fd20b54f8_hero-image.jpeg",
     "srcset": "/images/660b6f6f2289a18ea440f672_65ea2ddce4a8795fd20b54f8_hero-image-p-500.webp 500w, /images/660b6f6f2289a18ea440f672_65ea2ddce4a8795fd20b54f8_hero-image-p-800.webp 800w, /images/660b6f6f2289a18ea440f672_65ea2ddce4a8795fd20b54f8_hero-image-p-1080.webp 1080w, /images/660b6f6f2289a18ea440f672_65ea2ddce4a8795fd20b54f8_hero-image.jpeg 2000w",
@@ -311,5 +311,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:49:21.145Z"
 }
