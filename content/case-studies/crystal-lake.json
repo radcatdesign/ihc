@@ -514,7 +514,7 @@
   },
   "home": {
    "showHomepage": true,
-   "category": "",
+   "category": "Television",
    "image": "",
    "gif": "",
    "vimeo": "",
@@ -526,5 +526,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-16T22:41:41.612Z"
+ "updatedAt": "2026-12-16T22:54:37.044Z"
 }
