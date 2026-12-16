@@ -59,7 +59,7 @@ const session = {
 };
 
 // The builder's version. main is the live site (1.x); the next version is built on the next branch.
-const VERSION = '1.2.5';
+const VERSION = '1.2.6';
 
 function toast(msg, kind = '', ms = 4200) {
   const t = h('div', { class: 'toast ' + kind });
@@ -2466,7 +2466,10 @@ function openSettings() {
     homeBits);
   homeBits.append(
     h('div', { class: 'row' },
-      h('div', { class: 'field' }, h('span', {}, 'Bubble photo'), mediaSlot({ get: () => (L.home.image ? { src: L.home.image } : null), set: (m) => { L.home.image = m ? m.src : ''; }, kind: 'bubble', label: 'Drop a photo', note: 'Square-ish crops best' })),
+      // The bubble shows the hero photo. The old separate photo only matters for a page with no hero photo.
+      cs.heroImage && cs.heroImage.src
+        ? h('div', { class: 'field', style: { alignSelf: 'start' } }, h('span', {}, 'Bubble photo'), h('small', { class: 'note' }, 'The bubble uses the hero photo, cropped to a circle from the middle.'))
+        : h('div', { class: 'field' }, h('span', {}, 'Bubble photo'), mediaSlot({ get: () => (L.home.image ? { src: L.home.image } : null), set: (m) => { L.home.image = m ? m.src : ''; }, kind: 'bubble', label: 'Drop a photo', note: 'Or add a hero photo and the bubble uses that' })),
       h('div', { class: 'field' }, h('span', {}, 'Hover clip'), mediaSlot({ get: () => (L.home.gif ? { src: L.home.gif } : null), set: (m) => { L.home.gif = m ? m.src : ''; }, kind: 'gif', raw: true, accept: 'image/gif,image/webp', label: 'Drop a GIF or animated WebP', note: 'Plays when someone hovers the bubble' }))),
     h('label', { class: 'switch' }, h('span', {}, h('b', {}, 'Award badge'), h('small', {}, 'Adds a badge with up to two logos.')), h('input', { type: 'checkbox', checked: L.home.award, onchange: set((v) => { L.home.award = v; awardBits.hidden = !v; }) })));
   const awardBits = h('div', { style: { display: 'grid', gap: '14px' } },
@@ -2693,7 +2696,7 @@ function problems(cs) {
   if (!cs.description) warn.push('There’s no description for Google and link previews (Page settings).');
   const L = cs.listing;
   if (L.listed && !L.work.summary) warn.push('It’s on the Work page without a summary.');
-  if (L.listed && L.home.showHomepage && !L.home.image) warn.push('It has a homepage bubble but no bubble photo.');
+  if (L.listed && L.home.showHomepage && !L.home.image && !(cs.heroImage && cs.heroImage.src)) warn.push('It has a homepage bubble but no hero photo for it.');
   const all = [...cs.introPieces, ...cs.sections.flatMap((s) => s.pieces)];
   const emptyGal = all.filter((p) => Array.isArray(p.media) && !p.media.length).length;
   if (emptyGal) warn.push(`${emptyGal} photo block${emptyGal === 1 ? ' is' : 's are'} still empty. Galleries show as blank space; grids, rows and logos are left off.`);
