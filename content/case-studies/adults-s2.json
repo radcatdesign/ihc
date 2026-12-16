@@ -488,7 +488,7 @@
   },
   "home": {
    "showHomepage": true,
-   "category": "",
+   "category": "Television",
    "image": "",
    "gif": "",
    "vimeo": "",
@@ -501,5 +501,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-16T22:39:20.403Z"
+ "updatedAt": "2026-12-16T22:48:46.962Z"
 }
