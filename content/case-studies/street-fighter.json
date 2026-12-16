@@ -332,7 +332,7 @@
    }
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Film",
    "image": "",
    "gif": "",
@@ -345,6 +345,6 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-09T21:29:02.150Z",
+ "updatedAt": "2026-12-16T22:41:22.260Z",
  "awards": []
 }
