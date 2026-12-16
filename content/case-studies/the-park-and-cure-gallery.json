@@ -15,7 +15,12 @@
   "bytes": 190310
  },
  "heroVimeo": "",
- "stats": [],
+ "stats": [
+  {
+   "value": "14K+",
+   "label": "Attendees"
+  }
+ ],
  "services": [],
  "awards": [],
  "headline": "YOU GUYS HAVE TO GO SEE IT BEFORE IT’S GONE!! - Thaddeus<br>",
@@ -82,10 +87,30 @@
    ]
   },
   {
-   "title": "WATCH THE RECAP",
+   "title": "WATCH THE build recap",
    "pieces": [
     {
-     "type": "video"
+     "type": "video",
+     "vimeo": "1255990867",
+     "hash": "",
+     "w": 1280,
+     "h": 720,
+     "title": "UMG: OR Park / Gallery Build",
+     "thumb": "https://i.vimeocdn.com/video/2238567381-a59f6ac6d5d6c62fe66c6eda007cb3d4f0558472d4607758dc19748b4e64702d-d_1280?region=us"
+    }
+   ]
+  },
+  {
+   "title": "WATCH THE event recap",
+   "pieces": [
+    {
+     "type": "video",
+     "vimeo": "1255991436",
+     "hash": "",
+     "w": 1920,
+     "h": 1080,
+     "title": "",
+     "thumb": ""
     }
    ]
   }
@@ -113,5 +138,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-16T23:08:46.333Z"
+ "updatedAt": "2026-12-16T23:25:13.387Z"
 }
