@@ -8,11 +8,11 @@
  "client": "UMG",
  "subtitle": "",
  "heroImage": {
-  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0240-1-Z0PWy9yZghwZQoi33LzRNVKOExXp4W.webp",
-  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0240-1-jpg-12-pAxirc2202iOahcQ5RHRO9aouskHYw.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0240-1-Z0PWy9yZghwZQoi33LzRNVKOExXp4W.webp 1920w",
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0240-1-sJRj9qpM1JjZJUQOvcmSvlawip7VTn.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0240-1-jpg-12-9d547D2YZMEp9Zr74qa1y3lZwKHBfF.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0240-1-sJRj9qpM1JjZJUQOvcmSvlawip7VTn.webp 1721w",
   "sizes": "100vw",
-  "orig": 898328,
-  "bytes": 96252
+  "orig": 301780,
+  "bytes": 78550
  },
  "heroVimeo": "",
  "stats": [
@@ -57,7 +57,26 @@
  "introPieces": [
   {
    "type": "introGallery",
-   "media": [],
+   "media": [
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0182-jdheY6ZCZvjCinCLvCn63LosMavfBU.webp",
+     "w": 1920,
+     "h": 1280,
+     "orig": 954155,
+     "bytes": 105562
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0188-nG4Ok3QPK3seelFFtrVtPBkTpu7JXx.webp",
+     "w": 1080,
+     "h": 1920,
+     "orig": 1044978,
+     "bytes": 138994
+    }
+   ],
    "html": "<p>To celebrate the release of Olivia’s new single, “Drop Dead,” we brought her latest era to life with a global fan experience spanning karaoke parties, fan kits, and an interactive gum wall mural.</p><p>We transformed local bars into pink, fan-powered sing-along spaces for the ultimate Livies’ night out, and to bring the celebration beyond the venues, we sent fully loaded karaoke kits to creators and fans around the world, inviting them to join in.</p><p>The weekend culminated in an interactive mural on Melrose in partnership with Hubba Bubba, inviting fans to leave their mark on the “Drop Dead” era.</p>"
   }
  ],
@@ -71,7 +90,44 @@
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "video",
+       "vimeo": "1255960486",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "UMG: OR Karaoke Kits [1/4]",
+       "thumb": "https://i.vimeocdn.com/video/2238515041-ae9c7164ff8242fc11b87405cf25947c505b08d6651b44dafd33bcffaf3193c1-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1255961293",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "UMG: OR Karaoke Kits [2/4]",
+       "thumb": "https://i.vimeocdn.com/video/2238516286-eccff6ed0256d4a853bcea497275caca1822c0e7629feb9856b2e368f43cc073-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1255964010",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "UMG: OR Karaoke Kits [3/4]",
+       "thumb": "https://i.vimeocdn.com/video/2238521037-0bcf209b1cf95f0b1bb94f131394c98e643b6980338bc6815e82b2e720ecc7ed-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1255964332",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "UMG: OR Karaoke Kits [4/4]",
+       "thumb": "https://i.vimeocdn.com/video/2238521608-496ccc1f2fcaeb6ee3f7a0a004e6396d4973a6c5e327de8746049a01c7494e82-d_1280?region=us"
+      }
+     ]
     }
    ]
   },
@@ -98,7 +154,62 @@
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0390-zeaPXMsiw7YniXvvKA3bXmFQbyhSW7.webp",
+       "w": 1920,
+       "h": 1280,
+       "orig": 919711,
+       "bytes": 93798
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0425-tfLLahKS5e26SEw0LKbJWAYHStAOtc.webp",
+       "w": 1920,
+       "h": 1280,
+       "orig": 1198472,
+       "bytes": 123090
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0468-JVPrtYMrH8agR9hcGFjdNUfyDgsz9q.webp",
+       "w": 1920,
+       "h": 1280,
+       "orig": 1397719,
+       "bytes": 198930
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0450-MqCdgvI0DFgcy438dP1YqnuwmL1DpZ.webp",
+       "w": 1920,
+       "h": 1280,
+       "orig": 1596431,
+       "bytes": 245638
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0426-1-HTA8vlyy4uac3hbBEHtVzZx8dC14Kv.webp",
+       "w": 1536,
+       "h": 1920,
+       "orig": 1658864,
+       "bytes": 212792
+      },
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0403-GVN7GkJ4pTafZgvzthS9rEUQPCPpkV.webp",
+       "w": 1920,
+       "h": 1280,
+       "orig": 1871515,
+       "bytes": 329568
+      }
+     ]
     }
    ]
   },
@@ -154,5 +265,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-16T19:09:10.370Z"
+ "updatedAt": "2026-12-16T21:19:45.168Z"
 }
