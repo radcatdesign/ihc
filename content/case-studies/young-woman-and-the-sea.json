@@ -108,8 +108,8 @@
   "work": {
    "summary": "We designed and produced personalized keepsake mailers to promote the film’s release on Disney+.",
    "href": "/case-studies-items/young-woman-and-the-sea",
-   "month": "",
-   "year": "",
+   "month": "Jul",
+   "year": "2024",
    "bg": {
     "src": "/images/6a1f26ef3eee20ae9d76f5ca_YWTS_index_01.jpg",
     "srcset": "/images/6a1f26ef3eee20ae9d76f5ca_YWTS_index_01-p-500.jpg 500w, /images/6a1f26ef3eee20ae9d76f5ca_YWTS_index_01-p-800.jpg 800w, /images/6a1f26ef3eee20ae9d76f5ca_YWTS_index_01-p-1080.jpg 1080w, /images/6a1f26ef3eee20ae9d76f5ca_YWTS_index_01-p-1600.jpg 1600w, /images/6a1f26ef3eee20ae9d76f5ca_YWTS_index_01.jpg 1975w",
@@ -131,5 +131,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T23:01:56.292Z"
 }
