@@ -206,7 +206,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/69d41b878a64fb8a30121efc_afterthehunt_index-t800.webp",
    "gif": "",
@@ -218,5 +218,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:06:18.748Z"
 }
