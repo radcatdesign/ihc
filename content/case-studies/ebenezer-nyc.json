@@ -3,7 +3,7 @@
  "pageId": "90b4913c23946cebd0a1648c",
  "title": "Ebenezer NYC",
  "seoTitle": "Ebenezer NYC",
- "description": "",
+ "description": "Johnny Depp reprised his role as Scrooge in Ebenezer for a major public stunt in New York City. ",
  "noindex": false,
  "client": "Paramount",
  "subtitle": "",
@@ -53,7 +53,7 @@
  ],
  "awards": [],
  "headline": "",
- "intro": "We helped <em>ebenezer</em> take manhattan ahead of it's theatrical release.",
+ "intro": "We helped <em>ebenezer</em>&nbsp; take manhattan ahead of it's theatrical release.",
  "introPieces": [
   {
    "type": "introGallery",
@@ -122,7 +122,7 @@
      "bytes": 389364
     }
    ],
-   "html": "<p>Ahead of the theatrical release of Ebenezer, Johnny Depp reprised his role as Scrooge for a major public stunt in New York City.&nbsp;</p><p>In a decked out corner of Bryant Park Winter Village, Ebenezer caused festive mayhem and holiday chaos, all designed and captured to cause a media stir. Incognito actors and creators were planted inside the madness to drive the action forward and provide a unique perspective to talk about afterwards.&nbsp;</p><p>Following the stunt, the Bah-Hum-Bus hit the streets. The wrapped double-decker toured the city with carolers on board singing Scrooge-ified versions of classic Christmas carols, continuing the cheer and driving awareness.</p>"
+   "html": "<p>Johnny Depp reprised his role as Scrooge in <em>Ebenezer&nbsp;</em>for a major public stunt in New York City.&nbsp;</p><p>In a decked out corner of Bryant Park Winter Village, Ebenezer caused festive mayhem and holiday chaos, all designed and captured to cause a media stir. Incognito actors and creators were planted inside the madness to drive the action forward and provide a unique perspective to talk about afterwards.&nbsp;</p><p>Following the stunt, the Bah-Hum-Bus hit the streets. The wrapped double-decker toured the city with carolers on board singing Scrooge-ified versions of classic Christmas carols, continuing the cheer and driving awareness.</p>"
   }
  ],
  "sections": [
@@ -345,23 +345,23 @@
    "pieces": [
     {
      "type": "video",
-     "vimeo": "1255587909",
+     "vimeo": "1255724640",
      "hash": "",
      "w": 1280,
-     "h": 720,
+     "h": 2276,
      "title": "Paramount: Ebenezer NYC",
-     "thumb": "https://i.vimeocdn.com/video/2237879684-8fd1fc0ab5d8f6ab461ba1f29fedddabaddee583b0ddf715677dce92a35e26cd-d_1280?region=us"
+     "thumb": "https://i.vimeocdn.com/video/2238106416-627633a377595a104f18cd74c81058e74cb25aadc5d970ffe5cf07727d81f464-d_1280?region=us"
     }
    ]
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
-   "summary": "",
+   "summary": "Johnny Depp reprised his role as Scrooge in Ebenezer for a major public stunt in New York City. \n",
    "href": "/case-study/ebenezer-nyc",
-   "month": "",
-   "year": "",
+   "month": "Nov",
+   "year": "2026",
    "bg": null
   },
   "home": {
@@ -378,5 +378,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-16T00:46:55.775Z"
+ "updatedAt": "2026-12-16T06:32:20.681Z"
 }
