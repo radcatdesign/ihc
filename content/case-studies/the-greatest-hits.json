@@ -138,8 +138,8 @@
   "work": {
    "summary": "IHC curated an advanced influencer screening and accompanying after-party for Searchlight Pictures’ ‘The Greatest Hits’.",
    "href": "/case-studies-items/the-greatest-hits",
-   "month": "",
-   "year": "",
+   "month": "Apr",
+   "year": "2024",
    "bg": {
     "src": "/images/67216126db3f964652a1a135__R1A1293.webp",
     "srcset": "/images/67216126db3f964652a1a135__R1A1293-p-500.webp 500w, /images/67216126db3f964652a1a135__R1A1293-p-800.webp 800w, /images/67216126db3f964652a1a135__R1A1293-p-1080.webp 1080w, /images/67216126db3f964652a1a135__R1A1293-p-1600.webp 1600w, /images/67216126db3f964652a1a135__R1A1293.webp 1620w",
@@ -161,5 +161,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T23:00:29.555Z"
 }
