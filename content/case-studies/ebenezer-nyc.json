@@ -366,7 +366,7 @@
   },
   "home": {
    "showHomepage": false,
-   "category": "",
+   "category": "Film",
    "image": "",
    "gif": "",
    "vimeo": "",
@@ -378,5 +378,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-16T06:32:36.812Z"
+ "updatedAt": "2026-12-16T22:57:05.483Z"
 }
