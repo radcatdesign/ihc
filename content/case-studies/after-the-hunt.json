@@ -195,8 +195,8 @@
   "work": {
    "summary": "A curated evening of film, food, and conversation, this exclusive screening of After The Hunt united creators and tastemakers for a thought-provoking night designed to spark online dialogue and anticipation for the film’s release.",
    "href": "/case-studies-items/after-the-hunt",
-   "month": "",
-   "year": "",
+   "month": "Oct",
+   "year": "2025",
    "bg": {
     "src": "/images/69d41b878a64fb8a30121efc_afterthehunt_index-p-2000.webp",
     "srcset": "/images/69d41b878a64fb8a30121efc_afterthehunt_index-p-500.webp 500w, /images/69d41b878a64fb8a30121efc_afterthehunt_index-p-800.webp 800w, /images/69d41b878a64fb8a30121efc_afterthehunt_index-p-1080.webp 1080w, /images/69d41b878a64fb8a30121efc_afterthehunt_index-p-1600.webp 1600w, /images/69d41b878a64fb8a30121efc_afterthehunt_index-p-2000.webp 2000w",
@@ -220,5 +220,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-16T22:06:18.748Z"
+ "updatedAt": "2026-12-16T22:52:23.878Z"
 }
