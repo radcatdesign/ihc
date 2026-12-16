@@ -246,7 +246,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Music",
    "image": "/images/6a0cdb786d553ec619a462c6_20250327-KaliUchisVideoLaunch_159-t800.webp",
    "gif": "",
@@ -258,5 +258,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:24:18.958Z"
 }
