@@ -165,7 +165,7 @@
   },
   "home": {
    "showHomepage": false,
-   "category": "",
+   "category": "Film",
    "image": "/images/66c479255ea65af9b5d7d350_FastX-t800.webp",
    "gif": "/images/673ce3f205cbba3e9dfe58d2_Fast-X-min.webp",
    "vimeo": "834896868?h=abccfc8f4c",
@@ -176,5 +176,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:57:53.266Z"
 }
