@@ -197,7 +197,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Music",
    "image": "/images/69fa4bc47f4b19095b505fb9_YASI7589-t800.webp",
    "gif": "",
@@ -220,5 +220,5 @@
    "slug": "clio-music-gold"
   }
  ],
- "updatedAt": "2026-12-16T22:14:53.769Z"
+ "updatedAt": "2026-12-16T22:21:39.190Z"
 }
