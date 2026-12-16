@@ -246,8 +246,8 @@
   "work": {
    "summary": "We turned up the heat with an exclusive after-hours takeover of Hurricane Harbor complete with surprise stunts, immersive moments, and endless shareable content.",
    "href": "/case-studies-items/nobody-2",
-   "month": "",
-   "year": "",
+   "month": "Jul",
+   "year": "2025",
    "bg": {
     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/nobody-2/19-nobody-2-QoTHPJLGUeUlL9b2p91vqOyHL1mBG4.webp",
     "data-bg": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/nobody-2/19-nobody-2-QoTHPJLGUeUlL9b2p91vqOyHL1mBG4.webp",
@@ -257,7 +257,7 @@
   "home": {
    "showHomepage": true,
    "category": "Film",
-   "image": "/images/69fb9d9c3b995aa9e2670680_2227977271-t800.webp",
+   "image": "",
    "gif": "",
    "vimeo": "",
    "ip": "",
@@ -269,5 +269,5 @@
   }
  },
  "awards": [],
- "updatedAt": "2026-12-09T21:31:09.522Z"
+ "updatedAt": "2026-12-16T22:20:23.502Z"
 }
