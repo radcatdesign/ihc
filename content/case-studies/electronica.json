@@ -313,8 +313,8 @@
   "work": {
    "summary": "A one-night-only takeover of downtown LA, ElecTRONica transformed The Bellwether into a fully rezzed Tron: Ares experience immersing creators in a neon-fueled world of music, spectacle, and social buzz.",
    "href": "/case-studies-items/electronica",
-   "month": "",
-   "year": "",
+   "month": "Oct",
+   "year": "2025",
    "bg": {
     "src": "/images/69bc3b94fbef996b18580658_tron_eventprogramming_01-p-2000.webp",
     "srcset": "/images/69bc3b94fbef996b18580658_tron_eventprogramming_01-p-500.webp 500w, /images/69bc3b94fbef996b18580658_tron_eventprogramming_01-p-800.webp 800w, /images/69bc3b94fbef996b18580658_tron_eventprogramming_01-p-1080.webp 1080w, /images/69bc3b94fbef996b18580658_tron_eventprogramming_01-p-1600.webp 1600w, /images/69bc3b94fbef996b18580658_tron_eventprogramming_01-p-2000.webp 2000w",
@@ -324,7 +324,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/69bc3b94fbef996b18580658_tron_eventprogramming_01-t800.webp",
    "gif": "",
@@ -336,5 +336,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:34:55.017Z"
 }
