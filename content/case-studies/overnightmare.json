@@ -299,8 +299,8 @@
   "work": {
    "summary": "Peacock and Blumhouse invited guests to face their fears with the Overnightmare experience.",
    "href": "/case-studies-items/overnightmare",
-   "month": "",
-   "year": "",
+   "month": "Oct",
+   "year": "2024",
    "bg": {
     "src": "/images/67531b71d92b7dc6ec8989b9_IMG_3273.webp",
     "srcset": "/images/67531b71d92b7dc6ec8989b9_IMG_3273-p-500.webp 500w, /images/67531b71d92b7dc6ec8989b9_IMG_3273-p-800.webp 800w, /images/67531b71d92b7dc6ec8989b9_IMG_3273-p-1080.webp 1080w, /images/67531b71d92b7dc6ec8989b9_IMG_3273.webp 1600w",
@@ -333,5 +333,5 @@
    "slug": "ex-award-winner"
   }
  ],
- "updatedAt": "2026-12-03T01:10:57.332Z"
+ "updatedAt": "2026-12-16T22:27:25.816Z"
 }
