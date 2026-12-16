@@ -21,7 +21,32 @@
    "label": "Attendees"
   }
  ],
- "services": [],
+ "services": [
+  {
+   "name": "Creative Direction",
+   "slug": "creative-direction"
+  },
+  {
+   "name": "Fabrication",
+   "slug": "fabrication"
+  },
+  {
+   "name": "Event Production",
+   "slug": "event-production"
+  },
+  {
+   "name": "Experiential",
+   "slug": "experiential"
+  },
+  {
+   "name": "Marketing",
+   "slug": "marketing"
+  },
+  {
+   "name": "Environment Design",
+   "slug": "environment-design"
+  }
+ ],
  "awards": [],
  "headline": "YOU GUYS HAVE TO GO SEE IT BEFORE IT’S GONE!! - Thaddeus<br>",
  "intro": "",
@@ -125,7 +150,7 @@
    "bg": null
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Music",
    "image": "",
    "gif": "",
@@ -138,5 +163,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-16T23:25:13.387Z"
+ "updatedAt": "2026-12-16T23:26:34.581Z"
 }
