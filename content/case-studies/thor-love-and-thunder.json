@@ -10,7 +10,7 @@
  "heroImage": {
   "src": "/images/660b6f6d9f800c74265aacc8_65ea2a54d56dd9eb3918d6cd_case-studies-thor-general-main-gallery-thor-cosplah.avif"
  },
- "heroVimeo": "774022422?h=b4201c3ed7",
+ "heroVimeo": "",
  "stats": [
   {
    "value": "232",
@@ -145,7 +145,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/660b6f6d9f800c74265aacc8_65ea2a54d56dd9eb3918d6cd_case-studies-thor-general-main-gallery-thor-cosplah-t800.webp",
    "gif": "/images/673ce4eb6b3a58b1ac0b2e7b_Thor-min.webp",
@@ -157,5 +157,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:31:15.468Z"
 }
