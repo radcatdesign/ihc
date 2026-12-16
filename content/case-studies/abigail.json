@@ -255,7 +255,7 @@
    }
   },
   "home": {
-   "showHomepage": true,
+   "showHomepage": false,
    "category": "Film",
    "image": "/images/69cc58aba71c7a7a2b79804c_TR021026-t800.webp",
    "gif": "",
@@ -267,5 +267,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:07:06.319Z"
 }
