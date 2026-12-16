@@ -179,8 +179,8 @@
   "work": {
    "summary": "To promote The Weeknd’s first feature-length film Hurry Up Tomorrow we created a striking 18-foot installation of a mirrored bust that transformed from reflective spectacle by day to haunting cinematic experience by night.",
    "href": "/case-studies-items/hurry-up-tomorrow-the-mirror",
-   "month": "",
-   "year": "",
+   "month": "Mar",
+   "year": "2025",
    "bg": {
     "src": "/images/6a0cc0b739a62d217b459f0c_05092025_Kursza_Glendale_AZ_Photos_Batch-3-9-p-2000.jpeg",
     "srcset": "/images/6a0cc0b739a62d217b459f0c_05092025_Kursza_Glendale_AZ_Photos_Batch-3-9-p-500.jpeg 500w, /images/6a0cc0b739a62d217b459f0c_05092025_Kursza_Glendale_AZ_Photos_Batch-3-9-p-800.jpeg 800w, /images/6a0cc0b739a62d217b459f0c_05092025_Kursza_Glendale_AZ_Photos_Batch-3-9-p-1080.jpeg 1080w, /images/6a0cc0b739a62d217b459f0c_05092025_Kursza_Glendale_AZ_Photos_Batch-3-9-p-1600.jpeg 1600w, /images/6a0cc0b739a62d217b459f0c_05092025_Kursza_Glendale_AZ_Photos_Batch-3-9-p-2000.jpeg 2000w",
@@ -202,5 +202,7 @@
    "awardLogo2": "",
    "video": ""
   }
- }
+ },
+ "awards": [],
+ "updatedAt": "2026-12-16T22:15:28.959Z"
 }
