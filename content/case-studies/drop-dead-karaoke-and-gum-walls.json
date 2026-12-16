@@ -3,7 +3,7 @@
  "pageId": "a3261296654b65ad047b082b",
  "title": "Drop Dead Karaoke & Gum Walls",
  "seoTitle": "Drop Dead Karaoke & Gum Walls",
- "description": "",
+ "description": "For one weekend, fans stepped into Olivia’s “Drop Dead” era through pink karaoke parties, fan kits, and an interactive Hubba Bubba gum wall.",
  "noindex": false,
  "client": "UMG",
  "subtitle": "",
@@ -83,22 +83,38 @@
    "title": "WATCH THE karaoke RECAP",
    "pieces": [
     {
-     "type": "video"
+     "type": "video",
+     "vimeo": "1255671717",
+     "hash": "",
+     "w": 1280,
+     "h": 960,
+     "title": "UMG: OR Karaoke",
+     "thumb": "https://i.vimeocdn.com/video/2238027066-fd1798b987b79549960f4413e06d297f48d3bd97042a20d93d5aa0d48c31ac39-d_1280?region=us"
     }
    ]
   },
   {
    "title": "watch the gum walls recap",
-   "pieces": []
+   "pieces": [
+    {
+     "type": "video",
+     "vimeo": "1255671611",
+     "hash": "",
+     "w": 1280,
+     "h": 720,
+     "title": "UMG: OR Gum Wall",
+     "thumb": "https://i.vimeocdn.com/video/2238026581-16a8b718f29690fc2051a4c7504c4a74aa3a37d8c1281b68aafa6d4875de3692-d_1280?region=us"
+    }
+   ]
   }
  ],
  "listing": {
   "listed": false,
   "work": {
-   "summary": "",
+   "summary": "For one weekend, fans stepped into Olivia’s “Drop Dead” era through pink karaoke parties, fan kits, and an interactive Hubba Bubba gum wall.",
    "href": "/case-study/drop-dead-karaoke-and-gum-walls",
-   "month": "",
-   "year": "",
+   "month": "Apr",
+   "year": "2026",
    "bg": null
   },
   "home": {
@@ -115,5 +131,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-15T17:57:56.461Z"
+ "updatedAt": "2026-12-16T01:09:26.557Z"
 }
