@@ -70,7 +70,7 @@
   {
    "type": "introGallery",
    "media": [],
-   "html": "<p>To celebrate <strong>Olivia Rodrigo's</strong> new era and album <strong>you seem pretty sad for a girl so in love</strong>, IHC and Anthemic teamed up to produce two simultaneous multi-day fan activations across Los Angeles.</p><p>On Melrose, we transformed a city parking lot into a dreamlike park where fans could escape reality and step into Olivia's world to chill, sip some matcha and listen to the new album. Meanwhile, in DTLA, fans were invited to step inside a recreation of Olivia’s the cure music video in collaboration with set designer, Liam Moore.</p><p>Every corner of each activation invited guests to explore through interactive moments, exclusive merch, and highly shareable photo opps.</p>"
+   "html": "<p>To celebrate <strong>Olivia Rodrigo's</strong> new era and album <strong>you seem pretty sad for a girl so in love</strong>, IHC and Anthemic teamed up to produce two simultaneous multi-day fan activations across Los Angeles.</p><p>On Melrose, we transformed a city parking lot into a <strong>dreamlike park</strong> where fans could escape reality and step into Olivia's world to chill, sip some matcha and listen to the new album. Meanwhile, in DTLA, fans were invited to step inside a <strong>recreation of Olivia’s the cure music video</strong> in collaboration with set designer, Liam Moore.</p><p>Every corner of each activation invited guests to explore through interactive moments, exclusive merch, and highly shareable photo opps.</p>"
   }
  ],
  "sections": [
@@ -152,5 +152,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-17T00:03:35.875Z"
+ "updatedAt": "2026-12-17T00:04:25.829Z"
 }
