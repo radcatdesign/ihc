@@ -282,6 +282,47 @@
    ]
   },
   {
+   "title": "Bryant Park creators",
+   "pieces": [
+    {
+     "type": "text",
+     "html": "<p>We partnered with <a href=\"https://www.instagram.com/_sophiesilva_/?hl=en\">Sophie Silva</a>, <a href=\"https://www.instagram.com/tyvid5/\">Tyler Conroy</a>, and <a href=\"https://www.instagram.com/malenicruz/.instagram.com/alex_colemann/?hl=en\">Maleni Cruz</a>&nbsp;to capture live reactions and content during Ebenezer's rampage through Bryant Park.&nbsp;</p>"
+    },
+    {
+     "type": "gallery",
+     "media": [
+      {
+       "type": "video",
+       "vimeo": "1256296726",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer: Maleni Cruz",
+       "thumb": "https://i.vimeocdn.com/video/2239079461-845c5c47e1956232275c07c04078fadcf68e38e878e1b85974a29b3bbb7014b8-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1256296291",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer: Tyler Conroy",
+       "thumb": "https://i.vimeocdn.com/video/2239078896-28347512057ca26541dfe263cfcc50508897aee9ad91e85a971052d94ef16d6f-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1256296812",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer: Sophie Silva",
+       "thumb": "https://i.vimeocdn.com/video/2239079597-29bcc1cc8d4a8ae60aa6aafcedfd3bdc423bd093bbe4c4b771897632a54ccb18-d_1280?region=us"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "bah hum bus",
    "pieces": [
     {
@@ -378,5 +419,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-16T22:57:05.483Z"
+ "updatedAt": "2026-12-17T20:44:14.049Z"
 }
