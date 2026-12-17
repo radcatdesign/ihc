@@ -1,0 +1,149 @@
+{
+ "slug": "ebenezer-creators",
+ "pageId": "a397d6b87cb1ef879a4c2251",
+ "title": "Ebenezer Creators",
+ "seoTitle": "Ebenezer Creators",
+ "description": "",
+ "noindex": false,
+ "client": "Paramount Pictures",
+ "subtitle": "",
+ "heroImage": {
+  "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/ebenezer-creators/286sv5-1746-uzxmzz0o-ud-7c3qgcv02wrGuYjbujqc09nsaZC8hK.webp",
+  "srcset": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/ebenezer-creators/286sv5-1746-uzxmzz0o-ud-jpg-1200-WqQkwk71rqUFVqslKFUMfBYaTKyV0q.webp 1200w, https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/ebenezer-creators/286sv5-1746-uzxmzz0o-ud-7c3qgcv02wrGuYjbujqc09nsaZC8hK.webp 2400w",
+  "sizes": "100vw",
+  "orig": 8591660,
+  "bytes": 639948
+ },
+ "heroVimeo": "",
+ "stats": [
+  {
+   "value": "20.1M+",
+   "label": "Views"
+  },
+  {
+   "value": "$1.1M+",
+   "label": "Earned Media Value"
+  }
+ ],
+ "services": [
+  {
+   "name": "Creators",
+   "slug": "creators"
+  },
+  {
+   "name": "Content Production",
+   "slug": "content-production"
+  },
+  {
+   "name": "Digital Strategy",
+   "slug": "digital-strategy"
+  }
+ ],
+ "awards": [],
+ "headline": "",
+ "intro": "IHC was brought in to support Paramount's digital team as a creator partner for <em>Ebenezer</em>, curating talent leading up to the film's release.<br>",
+ "introPieces": [
+  {
+   "type": "introGallery",
+   "media": [
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/ebenezer-creators/291sv6-0539-dfeiciqn-ud-3TXzUppsbANSmDpoZAmLQLQS4BfcMZ.webp",
+     "w": 2000,
+     "h": 1325,
+     "orig": 10250162,
+     "bytes": 325032
+    }
+   ],
+   "html": "<p>Our team acted as an extension of Paramount's team and managed every creator partnership from start to finish, including negotiations, contracting, creative briefing, content approvals, and payments.</p><br><p>We partnered with 25 paid creators across the campaign. It began with the trailer launch and continued through a GRWM/transformation series,&nbsp; a Fandango ticket code push where creators shared stories when tickets went on sale and&nbsp; a dedicated Halloween push. The campaign closed with the Ebenezer stunt in Bryant Park, which produced some of the most engaging content of the run. Altogether the program drove more than 20.1M views and $1.1M in earned media value.</p>"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Trailer launch",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "GRWN: Transformation",
+   "pieces": [
+    {
+     "type": "text2",
+     "left": "",
+     "right": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "halloween",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "tastemaker screening",
+   "pieces": [
+    {
+     "type": "text",
+     "html": ""
+    },
+    {
+     "type": "gallery",
+     "media": []
+    }
+   ]
+  },
+  {
+   "title": "scrooge on the shelf",
+   "pieces": [
+    {
+     "type": "video"
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "listed": false,
+  "work": {
+   "summary": "",
+   "href": "/case-study/ebenezer-creators",
+   "month": "",
+   "year": "",
+   "bg": null
+  },
+  "home": {
+   "showHomepage": false,
+   "category": "Film",
+   "image": "",
+   "gif": "",
+   "vimeo": "",
+   "ip": "",
+   "award": false,
+   "awardTitle": "",
+   "awardLogo1": "",
+   "awardLogo2": "",
+   "video": ""
+  }
+ },
+ "updatedAt": "2026-12-17T22:54:37.966Z"
+}
