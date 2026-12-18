@@ -65,11 +65,30 @@
    "pieces": [
     {
      "type": "text",
-     "html": ""
+     "html": "We partnered with <a href=\"https://www.instagram.com/patrickadougall/?hl=en\">Patrick Dougall</a>, <a href=\"https://www.instagram.com/ravengriim/\">Raven Griim</a>,&nbsp;<a href=\"https://www.instagram.com/alyssasayss/\">Alyssa Brooke Lee</a>, and <a href=\"https://www.instagram.com/malenicruz/.instagram.com/alex_colemann/?hl=enhttps://www.instagram.com/reelrejects/?hl=en\">Reel Rejects</a>&nbsp;for the <em>Ebenezer</em><strong>&nbsp;&nbsp;</strong>trailer launch to capture fan reactions and spark excitement."
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "video",
+       "vimeo": "1256335015",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer: Patricka Dougall",
+       "thumb": "https://i.vimeocdn.com/video/2239147227-22f5b05066e3c4727b54e32b486e1f1f1b687406b643591644cd513748eba00c-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1256334427",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer: Alyssa Brooke Lee",
+       "thumb": "https://i.vimeocdn.com/video/2239145459-92dc173b4b5af5ad43f7d305652aaba3230a311888972e505c38b44e65f045a9-d_1280?region=us"
+      }
+     ]
     }
    ]
   },
@@ -77,9 +96,8 @@
    "title": "GRWN: Transformation",
    "pieces": [
     {
-     "type": "text2",
-     "left": "",
-     "right": ""
+     "type": "text",
+     "html": "We partnered with <a href=\"https://www.instagram.com/brendaanguiano_official/\">Brenda Anguiano</a>,&nbsp;<a href=\"https://www.instagram.com/ravengriim/https://www.instagram.com/chadhatter/\">Chad Hatter</a>,&nbsp;<a href=\"https://www.instagram.com/alyssasayss/\">A</a>sta Darling, and <a href=\"https://www.instagram.com/malenicruz/.instagram.com/alex_colemann/?hl=enhttps://www.instagram.com/reelrejects/?hl=en\">Reel Rejects</a>&nbsp;for the <em>Ebenezer</em><strong>&nbsp;&nbsp;</strong>trailer launch to capture fan reactions and spark excitement."
     },
     {
      "type": "gallery",
@@ -92,7 +110,7 @@
    "pieces": [
     {
      "type": "text",
-     "html": ""
+     "html": "We partnered with <a href=\"https://www.instagram.com/patrickadougall/?hl=en\">Patrick Dougall</a>, <a href=\"https://www.instagram.com/ravengriim/\">Raven Griim</a>,&nbsp;<a href=\"https://www.instagram.com/alyssasayss/\">Alyssa Brooke Lee</a>, and <a href=\"https://www.instagram.com/malenicruz/.instagram.com/alex_colemann/?hl=enhttps://www.instagram.com/reelrejects/?hl=en\">Reel Rejects</a>&nbsp;for the <em>Ebenezer</em><strong>&nbsp;&nbsp;</strong>trailer launch to capture fan reactions and spark excitement."
     },
     {
      "type": "gallery",
@@ -145,5 +163,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-17T22:54:37.966Z"
+ "updatedAt": "2026-12-18T00:03:13.962Z"
 }
