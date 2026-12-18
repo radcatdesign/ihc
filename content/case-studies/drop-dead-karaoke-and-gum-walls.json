@@ -1,7 +1,7 @@
 {
  "slug": "drop-dead-karaoke-and-gum-walls",
  "pageId": "a3261296654b65ad047b082b",
- "title": "Drop Dead Karaoke & Gum Walls",
+ "title": "Karaoke Campaign & Gum Walls",
  "seoTitle": "Drop Dead Karaoke & Gum Walls",
  "description": "For one weekend, fans stepped into Olivia’s “Drop Dead” era through pink karaoke parties, fan kits, and an interactive Hubba Bubba gum wall.",
  "noindex": false,
@@ -111,9 +111,18 @@
      "h": 1920,
      "orig": 1044978,
      "bytes": 138994
+    },
+    {
+     "type": "image",
+     "alt": "",
+     "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/unnamed-cPbtHjRk8reeEzzAeBJ1q6AQJxC6sD.webp",
+     "w": 815,
+     "h": 540,
+     "orig": 101220,
+     "bytes": 71902
     }
    ],
-   "html": "<p>To celebrate the release of Olivia’s new single, “Drop Dead,” we brought her latest era to life with a global fan experience spanning karaoke parties, fan kits, and an interactive gum wall mural.</p><p>We transformed local bars into pink, fan-powered sing-along spaces for the ultimate Livies’ night out, and to bring the celebration beyond the venues, we sent fully loaded karaoke kits to creators and fans around the world, inviting them to join in.</p><p>The weekend culminated in an interactive mural on Melrose in partnership with Hubba Bubba, inviting fans to leave their mark on the “Drop Dead” era.</p>"
+   "html": "<p>To celebrate the release of the first single off Olivia’s new album, “Drop Dead,” we brought her latest era to life with a global fan experience spanning karaoke parties, fan kits, and an interactive gum wall mural.</p><p>We transformed local bars into pink, fan-powered sing-along spaces for the ultimate Livies’ night out, and to bring the celebration beyond the venues, we sent fully loaded karaoke kits to creators and fans around the world, inviting them to join in.</p><p>The weekend culminated in an interactive mural on Melrose in partnership with Hubba Bubba, inviting fans to leave their mark on the “Drop Dead” era.</p>"
   }
  ],
  "sections": [
@@ -178,6 +187,15 @@
     {
      "type": "gallery",
      "media": [
+      {
+       "type": "image",
+       "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/screenshot-2026-12-17-at-11-47-05-pm-gshotOwLozayTMTG7jkGrOSt5EDu5h.webp",
+       "w": 440,
+       "h": 950,
+       "orig": 867969,
+       "bytes": 45120
+      },
       {
        "type": "image",
        "alt": "",
@@ -267,6 +285,15 @@
       {
        "type": "image",
        "alt": "",
+       "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0240-BKUAIAxe4zAxPqlvaVtbEL17zZVKfY.webp",
+       "w": 1536,
+       "h": 1920,
+       "orig": 1214906,
+       "bytes": 130554
+      },
+      {
+       "type": "image",
+       "alt": "",
        "src": "https://drdhjanu9hazf2x1.public.blob.vercel-storage.com/case-studies/drop-dead-karaoke-and-gum-walls/olivia-rodrigo-drop-dead-promo-los-angeles-1q0a0390-zeaPXMsiw7YniXvvKA3bXmFQbyhSW7.webp",
        "w": 1920,
        "h": 1280,
@@ -352,7 +379,7 @@
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
    "summary": "For one weekend, fans stepped into Olivia’s “Drop Dead” era through pink karaoke parties, fan kits, and an interactive Hubba Bubba gum wall.",
    "href": "/case-study/drop-dead-karaoke-and-gum-walls",
@@ -374,5 +401,5 @@
    "video": ""
   }
  },
- "updatedAt": "2026-12-16T22:01:49.498Z"
+ "updatedAt": "2026-12-18T07:49:06.611Z"
 }
