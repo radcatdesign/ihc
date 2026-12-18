@@ -3,7 +3,7 @@
  "pageId": "a397d6b87cb1ef879a4c2251",
  "title": "Ebenezer Creators",
  "seoTitle": "Ebenezer Creators",
- "description": "",
+ "description": "IHC was brought in to support Paramount's digital team as a creator partner for Ebenezer, curating and booking talent for a six-week run leading up to the film's release.",
  "noindex": false,
  "client": "Paramount Pictures",
  "subtitle": "",
@@ -188,15 +188,43 @@
    ]
   },
   {
-   "title": "halloween",
+   "title": "halloween Push",
    "pieces": [
     {
      "type": "text",
-     "html": "We partnered with <a href=\"https://www.instagram.com/patrickadougall/?hl=en\">Patrick Dougall</a>, <a href=\"https://www.instagram.com/ravengriim/\">Raven Griim</a>,&nbsp;<a href=\"https://www.instagram.com/alyssasayss/\">Alyssa Brooke Lee</a>, and <a href=\"https://www.instagram.com/malenicruz/.instagram.com/alex_colemann/?hl=enhttps://www.instagram.com/reelrejects/?hl=en\">Reel Rejects</a>&nbsp;for the <em>Ebenezer</em><strong>&nbsp;&nbsp;</strong>trailer launch to capture fan reactions and spark excitement."
+     "html": "We partnered with <a href=\"https://www.instagram.com/laurensrevenge/reels/\">Lauren Elizabeth</a>, <a href=\"https://www.instagram.com/rickael_1st/reels/\">Rickael</a>,&nbsp;<a href=\"https://www.instagram.com/alyssasayss/https://www.instagram.com/valeriya.eros/\">Valeriya Eros</a><a href=\"https://www.instagram.com/alyssasayss/\">, </a><a href=\"https://www.instagram.com/justjerry/reels/\">Jerry Maestas</a>, <a href=\"https://www.instagram.com/alexburnsfx/?hl=en\">Alex Burns</a>, and <a href=\"https://www.instagram.com/avani/?hl=en\">Avani Gregg</a>&nbsp;for Halloween inspired Ebenezer content."
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "video",
+       "vimeo": "1256413899",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer: Lauren",
+       "thumb": "https://i.vimeocdn.com/video/2239275917-982043542ca4444abdc064d6687e22d84b74302e587aa6391f4dc3f0e00b23c6-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1256413930",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer: Rickael",
+       "thumb": "https://i.vimeocdn.com/video/2239275985-0400c611a4df500a7e1db110f4cfeee601c70914bd3290158c907e136c52bc9a-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1256413991",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer Valeriya",
+       "thumb": "https://i.vimeocdn.com/video/2239276029-4bf38134b16fe6fea574940551f9097cf0cac52cc17adcd79aec5056f2685505-d_1280?region=us"
+      }
+     ]
     }
    ]
   },
@@ -205,11 +233,39 @@
    "pieces": [
     {
      "type": "text",
-     "html": ""
+     "html": "We partnered with <a href=\"https://www.instagram.com/laurensrevenge/reels/https://www.instagram.com/_sophiesilva_/?hl=en\">Sophie Silvia</a>,&nbsp;<a href=\"https://www.instagram.com/alex_colemann/?hl=en\">Alex Coleman</a>, and <a href=\"https://www.instagram.com/rae_spirits/reels/\">Rachael Baker</a>&nbsp;for an exclusive Tastemaker screening in New York City leading up to the release."
     },
     {
      "type": "gallery",
-     "media": []
+     "media": [
+      {
+       "type": "video",
+       "vimeo": "1256414773",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer Sophie Silvia",
+       "thumb": "https://i.vimeocdn.com/video/2239277193-795b3f97106ee19cb2870e378f59326c9fa3e79904cc3460382be76936fc2494-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1256414818",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer: Alex Coleman",
+       "thumb": "https://i.vimeocdn.com/video/2239277276-2e3081f8e054aa80a7c6021567fef4f7aabd7f55e707a72eabf7e71ebefe0c75-d_1280?region=us"
+      },
+      {
+       "type": "video",
+       "vimeo": "1256414863",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer Rachael Baker",
+       "thumb": "https://i.vimeocdn.com/video/2239277329-d02f8868dcf2f234d703667cd8f394ecb0bcbb30c32732f12dc3654f30863e50-d_1280?region=us"
+      }
+     ]
     }
    ]
   },
@@ -217,33 +273,48 @@
    "title": "scrooge on the shelf",
    "pieces": [
     {
-     "type": "video"
+     "type": "text",
+     "html": "We partnered with <a href=\"https://www.instagram.com/supereeego/reels/\">Eric Ochoa</a>&nbsp;and sent him his very own Scrooge on the Shelf to bring the holiday cheer."
+    },
+    {
+     "type": "gallery",
+     "media": [
+      {
+       "type": "video",
+       "vimeo": "1256415542",
+       "hash": "",
+       "w": 1280,
+       "h": 2276,
+       "title": "Ebenezer: Eric Ochoa",
+       "thumb": "https://i.vimeocdn.com/video/2239278351-51bbf6b5570fa7a07eb4b022b7bb09e49267d37b1ae15caf93556404815b8f71-d_1280?region=us"
+      }
+     ]
     }
    ]
   }
  ],
  "listing": {
-  "listed": false,
+  "listed": true,
   "work": {
-   "summary": "",
+   "summary": "IHC was brought in to support Paramount's digital team as a creator partner for Ebenezer, curating and booking talent for a six-week run leading up to the film's release.\n",
    "href": "/case-study/ebenezer-creators",
-   "month": "",
-   "year": "",
+   "month": "Oct",
+   "year": "2026",
    "bg": null
   },
   "home": {
-   "showHomepage": false,
+   "showHomepage": true,
    "category": "Film",
    "image": "",
    "gif": "",
    "vimeo": "",
    "ip": "",
-   "award": false,
+   "award": true,
    "awardTitle": "",
    "awardLogo1": "",
    "awardLogo2": "",
    "video": ""
   }
  },
- "updatedAt": "2026-12-18T08:21:29.628Z"
+ "updatedAt": "2026-12-18T08:37:32.474Z"
 }
